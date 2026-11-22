@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#3b2a9e" />
+      <stop offset="1" stop-color="#0b0920" />
+    </radialGradient>
+    <linearGradient id="fg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#c9beff" />
+    </linearGradient>
+    <radialGradient id="sun">
+      <stop offset="0" stop-color="#fff3b0" />
+      <stop offset="1" stop-color="#ffb400" />
+    </radialGradient>
+    <path id="code" d="M24 22 L15 32 L24 42 M40 22 L49 32 L40 42 M35 20 L29 44" />
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)" />
+  <g transform="translate(32 32) rotate(-20)">
+    <ellipse rx="27" ry="10" fill="none" stroke="#8f7bff" stroke-opacity=".8" stroke-width="2" />
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+    <use href="#code" stroke="#2d1f86" transform="translate(2.5 3)" />
+    <use href="#code" stroke="url(#fg)" />
+  </g>
+  <g transform="translate(32 32) rotate(-20)">
+    <circle r="3.6" fill="url(#sun)">
+      <animateMotion dur="4s" repeatCount="indefinite" path="M 27 0 A 27 10 0 1 1 -27 0 A 27 10 0 1 1 27 0" />
+    </circle>
+  </g>
+</svg>

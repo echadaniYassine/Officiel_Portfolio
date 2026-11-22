@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Theme: set before first paint so there is no flash -->
+    <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem("theme") || "dark";
+      } catch (e) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    </script>
+
+    <title>Yassine Echadani | Software Engineering Student &amp; PHP Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Yassine Echadani: PHP developer at ASIC and software engineering student at HighTech Rabat. Full-stack projects with Laravel, React, and Spring Boot."
+    />
+    <meta name="author" content="Yassine Echadani" />
+
+    <!-- Icons and browser colors -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#0b0920" />
+
+    <!-- Link previews (WhatsApp, LinkedIn, Slack, X) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Yassine Echadani | Software Engineering Student &amp; PHP Developer" />
+    <meta
+      property="og:description"
+      content="Full-stack projects with Laravel, React, and Spring Boot. Scroll through a 3D galaxy to see my work."
+    />
+    <!-- Replace with your real domain, then add a 1200x630 image at public/og-image.png -->
+    <!-- <meta property="og:url" content="https://your-domain.com/" /> -->
+    <!-- <meta property="og:image" content="https://your-domain.com/og-image.png" /> -->
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Structured data: helps Google understand who you are -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Yassine Echadani",
+        "jobTitle": "PHP Developer",
+        "worksFor": { "@type": "Organization", "name": "Africa System Information Consulting (ASIC)" },
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "École HighTech Rabat" },
+          { "@type": "EducationalOrganization", "name": "ISTA NTIC" }
+        ],
+        "address": { "@type": "PostalAddress", "addressLocality": "Témara", "addressCountry": "MA" },
+        "sameAs": [
+          "https://github.com/echadaniYassine",
+          "https://www.linkedin.com/in/yassineechadani-5904b8268",
+          "https://x.com/SNICKER49194247",
+          "https://www.instagram.com/yassine_echadani"
+        ]
+      }
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;600;800&family=DM+Sans:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>This portfolio needs JavaScript to run. Contact: echadaniyassine@gmail.com</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
