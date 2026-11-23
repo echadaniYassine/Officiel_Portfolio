@@ -1,4 +1,4 @@
-const words = ["React", "Laravel", "Node.js", "WordPress", "Tailwind", "MongoDB", "MySQL", "Three.js"];
+const words = ["React", "Laravel", "SpringBoot", "WordPress", "Tailwind", "MongoDB", "MySQL", "Next.js"];
 
 const row = words.map((w, i) => (
   <li key={w} className="flex items-center gap-10 md:gap-14">
