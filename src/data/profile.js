@@ -29,21 +29,21 @@ export const education = [
   {
     school: "École HighTech",
     degree: "Engineering Degree, Software Engineering",
-    location: "Rabat, Morocco",
+    location: "Rabat - Agdal, Morocco",
     period: "Oct 2026 — Jul 2028",
     current: true,
   },
   {
     school: "École HighTech",
     degree: "Bachelor’s Degree, Computer Science",
-    location: "Rabat, Morocco",
+    location: "Rabat - Agdal, Morocco",
     period: "Oct 2025 — Jul 2026",
     current: false,
   },
   {
     school: "ISTA NTIC",
     degree: "Specialized Technician, Full Stack Digital Web Development",
-    location: "Rabat, Morocco",
+    location: "Rabat - Hay Riad, Morocco",
     period: "Sep 2022 — Jul 2024",
     current: false,
   },
@@ -69,7 +69,7 @@ export const experience = [
       "Design and enhancement of business modules and database interactions.",
       "Structuring features and separating responsibilities to support future development.",
     ],
-    tags: ["PHP", "HMVC", "Laravel", "Full Stack"],
+    tags: ["PHP", "HMVC", "MySQL", "JavaScript", "jQuery", "AJAX"],
     url: "",
   },
   {
@@ -97,7 +97,7 @@ export const experience = [
       "Helped manage and customize Shopify e-commerce stores.",
       "Developed a game project with Phaser as part of a learning experience.",
     ],
-    tags: ["MERN", "React", "Phaser", "Shopify"],
+    tags: ["React", "Express.js","MongoDB", "Phaser", "Shopify"],
     url: "https://thinkgroup.ma/",
   },
 ];

@@ -289,3 +289,5 @@ html.lenis body {
 [data-theme="light"] .aurora i:nth-child(3) {
   background: var(--violet);
 }
+
+.aurora i { will-change: transform; }

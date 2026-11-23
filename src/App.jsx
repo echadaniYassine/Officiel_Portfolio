@@ -3,6 +3,7 @@ import Lenis from "lenis";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Aurora from "./components/Aurora.jsx";
+import ThemeTransition from "./components/ThemeTransition.jsx";
 import LiveFavicon from "./components/LiveFavicon.jsx";
 import SceneBackground from "./components/SceneBackground.jsx";
 import Navbar from "./components/Navbar.jsx";
@@ -37,6 +38,7 @@ export default function App() {
     <>
       <Analytics />
       <Aurora />
+      <ThemeTransition />
       <LiveFavicon />
       <SceneBackground />
       <Navbar />
