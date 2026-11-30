@@ -291,3 +291,16 @@ html.lenis body {
 }
 
 .aurora i { will-change: transform; }
+
+/* Phones: the 3D scene redraws every frame, so skip the expensive blurs */
+@media (max-width: 767px), (pointer: coarse) {
+  .glass {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    background: color-mix(in srgb, var(--surface) 80%, transparent);
+  }
+  .aurora i {
+    animation: none;
+    filter: blur(70px);
+  }
+}

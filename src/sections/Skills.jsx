@@ -189,6 +189,14 @@ export default function Skills() {
       if (el) setInd({ x: el.offsetLeft, w: el.offsetWidth });
     };
     measure();
+    const box = tabsBox.current;
+    const cur = tabEls.current[active];
+    if (cur && box.scrollWidth > box.clientWidth) {
+      box.scrollTo({
+        left: cur.offsetLeft - (box.clientWidth - cur.offsetWidth) / 2,
+        behavior: "smooth",
+      });
+    }
     const ro = new ResizeObserver(measure);
     ro.observe(tabsBox.current);
     if (!stRef.current)
@@ -221,24 +229,22 @@ export default function Skills() {
       });
 
       const mm = gsap.matchMedia();
-      mm.add(
-        "(min-width: 768px) and (prefers-reduced-motion: no-preference)",
-        () => {
-          stRef.current = ScrollTrigger.create({
-            trigger: pin.current,
-            start: "top 88px",
-            end: () => `+=${window.innerHeight * 0.75 * N}`,
-            pin: true,
-            anticipatePin: 1,
-            invalidateOnRefresh: true,
-            onUpdate: (self) => {
-              gsap.set(bar.current, { scaleX: Math.max(0.03, self.progress) });
-              goTo(Math.min(N - 1, Math.floor(self.progress * N)));
-            },
-          });
-          return () => (stRef.current = null);
-        },
-      );
+      mm.add("(prefers-reduced-motion: no-preference)", () => {
+        stRef.current = ScrollTrigger.create({
+          trigger: pin.current,
+          start: "top 88px",
+          end: () =>
+            `+=${window.innerHeight * (window.innerWidth < 768 ? 0.6 : 0.75) * N}`,
+          pin: true,
+          anticipatePin: 1,
+          invalidateOnRefresh: true,
+          onUpdate: (self) => {
+            gsap.set(bar.current, { scaleX: Math.max(0.03, self.progress) });
+            goTo(Math.min(N - 1, Math.floor(self.progress * N)));
+          },
+        });
+        return () => (stRef.current = null);
+      });
       return () => mm.revert();
     },
     { scope: root },
@@ -266,14 +272,14 @@ export default function Skills() {
       <Marquee />
 
       <div ref={pin} className="mt-12">
-        <div className="wrap md:flex md:h-[calc(100svh-7rem)] md:flex-col">
+        <div className="wrap flex h-[calc(100svh-6.5rem)] flex-col md:h-[calc(100svh-7rem)]">
           {/* Tabs + counter */}
           <div className="flex items-center justify-between gap-4">
             <div
               ref={tabsBox}
               role="tablist"
               aria-label="Skill categories"
-              className="glass no-scrollbar relative flex gap-1 overflow-x-auto rounded-full p-1.5"
+              className="glass no-scrollbar relative flex min-w-0 gap-1 overflow-x-auto rounded-full p-1.5"
             >
               <span
                 aria-hidden="true"
@@ -300,12 +306,12 @@ export default function Skills() {
               ))}
             </div>
 
-            <p className="hidden shrink-0 text-sm text-muted md:block">
+            <p className="shrink-0 text-sm text-muted">
               <span className="font-display text-xl font-extrabold text-ink">
                 0{active + 1}
               </span>{" "}
               / 0{N}
-              <span className="ml-3">Scroll to switch</span>
+              <span className="ml-3 hidden md:inline">Scroll to switch</span>
             </p>
           </div>
 
@@ -321,10 +327,13 @@ export default function Skills() {
           {/* Content */}
           <div
             ref={panel}
-            className="mt-8 grid flex-1 items-center gap-8 md:grid-cols-[minmax(240px,0.8fr)_2fr] md:gap-12"
+            className="mt-4 grid flex-1 content-start gap-3 md:mt-8 md:grid-cols-[minmax(240px,0.8fr)_2fr] md:content-normal md:items-center md:gap-12"
           >
             {/* Left: category info */}
-            <div key={cat.category} className="sk-left flex flex-col gap-5">
+            <div
+              key={cat.category}
+              className="sk-left flex flex-col gap-1.5 md:gap-5"
+            >
               <p className="sk-index text-outline hidden font-display text-[clamp(5rem,11vw,9.5rem)] font-extrabold leading-[0.85] md:block">
                 0{active + 1}
               </p>
@@ -385,17 +394,17 @@ export default function Skills() {
             {/* Right: skill cards */}
             <ul
               key={cat.category + "-grid"}
-              className="grid grid-cols-2 gap-3 xl:grid-cols-3"
+              className="grid grid-cols-2 gap-2 md:gap-3 xl:grid-cols-3"
               style={{ perspective: 1200 }}
             >
               {cat.items.map(({ name, level, icon: Icon, description }) => (
                 <li
                   key={name}
                   title={description}
-                  className="sk-card glass group rounded-2xl p-4 transition-[translate,box-shadow,border-color] duration-300 hover:-translate-y-1 hover:border-violet/60 hover:shadow-[0_12px_40px_var(--glow)]"
+                  className="sk-card glass group rounded-2xl p-2.5 md:p-4 transition-[translate,box-shadow,border-color] duration-300 hover:-translate-y-1 hover:border-violet/60 hover:shadow-[0_12px_40px_var(--glow)]"
                 >
                   <div className="flex items-center gap-3">
-                    <span className="sk-icon grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-violet/15 text-violet transition-colors duration-300 group-hover:bg-violet group-hover:text-white">
+                    <span className="sk-icon grid h-8 w-8 shrink-0 md:h-10 md:w-10 place-items-center rounded-xl bg-violet/15 text-violet transition-colors duration-300 group-hover:bg-violet group-hover:text-white">
                       <Icon className="h-5 w-5" aria-hidden="true" />
                     </span>
                     <div className="min-w-0 flex-1">

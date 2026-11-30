@@ -26,7 +26,7 @@ export default function FeaturedProjects() {
     () => {
       const mm = gsap.matchMedia();
       mm.add(
-        "(min-width: 768px) and (prefers-reduced-motion: no-preference)",
+        "(prefers-reduced-motion: no-preference)",
         () => {
           const dist = () =>
             Math.max(
@@ -102,7 +102,7 @@ export default function FeaturedProjects() {
 
       {/* Pinned area: cards + progress bar */}
       <div ref={pin}>
-        <div className="no-scrollbar snap-x snap-mandatory overflow-x-auto md:overflow-hidden">
+        <div className="overflow-hidden motion-reduce:overflow-x-auto">
           <ul
             ref={track}
             className="flex w-max gap-8"
@@ -184,7 +184,7 @@ export default function FeaturedProjects() {
           </ul>
         </div>
 
-        <div className="wrap mt-10 hidden md:block">
+        <div className="wrap mt-6 md:mt-10">
           <div className="h-0.75 w-full bg-line">
             <div
               ref={bar}

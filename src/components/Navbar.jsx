@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Menu, X } from "lucide-react";
 import ThemeToggle from "./ThemeToggle.jsx";
 import LogoMark from "./LogoMark.jsx";
 
@@ -19,6 +19,7 @@ export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [active, setActive] = useState(null);
   const [hover, setHover] = useState(null);
+  const [open, setOpen] = useState(false);
   const [ind, setInd] = useState({ x: 0, w: 0, show: false });
 
   const header = useRef();
@@ -100,6 +101,29 @@ export default function Navbar() {
     return () => tween.kill();
   }, [scrolled]);
 
+  const close = () => {
+    window.__lenis?.start();
+    setOpen(false);
+  };
+
+  /* Mobile menu: lock the page behind it; close with Escape or when the screen gets wide */
+  useEffect(() => {
+    if (!open) return;
+    document.documentElement.style.overflow = "hidden";
+    window.__lenis?.stop();
+    const onKey = (e) => e.key === "Escape" && setOpen(false);
+    const mq = window.matchMedia("(min-width: 768px)");
+    const onWide = () => mq.matches && setOpen(false);
+    window.addEventListener("keydown", onKey);
+    mq.addEventListener("change", onWide);
+    return () => {
+      document.documentElement.style.overflow = "";
+      window.__lenis?.start();
+      window.removeEventListener("keydown", onKey);
+      mq.removeEventListener("change", onWide);
+    };
+  }, [open]);
+
   return (
     <header
       ref={header}
@@ -108,7 +132,7 @@ export default function Navbar() {
       <div
         className={`pointer-events-auto relative flex w-full items-center justify-between overflow-hidden rounded-[28px] border transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
           scrolled
-            ? "mt-3 h-14 max-w-200 border-line bg-paper/40 px-3 shadow-[0_10px_40px_rgba(90,60,255,0.22)] ring-1 ring-inset ring-white/10 backdrop-blur-2xl backdrop-saturate-150"
+            ? "mt-3 h-14 max-w-200 border-line bg-paper/40 px-3 shadow-[0_10px_40px_rgba(90,60,255,0.22)] ring-1 ring-inset ring-white/10 max-md:backdrop-blur-md backdrop-blur-2xl backdrop-saturate-150"
             : "mt-0 h-16 max-w-[1680px] border-transparent bg-transparent px-[clamp(0.25rem,4.5vw,6rem)] backdrop-blur-0"
         }`}
       >
@@ -174,6 +198,15 @@ export default function Navbar() {
               }`}
             />
           </a>
+          <button
+            onClick={() => setOpen((o) => !o)}
+            aria-expanded={open}
+            aria-controls="mobile-menu"
+            aria-label={open ? "Close menu" : "Open menu"}
+            className="grid h-10 w-10 place-items-center rounded-full border border-line transition-colors hover:border-violet md:hidden"
+          >
+            {open ? <X size={20} /> : <Menu size={20} />}
+          </button>
         </div>
 
         {/* Scroll progress line */}
@@ -189,6 +222,48 @@ export default function Navbar() {
             style={{ transformOrigin: "left", transform: "scaleX(0)" }}
           />
         </div>
+      </div>
+      <div
+        id="mobile-menu"
+        inert={!open}
+        className={`absolute inset-x-3 top-full mt-2 origin-top overflow-hidden rounded-3xl border border-line bg-paper/90 shadow-[0_20px_60px_var(--glow)] backdrop-blur-xl transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] md:hidden ${
+          open
+            ? "pointer-events-auto translate-y-0 scale-100 opacity-100"
+            : "pointer-events-none -translate-y-3 scale-95 opacity-0"
+        }`}
+      >
+        <ul className="p-3">
+          {[...links, { id: "contact", label: "Contact" }].map((l, i) => (
+            <li
+              key={l.id}
+              style={{ transitionDelay: open ? `${120 + i * 60}ms` : "0ms" }}
+              className={`transition-all duration-500 ${
+                open ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0"
+              }`}
+            >
+              <a
+                href={`#${l.id}`}
+                onClick={close}
+                className={`group flex items-center justify-between rounded-2xl px-4 py-4 font-display text-2xl font-extrabold transition-colors duration-300 ${
+                  active === l.id
+                    ? "bg-violet/15 text-violet"
+                    : "hover:bg-ink/5"
+                }`}
+              >
+                <span>
+                  <span className="mr-3 font-body text-sm font-medium text-muted">
+                    0{i + 1}
+                  </span>
+                  {l.label}
+                </span>
+                <ArrowUpRight
+                  size={22}
+                  className="text-muted transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                />
+              </a>
+            </li>
+          ))}
+        </ul>
       </div>
     </header>
   );

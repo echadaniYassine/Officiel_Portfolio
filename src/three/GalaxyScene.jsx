@@ -29,6 +29,11 @@ const LOOK = [
 
 const ORIGIN = new THREE.Vector3(0, 0, 0);
 
+// Phones and tablets: a lighter scene so scrolling stays smooth
+const LITE =
+  typeof window !== "undefined" &&
+  (window.matchMedia("(pointer: coarse)").matches || window.innerWidth < 768);
+
 /* The v1 rig: it measures every frame, which gave the smooth scroll you liked */
 function Rig() {
   const { camera, size } = useThree();
@@ -44,6 +49,8 @@ function Rig() {
   const look = useMemo(() => new THREE.Vector3(), []);
   const u = useRef(0);
   const mouse = useRef({ x: 0, y: 0, tx: 0, ty: 0 });
+  const startsRef = useRef([0, 1, 2, 3, 4, 5, 6]);
+  const lastRef = useRef(-1000);
 
   useEffect(() => {
     const move = (e) => {
@@ -55,26 +62,26 @@ function Rig() {
   }, []);
 
   useFrame((_, dt) => {
-    const vh = window.innerHeight;
     const y = window.scrollY;
-    const end = document.documentElement.scrollHeight - vh;
-
-    // Scroll position where each section "starts"
-    const starts = IDS.map((id) => {
-      const el = document.getElementById(id);
-      return el
-        ? Math.max(0, el.getBoundingClientRect().top + y - vh * 0.5)
-        : 0;
-    });
-    starts.push(Math.max(end, starts[IDS.length - 1] + 1));
+    const now = performance.now();
+    if (now - lastRef.current > 250) {
+      lastRef.current = now;
+      const vh = window.innerHeight;
+      const end = document.documentElement.scrollHeight - vh;
+      const s = IDS.map((id) => {
+        const el = document.getElementById(id);
+        return el
+          ? Math.max(0, el.getBoundingClientRect().top + y - vh * 0.5)
+          : 0;
+      });
+      s.push(Math.max(end, s[IDS.length - 1] + 1));
+      startsRef.current = s;
+    }
+    const b = startsRef.current;
 
     let i = 0;
-    for (let k = 0; k < IDS.length; k++) if (y >= starts[k]) i = k;
-    const f = THREE.MathUtils.clamp(
-      (y - starts[i]) / (starts[i + 1] - starts[i] || 1),
-      0,
-      1,
-    );
+    for (let k = 0; k < IDS.length; k++) if (y >= b[k]) i = k;
+    const f = THREE.MathUtils.clamp((y - b[i]) / (b[i + 1] - b[i] || 1), 0, 1);
 
     u.current = THREE.MathUtils.damp(u.current, (i + f) / IDS.length, 3.2, dt);
     posCurve.getPoint(u.current, pos);
@@ -86,6 +93,8 @@ function Rig() {
     m.y = THREE.MathUtils.damp(m.y, m.ty, 3, dt);
     pos.x += m.x * 1.6;
     pos.y += m.y * 1.0;
+    const aspect = size.width / size.height;
+    if (aspect < 1) pos.multiplyScalar(1 + (1 - aspect) * 0.35);
 
     if (size.width < 768) look.x *= 0.25; // keep the galaxy centered on phones
 
@@ -251,7 +260,13 @@ function Nebula() {
   return (
     <group ref={ref}>
       {CLOUDS.map(([x, y, z, size, color, opacity], i) => (
-        <Glow key={i} position={[x, y, z]} size={size} color={color} opacity={opacity} />
+        <Glow
+          key={i}
+          position={[x, y, z]}
+          size={size}
+          color={color}
+          opacity={opacity}
+        />
       ))}
     </group>
   );
@@ -273,7 +288,8 @@ function Galaxy({ count }) {
 
   useFrame((state, dt) => {
     spin.current.rotation.y += dt * 0.04; // keeps turning when you stop scrolling
-    twinkle.current.opacity = 0.7 + 0.3 * Math.sin(state.clock.elapsedTime * 1.6);
+    twinkle.current.opacity =
+      0.7 + 0.3 * Math.sin(state.clock.elapsedTime * 1.6);
   });
 
   return (
@@ -283,7 +299,7 @@ function Galaxy({ count }) {
         <points geometry={main}>
           <pointsMaterial
             map={getDot()}
-            size={0.085}
+            size={LITE ? 0.12 : 0.085}
             sizeAttenuation
             vertexColors
             transparent
@@ -307,7 +323,7 @@ function Galaxy({ count }) {
           />
         </points>
       </group>
-      <Nebula />
+      {!LITE && <Nebula />}{" "}
     </group>
   );
 }
@@ -359,7 +375,14 @@ function Meteors() {
   const st = useMemo(
     () =>
       Array.from({ length: METEORS }, () => ({
-        wait: Math.random() * 3, p: 1, dur: 1, x: 0, y: 0, dx: 0, dy: 0, dist: 0,
+        wait: Math.random() * 3,
+        p: 1,
+        dur: 1,
+        x: 0,
+        y: 0,
+        dx: 0,
+        dy: 0,
+        dist: 0,
       })),
     [],
   );
@@ -375,7 +398,10 @@ function Meteors() {
 
       if (s.p >= 1) {
         s.wait -= dt;
-        if (s.wait > 0) { g.visible = false; return; }
+        if (s.wait > 0) {
+          g.visible = false;
+          return;
+        }
 
         const depth = 30 + Math.random() * 30;
         const hh = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) * depth;
@@ -388,12 +414,12 @@ function Meteors() {
         s.x = (Math.random() * 1.5 - 0.2) * hw;
         s.y = (0.1 + Math.random() * 0.95) * hh;
         s.dist = hw * (1.1 + Math.random() * 0.8);
-        s.dur = 0.45 + Math.random() * 0.7;      // seconds to cross
+        s.dur = 0.45 + Math.random() * 0.7; // seconds to cross
         s.p = 0;
-        s.wait = 0.4 + Math.random() * 3.2;      // pause before the next one
+        s.wait = 0.4 + Math.random() * 3.2; // pause before the next one
 
-        const len = px * (110 + Math.random() * 220);   // 110-330 px long
-        const thick = px * (3 + Math.random() * 2.5);   // thin line
+        const len = px * (110 + Math.random() * 220); // 110-330 px long
+        const thick = px * (3 + Math.random() * 2.5); // thin line
         const color = METEOR_COLORS[(Math.random() * METEOR_COLORS.length) | 0];
         const [tail, head] = g.children;
         tail.scale.set(len, thick, 1);
@@ -423,10 +449,22 @@ function Meteors() {
         <group key={i} ref={(el) => (refs.current[i] = el)} visible={false}>
           <mesh>
             <planeGeometry args={[1, 1]} />
-            <meshBasicMaterial map={getTail()} transparent opacity={0} depthWrite={false} blending={THREE.AdditiveBlending} />
+            <meshBasicMaterial
+              map={getTail()}
+              transparent
+              opacity={0}
+              depthWrite={false}
+              blending={THREE.AdditiveBlending}
+            />
           </mesh>
           <sprite>
-            <spriteMaterial map={getGlow()} transparent opacity={0} depthWrite={false} blending={THREE.AdditiveBlending} />
+            <spriteMaterial
+              map={getGlow()}
+              transparent
+              opacity={0}
+              depthWrite={false}
+              blending={THREE.AdditiveBlending}
+            />
           </sprite>
         </group>
       ))}
@@ -443,13 +481,23 @@ function Shapes() {
       <Float speed={2} rotationIntensity={1.5} floatIntensity={2}>
         <mesh position={[-9, 4, 12]}>
           <icosahedronGeometry args={[1.3, 0]} />
-          <meshBasicMaterial wireframe color={line} transparent opacity={0.55} />
+          <meshBasicMaterial
+            wireframe
+            color={line}
+            transparent
+            opacity={0.55}
+          />
         </mesh>
       </Float>
       <Float speed={1.6} rotationIntensity={1.2} floatIntensity={2}>
         <mesh position={[8, -3, 10]}>
           <tetrahedronGeometry args={[1.1, 0]} />
-          <meshBasicMaterial wireframe color="#ffb400" transparent opacity={0.8} />
+          <meshBasicMaterial
+            wireframe
+            color="#ffb400"
+            transparent
+            opacity={0.8}
+          />
         </mesh>
       </Float>
     </>
@@ -459,16 +507,20 @@ function Shapes() {
 /* ---------- Scene ---------- */
 export default function GalaxyScene() {
   const { theme } = useTheme();
-  const [count] = useState(() => (window.innerWidth < 768 ? 18000 : 40000));
-  const [dpr, setDpr] = useState(1.5);
+  const [count] = useState(() => (LITE ? 9000 : 40000));
+  const [dpr, setDpr] = useState(LITE ? 1 : 1.5);
 
   return (
     <Canvas
       dpr={dpr}
+      resize={{ scroll: false, debounce: { scroll: 0, resize: 250 } }}
       camera={{ fov: 55, near: 0.1, far: 300, position: [0, 5, 30] }}
       gl={{ antialias: false, powerPreference: "high-performance" }}
     >
-      <PerformanceMonitor onDecline={() => setDpr(1)} onIncline={() => setDpr(1.5)} />
+      <PerformanceMonitor
+        onDecline={() => setDpr(1)}
+        onIncline={() => setDpr(LITE ? 1 : 1.5)}
+      />
       <Rig />
       {theme === "dark" ? (
         <Reveal key="galaxy">
@@ -485,8 +537,15 @@ export default function GalaxyScene() {
       <Shapes />
       {theme === "dark" && (
         <>
-          <Stars radius={100} depth={50} count={2500} factor={5} fade speed={0.8} />
-          <Meteors />
+          <Stars
+            radius={100}
+            depth={50}
+            count={LITE ? 800 : 2500}
+            factor={5}
+            fade
+            speed={0.8}
+          />
+          {!LITE && <Meteors />}
         </>
       )}
     </Canvas>
@@ -506,7 +565,7 @@ const SUN_FRAG = `
   uniform float uTime; varying vec3 vN; varying vec3 vP;
   float f(vec3 p) {
     float s = 0.0, a = 0.5;
-    for (int i = 0; i < 4; i++) {
+    for (int i = 0; i < ${LITE ? 2 : 4}; i++) {
       s += a * (sin(p.x * 2.0 + uTime * 0.4) * sin(p.y * 2.3 - uTime * 0.3) * sin(p.z * 2.1 + uTime * 0.2));
       p = p * 2.03 + vec3(1.7, 9.2, 3.1);
       a *= 0.5;
@@ -530,7 +589,7 @@ function Sun() {
   return (
     <group>
       <mesh>
-        <sphereGeometry args={[2.4, 64, 64]} />
+        <sphereGeometry args={[2.4, LITE ? 32 : 64, LITE ? 32 : 64]} />
         <shaderMaterial
           uniforms={uniforms}
           vertexShader={SUN_VERT}

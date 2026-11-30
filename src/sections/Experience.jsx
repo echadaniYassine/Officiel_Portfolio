@@ -216,12 +216,12 @@ export default function Experience() {
 
       const mm = gsap.matchMedia();
       mm.add(
-        "(min-width: 768px) and (prefers-reduced-motion: no-preference)",
+        "(prefers-reduced-motion: no-preference)",
         () => {
           stRef.current = ScrollTrigger.create({
             trigger: pin.current,
             start: "top 88px",
-            end: () => `+=${window.innerHeight * 0.75 * N}`,
+            end: () => `+=${window.innerHeight * (window.innerWidth < 768 ? 0.6 : 0.75) * N}`,
             pin: true,
             anticipatePin: 1,
             invalidateOnRefresh: true,
@@ -257,14 +257,14 @@ export default function Experience() {
       </div>
 
       <div ref={pin}>
-        <div className="wrap md:flex md:h-[calc(100svh-7rem)] md:flex-col">
+        <div className="wrap flex h-[calc(100svh-6.5rem)] flex-col md:h-[calc(100svh-7rem)]">
           {/* Tabs + counter */}
           <div className="flex items-center justify-between gap-4">
             <div
               ref={tabsBox}
               role="tablist"
               aria-label="Experience"
-              className="glass no-scrollbar relative flex gap-1 overflow-x-auto rounded-full p-1.5"
+              className="glass no-scrollbar relative flex min-w-0 gap-1 overflow-x-auto rounded-full p-1.5"
             >
               <span
                 aria-hidden="true"
@@ -297,12 +297,12 @@ export default function Experience() {
               ))}
             </div>
 
-            <p className="hidden shrink-0 text-sm text-muted md:block">
+            <p className="shrink-0 text-sm text-muted">
               <span className="font-display text-xl font-extrabold text-ink">
                 0{active + 1}
               </span>{" "}
               / 0{N}
-              <span className="ml-3">Scroll to switch</span>
+              <span className="ml-3 hidden md:inline">Scroll to switch</span>
             </p>
           </div>
 
@@ -318,16 +318,16 @@ export default function Experience() {
           {/* Content */}
           <div
             ref={panel}
-            className="mt-8 grid flex-1 items-center gap-8 md:grid-cols-[minmax(260px,0.9fr)_2fr] md:gap-12"
+            className="mt-4 grid flex-1 content-start gap-3 md:mt-8 md:grid-cols-[minmax(260px,0.9fr)_2fr] md:content-normal md:items-center md:gap-12"
           >
             {/* Left: job info */}
-            <div key={job.company} className="ex-left flex flex-col gap-4">
+            <div key={job.company} className="ex-left flex flex-col gap-2 md:gap-4">
               <p className="text-outline hidden font-display text-[clamp(5rem,11vw,9.5rem)] font-extrabold leading-[0.85] md:block">
                 0{active + 1}
               </p>
 
               <div className="overflow-hidden pb-1">
-                <h3 className="ex-title-in font-display text-[clamp(2rem,3.6vw,3.2rem)] font-extrabold leading-[1.02]">
+                <h3 className="ex-title-in font-display text-[clamp(1.5rem,3.6vw,3.2rem)] font-extrabold leading-[1.02]">
                   {job.company}
                 </h3>
               </div>
@@ -389,27 +389,27 @@ export default function Experience() {
 
             {/* Right: what I did */}
             <div key={job.company + "-right"} style={{ perspective: 1200 }}>
-              <ul className="grid gap-3 sm:grid-cols-2">
+              <ul className="grid gap-2 sm:grid-cols-2 md:gap-3">
                 {job.tasks.map((t, i) => (
                   <li
                     key={t}
-                    className="ex-card glass group relative overflow-hidden rounded-2xl p-5 transition-[translate,box-shadow,border-color] duration-300 hover:-translate-y-1 hover:border-violet/60 hover:shadow-[0_12px_40px_var(--glow)]"
+                    className="ex-card glass group relative overflow-hidden rounded-2xl p-3 md:p-5 transition-[translate,box-shadow,border-color] duration-300 hover:-translate-y-1 hover:border-violet/60 hover:shadow-[0_12px_40px_var(--glow)]"
                   >
                     <span
                       aria-hidden="true"
                       className="ex-line absolute inset-x-0 top-0 h-0.75 origin-left bg-linear-to-r from-violet to-accent2"
                     />
-                    <span className="ex-num mb-3 grid h-9 w-9 place-items-center rounded-xl bg-violet/15 font-display text-sm font-extrabold text-violet transition-colors duration-300 group-hover:bg-violet group-hover:text-white">
+                    <span className="ex-num mb-3 hidden h-9 w-9 place-items-center md:grid rounded-xl bg-violet/15 font-display text-sm font-extrabold text-violet transition-colors duration-300 group-hover:bg-violet group-hover:text-white">
                       0{i + 1}
                     </span>
-                    <p className="text-[0.95rem] leading-relaxed text-muted transition-colors duration-300 group-hover:text-ink">
+                    <p className="line-clamp-3 text-sm leading-snug text-muted md:line-clamp-none md:text-[0.95rem] md:leading-relaxed transition-colors duration-300 group-hover:text-ink">
                       {t}
                     </p>
                   </li>
                 ))}
               </ul>
 
-              <ul className="mt-5 flex flex-wrap gap-2">
+              <ul className="mt-3 flex flex-wrap gap-2 md:mt-5">
                 {job.tags.map((t) => (
                   <li
                     key={t}

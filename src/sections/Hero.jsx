@@ -80,7 +80,7 @@ export default function Hero() {
     <section
       id="top"
       ref={root}
-      className="relative flex min-h-screen items-center pb-16 pt-28"
+      className="relative flex min-h-svh items-center pb-16 pt-28"
     >
       <div className="wrap grid w-full items-end gap-8 md:grid-cols-[1.2fr_1fr]">
         <div>
