@@ -3,14 +3,16 @@ import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ArrowRight, ArrowUpRight, Sun, Moon } from "lucide-react";
 import { FaJava, FaPhp, FaLaravel, FaReact } from "react-icons/fa";
-import { SiSpringboot, SiNextdotjs, SiMysql, SiMongodb } from "react-icons/si";
+import { SiSpringboot, SiNextdotjs, 
+  // SiMysql, SiMongodb
+ } from "react-icons/si";
 import { useTheme } from "../context/ThemeContext.jsx";
 
 const skills = [
   { label: "Java / Spring Boot", icons: [FaJava, SiSpringboot] },
   { label: "PHP / Laravel", icons: [FaPhp, FaLaravel] },
   { label: "React / Next.js", icons: [FaReact, SiNextdotjs] },
-  { label: "Databases", icons: [SiMysql, SiMongodb] },
+  // { label: "Databases", icons: [SiMysql, SiMongodb] },
 ];
 
 export default function Hero() {
