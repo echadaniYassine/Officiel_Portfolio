@@ -23,6 +23,27 @@ export const profile = {
     { name: "Twitter", url: "https://x.com/SNICKER49194247" },
     { name: "Instagram", url: "https://www.instagram.com/yassine_echadani" },
   ],
+  cv: {
+    fr: {
+      label: "Français",
+      href: "/cv/fr/Yassine-Echadani-CV.pdf",
+      fileName: "Yassine-Echadani-CV-FR.pdf",
+    },
+    en: {
+      label: "English",
+      href: "/cv/en/Yassine-Echadani-CV.pdf",
+      fileName: "Yassine-Echadani-CV-EN.pdf",
+    },
+  },
+
+  languages: [
+    { name: "Arabic", level: "Native" },
+    { name: "French", level: "Intermediate" },
+    { name: "English", level: "Fluent" },
+  ],
+  certifications: [
+    { title: "Advanced JavaScript", issuer: "Orange Digital Center" },
+  ],
 };
 
 export const education = [
@@ -97,7 +118,7 @@ export const experience = [
       "Helped manage and customize Shopify e-commerce stores.",
       "Developed a game project with Phaser as part of a learning experience.",
     ],
-    tags: ["React", "Express.js","MongoDB", "Phaser", "Shopify"],
+    tags: ["React", "Express.js", "MongoDB", "Phaser", "Shopify"],
     url: "https://thinkgroup.ma/",
   },
 ];

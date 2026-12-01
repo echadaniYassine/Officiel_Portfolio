@@ -3,10 +3,13 @@ import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ArrowRight, ArrowUpRight, Sun, Moon } from "lucide-react";
 import { FaJava, FaPhp, FaLaravel, FaReact } from "react-icons/fa";
-import { SiSpringboot, SiNextdotjs, 
+import {
+  SiSpringboot,
+  SiNextdotjs,
   // SiMysql, SiMongodb
- } from "react-icons/si";
+} from "react-icons/si";
 import { useTheme } from "../context/ThemeContext.jsx";
+import CvButton from "../components/CvButton.jsx";
 
 const skills = [
   { label: "Java / Spring Boot", icons: [FaJava, SiSpringboot] },
@@ -142,6 +145,7 @@ export default function Hero() {
                 className="relative transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
               />
             </a>
+            <CvButton />
           </div>
 
           <ul className="mt-10 flex flex-wrap gap-2.5">

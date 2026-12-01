@@ -4,6 +4,7 @@ import { useGSAP } from "@gsap/react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import ThemeToggle from "./ThemeToggle.jsx";
 import LogoMark from "./LogoMark.jsx";
+import CvButton from "./CvButton.jsx";
 
 const links = [
   { id: "work", label: "Work" },
@@ -264,6 +265,9 @@ export default function Navbar() {
             </li>
           ))}
         </ul>
+        <div className="border-t border-line p-3">
+          <CvButton variant="list" onPick={close} />
+        </div>
       </div>
     </header>
   );

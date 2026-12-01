@@ -290,8 +290,41 @@ html.lenis body {
   background: var(--violet);
 }
 
-.aurora i { will-change: transform; }
+.aurora i {
+  will-change: transform;
+}
 
+.btn-dl:hover .dl-icon {
+  animation: dl-bob 0.7s ease-in-out infinite;
+}
+@keyframes dl-bob {
+  50% {
+    transform: translateY(3px);
+  }
+}
+
+/* CV button: the second-language segment slides out on hover or keyboard focus */
+.cv-alt {
+  max-width: 0;
+  opacity: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  transition:
+    max-width 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.3s ease;
+}
+.cv-split:hover .cv-alt,
+.cv-split:focus-within .cv-alt {
+  max-width: 9rem;
+  opacity: 1;
+}
+/* Touch screens have no hover, so the segment is always visible there */
+@media (hover: none) {
+  .cv-alt {
+    max-width: 9rem;
+    opacity: 1;
+  }
+}
 /* Phones: the 3D scene redraws every frame, so skip the expensive blurs */
 @media (max-width: 767px), (pointer: coarse) {
   .glass {

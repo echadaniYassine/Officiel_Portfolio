@@ -10,10 +10,12 @@ import {
   Check,
   ArrowUp,
   ArrowUpRight,
+  Download,
 } from "lucide-react";
 import { FaGithub, FaLinkedinIn, FaInstagram } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 import { profile } from "../data/profile.js";
+import CvButton from "../components/CvButton.jsx";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -247,6 +249,7 @@ export default function Contact() {
               )}
               {copied ? "Copied!" : "Copy email"}
             </button>
+            <CvButton variant="glass" />
           </div>
 
           {/* Info cards */}

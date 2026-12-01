@@ -2,7 +2,7 @@ import { useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
-import { GraduationCap, MapPin } from "lucide-react";
+import { GraduationCap, MapPin, Languages, Award } from "lucide-react";
 import { profile, education } from "../data/profile.js";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -247,6 +247,34 @@ export default function About() {
                   </div>
                 ))}
               </dl>
+              <div className="ab-stat mt-8 grid gap-3 text-sm">
+                <p className="flex flex-wrap items-center gap-2">
+                  <Languages
+                    size={16}
+                    className="text-sun"
+                    aria-hidden="true"
+                  />
+                  {profile.languages.map((l) => (
+                    <span
+                      key={l.name}
+                      className="rounded-full border border-white/20 px-3 py-0.5"
+                    >
+                      {l.name} · {l.level}
+                    </span>
+                  ))}
+                </p>
+                <p className="flex flex-wrap items-center gap-2">
+                  <Award size={16} className="text-sun" aria-hidden="true" />
+                  {profile.certifications.map((c) => (
+                    <span
+                      key={c.title}
+                      className="rounded-full border border-white/20 px-3 py-0.5"
+                    >
+                      {c.title} · {c.issuer}
+                    </span>
+                  ))}
+                </p>
+              </div>
             </div>
 
             {/* Right: education timeline that draws itself */}
