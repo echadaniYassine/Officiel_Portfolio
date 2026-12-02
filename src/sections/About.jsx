@@ -4,14 +4,17 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import { GraduationCap, MapPin, Languages, Award } from "lucide-react";
 import { profile, education } from "../data/profile.js";
+import { useLang } from "../context/LangContext.jsx";
 
 gsap.registerPlugin(ScrollTrigger);
 
 export default function About() {
+  const { t, tr, lang } = useLang();
   const root = useRef();
   const panel = useRef();
   const spot = useRef();
-  const words = profile.bio.split(" ");
+  const bio = tr(["bio"], profile.bio);
+  const words = bio.split(" ");
 
   useGSAP(
     () => {
@@ -171,7 +174,7 @@ export default function About() {
         },
       );
     },
-    { scope: root },
+    { scope: root, dependencies: [lang], revertOnUpdate: true },
   );
 
   /* Soft spotlight that follows the cursor inside the panel */
@@ -209,15 +212,15 @@ export default function About() {
         />
 
         <div className="wrap relative w-full">
-          <p className="eyebrow ab-eyebrow text-sun!">04 — About</p>
+          <p className="eyebrow ab-eyebrow text-sun!">{t("about.eyebrow")}</p>
           <div className="mb-8 overflow-hidden pb-1">
-            <h2 className="section-title ab-head mb-0!">Who I am</h2>
+            <h2 className="section-title ab-head mb-0!">{t("about.title")}</h2>
           </div>
 
           <div className="grid gap-12 md:grid-cols-2 md:gap-16">
             {/* Left: bio (words light up as you scroll) + stats */}
             <div>
-              <p className="sr-only">{profile.bio}</p>
+              <p className="sr-only">{bio}</p>
               <p
                 aria-hidden="true"
                 className="ab-bio mb-4 max-w-136 text-[1.2rem] leading-relaxed"
@@ -230,11 +233,11 @@ export default function About() {
               </p>
               <p className="mb-8 flex items-center gap-2 text-sm opacity-70">
                 <MapPin size={15} className="text-sun" aria-hidden="true" />
-                {profile.location}
+                {tr(["location"], profile.location)}
               </p>
 
               <dl className="grid grid-cols-3 gap-4">
-                {profile.stats.map((s) => (
+                {profile.stats.map((s, i) => (
                   <div key={s.label} className="ab-stat">
                     <span className="ab-statline mb-3 block h-px origin-left bg-linear-to-r from-sun to-transparent" />
                     <dd className="font-display text-5xl font-extrabold leading-none text-sun">
@@ -243,7 +246,9 @@ export default function About() {
                       </span>
                       {s.suffix}
                     </dd>
-                    <dt className="mt-1 text-sm">{s.label}</dt>
+                    <dt className="mt-1 text-sm">
+                      {tr(["stats", i], s.label)}
+                    </dt>
                   </div>
                 ))}
               </dl>
@@ -259,7 +264,7 @@ export default function About() {
                       key={l.name}
                       className="rounded-full border border-white/20 px-3 py-0.5"
                     >
-                      {l.name} · {l.level}
+                      {tr(["languages", l.name], `${l.name} · ${l.level}`)}
                     </span>
                   ))}
                 </p>
@@ -270,7 +275,10 @@ export default function About() {
                       key={c.title}
                       className="rounded-full border border-white/20 px-3 py-0.5"
                     >
-                      {c.title} · {c.issuer}
+                      {tr(
+                        ["certifications", c.title],
+                        `${c.title} · ${c.issuer}`,
+                      )}
                     </span>
                   ))}
                 </p>
@@ -286,7 +294,7 @@ export default function About() {
                 aria-hidden="true"
                 className="ab-line absolute bottom-4 left-2.75 top-4 w-0.5 origin-top bg-linear-to-b from-sun via-violet to-transparent"
               />
-              {education.map((e) => (
+              {education.map((e, i) => (
                 <li key={e.school + e.period} className="ab-edu relative">
                   <span className="ab-node absolute -left-9 top-5 grid h-6 w-6 place-items-center rounded-full bg-panel ring-2 ring-sun">
                     {e.current ? (
@@ -309,14 +317,18 @@ export default function About() {
                           <h3 className="text-base font-semibold">
                             {e.school}
                           </h3>
-                          <span className="text-xs opacity-70">{e.period}</span>
+                          <span className="text-xs opacity-70">
+                            {tr(["education", i, "period"], e.period)}
+                          </span>
                         </div>
-                        <p className="text-sm text-sun">{e.degree}</p>
+                        <p className="text-sm text-sun">
+                          {tr(["education", i, "degree"], e.degree)}
+                        </p>
                         <p className="mt-0.5 flex flex-wrap items-center gap-2 text-xs opacity-60">
-                          {e.location}
+                          {tr(["education", i, "location"], e.location)}
                           {e.current && (
                             <span className="rounded-full bg-emerald-500/20 px-2 py-0.5 font-medium text-emerald-400 opacity-100">
-                              In progress
+                              {t("about.inProgress")}
                             </span>
                           )}
                         </p>

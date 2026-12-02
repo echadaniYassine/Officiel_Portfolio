@@ -10,6 +10,7 @@ import {
 } from "react-icons/si";
 import { useTheme } from "../context/ThemeContext.jsx";
 import CvButton from "../components/CvButton.jsx";
+import { useLang } from "../context/LangContext.jsx";
 
 const skills = [
   { label: "Java / Spring Boot", icons: [FaJava, SiSpringboot] },
@@ -19,6 +20,7 @@ const skills = [
 ];
 
 export default function Hero() {
+  const { t, tr } = useLang();
   const { theme } = useTheme();
   const dark = theme === "dark";
   const root = useRef();
@@ -90,10 +92,10 @@ export default function Hero() {
       <div className="wrap grid w-full items-end gap-8 md:grid-cols-[1.2fr_1fr]">
         <div>
           <p className="eyebrow hero-fade mb-1!">
-            Software Engineering Student @ HighTech
+            {t("hero.eyebrow")}
           </p>
           <p className="hero-fade mb-6 text-sm font-medium uppercase tracking-[0.14em] text-muted">
-            PHP Developer @ ASIC
+            {t("hero.role")}
           </p>
 
           <h1 className="text-[clamp(3.4rem,9.5vw,8.2rem)] font-extrabold leading-[0.9]">
@@ -113,9 +115,7 @@ export default function Hero() {
           </h1>
 
           <p className="hero-fade mb-8 mt-7 max-w-lg text-lg text-muted">
-            I design, build, and maintain information systems with a full-stack
-            approach: clean code, solid back-ends, and interfaces people enjoy
-            using.
+           {t("hero.text")}
           </p>
 
           <div className="hero-fade flex flex-wrap gap-3">
@@ -124,7 +124,7 @@ export default function Hero() {
               className="magnetic btn-primary group relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-violet px-6 py-3.5 font-medium text-white"
             >
               <span className="btn-shine" aria-hidden="true" />
-              <span className="relative">See my work</span>
+              <span className="relative">{t("hero.cta1")}</span>
               <ArrowRight
                 size={18}
                 className="relative transition-transform duration-300 group-hover:translate-x-1.5"
@@ -139,7 +139,7 @@ export default function Hero() {
                 aria-hidden="true"
                 className="absolute inset-0 origin-left scale-x-0 bg-ink transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-x-100"
               />
-              <span className="relative">Contact me</span>
+              <span className="relative">{t("hero.cta2")}</span>
               <ArrowUpRight
                 size={18}
                 className="relative transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
@@ -159,7 +159,7 @@ export default function Hero() {
                     <Icon key={i} aria-hidden="true" />
                   ))}
                 </span>
-                {label}
+                {tr(["chips", label], label)}
               </li>
             ))}
           </ul>
@@ -171,7 +171,7 @@ export default function Hero() {
           ) : (
             <Sun size={14} className="text-violet" />
           )}
-          {dark ? "Galaxy" : "Sun"} · 3D · move your mouse
+          {dark ? t("hero.galaxy") : t("hero.sun")} · {t("hero.hint")}
         </p>
       </div>
     </section>

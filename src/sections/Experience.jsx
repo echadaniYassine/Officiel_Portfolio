@@ -10,6 +10,7 @@ import {
   ArrowUpRight,
 } from "lucide-react";
 import { experience as jobs } from "../data/profile.js";
+import { useLang } from "../context/LangContext.jsx";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -22,6 +23,7 @@ const short = (c) =>
 const isCurrent = (j) => /present/i.test(j.period);
 
 export default function Experience() {
+  const { t, tr } = useLang();
   const [active, setActive] = useState(0);
   const [ind, setInd] = useState({ x: 0, w: 0 });
 
@@ -215,24 +217,22 @@ export default function Experience() {
       });
 
       const mm = gsap.matchMedia();
-      mm.add(
-        "(prefers-reduced-motion: no-preference)",
-        () => {
-          stRef.current = ScrollTrigger.create({
-            trigger: pin.current,
-            start: "top 88px",
-            end: () => `+=${window.innerHeight * (window.innerWidth < 768 ? 0.6 : 0.75) * N}`,
-            pin: true,
-            anticipatePin: 1,
-            invalidateOnRefresh: true,
-            onUpdate: (self) => {
-              gsap.set(bar.current, { scaleX: Math.max(0.03, self.progress) });
-              goTo(Math.min(N - 1, Math.floor(self.progress * N)));
-            },
-          });
-          return () => (stRef.current = null);
-        },
-      );
+      mm.add("(prefers-reduced-motion: no-preference)", () => {
+        stRef.current = ScrollTrigger.create({
+          trigger: pin.current,
+          start: "top 88px",
+          end: () =>
+            `+=${window.innerHeight * (window.innerWidth < 768 ? 0.6 : 0.75) * N}`,
+          pin: true,
+          anticipatePin: 1,
+          invalidateOnRefresh: true,
+          onUpdate: (self) => {
+            gsap.set(bar.current, { scaleX: Math.max(0.03, self.progress) });
+            goTo(Math.min(N - 1, Math.floor(self.progress * N)));
+          },
+        });
+        return () => (stRef.current = null);
+      });
       return () => mm.revert();
     },
     { scope: root },
@@ -252,8 +252,8 @@ export default function Experience() {
   return (
     <section id="experience" ref={root} className="py-28">
       <div className="wrap">
-        <p className="eyebrow">03 — Journey</p>
-        <h2 className="section-title">Experience</h2>
+        <p className="eyebrow">{t("exp.eyebrow")}</p>
+        <h2 className="section-title">{t("exp.title")}</h2>
       </div>
 
       <div ref={pin}>
@@ -263,7 +263,7 @@ export default function Experience() {
             <div
               ref={tabsBox}
               role="tablist"
-              aria-label="Experience"
+              aria-label={t("exp.tablist")}
               className="glass no-scrollbar relative flex min-w-0 gap-1 overflow-x-auto rounded-full p-1.5"
             >
               <span
@@ -302,7 +302,7 @@ export default function Experience() {
                 0{active + 1}
               </span>{" "}
               / 0{N}
-              <span className="ml-3 hidden md:inline">Scroll to switch</span>
+              <span className="ml-3 hidden md:inline">{t("exp.scroll")}</span>
             </p>
           </div>
 
@@ -321,7 +321,10 @@ export default function Experience() {
             className="mt-4 grid flex-1 content-start gap-3 md:mt-8 md:grid-cols-[minmax(260px,0.9fr)_2fr] md:content-normal md:items-center md:gap-12"
           >
             {/* Left: job info */}
-            <div key={job.company} className="ex-left flex flex-col gap-2 md:gap-4">
+            <div
+              key={job.company}
+              className="ex-left flex flex-col gap-2 md:gap-4"
+            >
               <p className="text-outline hidden font-display text-[clamp(5rem,11vw,9.5rem)] font-extrabold leading-[0.85] md:block">
                 0{active + 1}
               </p>
@@ -334,13 +337,13 @@ export default function Experience() {
 
               <p className="flex flex-wrap items-center gap-2 text-lg font-medium text-violet">
                 <Briefcase size={18} aria-hidden="true" />
-                {job.role}
+                {tr(["experience", active, "role"], job.role)}
                 <span className="rounded-full border border-line px-3 py-0.5 text-xs font-medium text-ink">
-                  {job.type}
+                  {tr(["experience", active, "type"], job.type)}
                 </span>
                 {isCurrent(job) && (
                   <span className="rounded-full bg-emerald-500/15 px-3 py-0.5 text-xs font-medium text-emerald-500">
-                    Current
+                    {t("exp.current")}
                   </span>
                 )}
               </p>
@@ -352,7 +355,7 @@ export default function Experience() {
                     className="text-sun-text"
                     aria-hidden="true"
                   />
-                  {job.period}
+                  {tr(["experience", active, "period"], job.period)}
                 </li>
                 <li className="flex items-center gap-2">
                   <MapPin
@@ -360,7 +363,7 @@ export default function Experience() {
                     className="text-sun-text"
                     aria-hidden="true"
                   />
-                  {job.location}
+                  {tr(["experience", active, "location"], job.location)}
                 </li>
                 {job.url && (
                   <li>
@@ -403,7 +406,7 @@ export default function Experience() {
                       0{i + 1}
                     </span>
                     <p className="line-clamp-3 text-sm leading-snug text-muted md:line-clamp-none md:text-[0.95rem] md:leading-relaxed transition-colors duration-300 group-hover:text-ink">
-                      {t}
+                      {tr(["experience", active, "tasks", i], t)}
                     </p>
                   </li>
                 ))}

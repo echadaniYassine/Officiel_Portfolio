@@ -1,7 +1,14 @@
-import { createContext, useCallback, useContext, useMemo, useState } from "react";
+import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import en from "../i18n/en.js";
+import fr from "../i18n/fr.js";
+
+gsap.registerPlugin(ScrollTrigger);
 
 const KEY = "lang";
 const SUPPORTED = ["en", "fr"];
+const UI = { en: en.ui, fr: fr.ui };
 
 /* Saved choice first, then the browser's language list in order, then English */
 function detect() {
@@ -19,7 +26,11 @@ function detect() {
   return "en";
 }
 
-const Ctx = createContext({ lang: "en", setLang: () => {} });
+const get = (obj, path) => path.reduce((o, k) => (o == null ? o : o[k]), obj);
+const fill = (s, vars) =>
+  typeof s === "string" && vars ? s.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? `{${k}}`) : s;
+
+const Ctx = createContext({ lang: "en", setLang: () => {}, t: (k) => k, tr: (p, f) => f });
 
 export function LangProvider({ children }) {
   const [lang, setLangState] = useState(detect);
@@ -35,7 +46,28 @@ export function LangProvider({ children }) {
     }
   }, []);
 
-  const value = useMemo(() => ({ lang, setLang }), [lang, setLang]);
+  useEffect(() => {
+    document.documentElement.lang = lang;
+    const id = requestAnimationFrame(() => ScrollTrigger.refresh()); // text lengths changed
+    return () => cancelAnimationFrame(id);
+  }, [lang]);
+
+  // t("hero.cta1") for interface text, with {name} placeholders
+  const t = useCallback(
+    (key, vars) => {
+      const path = key.split(".");
+      return fill(get(UI[lang], path) ?? get(UI.en, path) ?? key, vars);
+    },
+    [lang],
+  );
+
+  // tr(["projects", 4, "description"], english) for content: French if it exists, else the English value
+  const tr = useCallback(
+    (path, fallback) => (lang === "fr" ? (get(fr.data, path) ?? fallback) : fallback),
+    [lang],
+  );
+
+  const value = useMemo(() => ({ lang, setLang, t, tr }), [lang, setLang, t, tr]);
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
 

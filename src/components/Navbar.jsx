@@ -5,6 +5,8 @@ import { ArrowUpRight, Menu, X } from "lucide-react";
 import ThemeToggle from "./ThemeToggle.jsx";
 import LogoMark from "./LogoMark.jsx";
 import CvButton from "./CvButton.jsx";
+import LangToggle from "./LangToggle.jsx";
+import { useLang } from "../context/LangContext.jsx";
 
 const links = [
   { id: "work", label: "Work" },
@@ -17,6 +19,7 @@ const reduced = () =>
   window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 export default function Navbar() {
+  const { t } = useLang();
   const [scrolled, setScrolled] = useState(false);
   const [active, setActive] = useState(null);
   const [hover, setHover] = useState(null);
@@ -175,7 +178,7 @@ export default function Navbar() {
                     target === l.id ? "text-ink" : "text-ink/70"
                   } ${active === l.id ? "text-violet!" : ""}`}
                 >
-                  {l.label}
+                  {t(`nav.${l.id}`)}
                 </a>
               </li>
             ))}
@@ -184,6 +187,7 @@ export default function Navbar() {
 
         {/* Right side */}
         <div className="nav-in flex items-center gap-3">
+          <LangToggle />
           <ThemeToggle />
           <a
             href="#contact"
@@ -191,7 +195,7 @@ export default function Navbar() {
               scrolled ? "px-4 py-2" : "px-5 py-2.5"
             }`}
           >
-            Let’s talk
+            {t("nav.talk")}
             <ArrowUpRight
               size={15}
               className={`transition-all duration-500 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 ${
@@ -203,7 +207,7 @@ export default function Navbar() {
             onClick={() => setOpen((o) => !o)}
             aria-expanded={open}
             aria-controls="mobile-menu"
-            aria-label={open ? "Close menu" : "Open menu"}
+            aria-label={open ? t("nav.closeMenu") : t("nav.openMenu")}
             className="grid h-10 w-10 place-items-center rounded-full border border-line transition-colors hover:border-violet md:hidden"
           >
             {open ? <X size={20} /> : <Menu size={20} />}

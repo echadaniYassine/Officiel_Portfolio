@@ -4,6 +4,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import { skillCategories as cats } from "../data/skills.js";
 import Marquee from "../components/Marquee.jsx";
+import { useLang } from "../context/LangContext.jsx";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -16,6 +17,7 @@ const reduced = () =>
   window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 export default function Skills() {
+  const { t, tr } = useLang();
   const [active, setActive] = useState(0);
   const [ind, setInd] = useState({ x: 0, w: 0 });
 
@@ -265,8 +267,8 @@ export default function Skills() {
   return (
     <section id="skills" ref={root} className="pb-32 pt-28">
       <div className="wrap">
-        <p className="eyebrow">02 — Toolbox</p>
-        <h2 className="section-title">Skills</h2>
+        <p className="eyebrow">{t("skills.eyebrow")}</p>
+        <h2 className="section-title">{t("skills.title")}</h2>
       </div>
 
       <Marquee />
@@ -278,7 +280,7 @@ export default function Skills() {
             <div
               ref={tabsBox}
               role="tablist"
-              aria-label="Skill categories"
+              aria-label={t("skills.tablist")}
               className="glass no-scrollbar relative flex min-w-0 gap-1 overflow-x-auto rounded-full p-1.5"
             >
               <span
@@ -301,7 +303,7 @@ export default function Skills() {
                     active === i ? "text-white" : "text-ink/70 hover:text-ink"
                   }`}
                 >
-                  {c.category}
+                  {tr(["skillCats", c.category], c.category)}
                 </button>
               ))}
             </div>
@@ -311,7 +313,7 @@ export default function Skills() {
                 0{active + 1}
               </span>{" "}
               / 0{N}
-              <span className="ml-3 hidden md:inline">Scroll to switch</span>
+              <span className="ml-3 hidden md:inline">{t("skills.scroll")}</span>
             </p>
           </div>
 
@@ -339,11 +341,11 @@ export default function Skills() {
               </p>
               <div className="overflow-hidden pb-1">
                 <h3 className="sk-title-in font-display text-[clamp(2.2rem,4.5vw,4rem)] font-extrabold leading-none">
-                  {cat.category}
+                  {tr(["skillCats", cat.category], cat.category)}
                 </h3>
               </div>
               <p className="text-muted">
-                {cat.items.length} skills · average {average}%
+                {t("skills.count", { n: cat.items.length, a: average })}
               </p>
               <div className="relative hidden h-32 w-32 md:block">
                 <svg
@@ -400,7 +402,7 @@ export default function Skills() {
               {cat.items.map(({ name, level, icon: Icon, description }) => (
                 <li
                   key={name}
-                  title={description}
+                  title={tr(["skillDesc", name], description)}
                   className="sk-card glass group rounded-2xl p-2.5 md:p-4 transition-[translate,box-shadow,border-color] duration-300 hover:-translate-y-1 hover:border-violet/60 hover:shadow-[0_12px_40px_var(--glow)]"
                 >
                   <div className="flex items-center gap-3">

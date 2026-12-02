@@ -10,12 +10,12 @@ import {
   Check,
   ArrowUp,
   ArrowUpRight,
-  Download,
 } from "lucide-react";
 import { FaGithub, FaLinkedinIn, FaInstagram } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 import { profile } from "../data/profile.js";
 import CvButton from "../components/CvButton.jsx";
+import { useLang } from "../context/LangContext.jsx";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -25,9 +25,10 @@ const socialIcon = {
   Twitter: FaXTwitter,
   Instagram: FaInstagram,
 };
-const WORDS = ["Let’s", "work", "together."];
 
 export default function Contact() {
+  const { t, tr } = useLang();
+  const words = t("contact.words");
   const root = useRef();
   const [copied, setCopied] = useState(false);
   const [time, setTime] = useState("");
@@ -165,21 +166,21 @@ export default function Contact() {
   const cards = [
     {
       icon: Mail,
-      label: "Email",
+      label: t("contact.email"),
       value: profile.email,
       href: `mailto:${profile.email}`,
     },
     {
       icon: Phone,
-      label: "Phone",
+      label: t("contact.phone"),
       value: profile.phone,
       href: `tel:${profile.phone.replace(/\s/g, "")}`,
     },
     {
       icon: MapPin,
-      label: "Location",
-      value: profile.location,
-      sub: time && `Local time ${time}`,
+      label: t("contact.location"),
+      value: tr(["location"], profile.location),
+      sub: time && `${t("contact.time")} ${time}`,
     },
   ];
 
@@ -196,20 +197,20 @@ export default function Contact() {
         />
 
         <div className="wrap relative">
-          <p className="eyebrow ct-eyebrow">05 — Contact</p>
+          <p className="eyebrow ct-eyebrow">{t("contact.eyebrow")}</p>
 
           <h2 className="ct-head section-title mb-8! text-[clamp(3rem,9vw,7.5rem)]! leading-[0.95]!">
-            {WORDS.map((w, i) => (
+            {words.map((w, i) => (
               <span
                 key={w}
                 className="inline-block overflow-hidden pb-2 align-top"
               >
                 <span
-                  className={`ct-word inline-block ${i === 2 ? "name-gradient" : ""}`}
+                  className={`ct-word inline-block ${i === words.length - 1 ? "name-gradient" : ""}`}
                 >
                   {w}
                 </span>
-                {i < WORDS.length - 1 && "\u00A0"}
+                {i < words.length - 1 && "\u00A0"}
               </span>
             ))}
           </h2>
@@ -220,7 +221,7 @@ export default function Contact() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
               <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-400" />
             </span>
-            Open to new opportunities
+            {t("contact.badge")}
           </p> */}
 
           {/* Main actions */}
@@ -230,7 +231,7 @@ export default function Contact() {
               className="magnetic btn-primary group relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-violet px-8 py-4 text-lg font-medium text-white"
             >
               <span className="btn-shine" aria-hidden="true" />
-              <span className="relative">Say hello</span>
+              <span className="relative">{t("contact.hello")}</span>
               <ArrowUpRight
                 size={20}
                 className="relative transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
@@ -247,7 +248,7 @@ export default function Contact() {
               ) : (
                 <Copy size={18} />
               )}
-              {copied ? "Copied!" : "Copy email"}
+             {copied ? t("contact.copied") : t("contact.copy")}
             </button>
             <CvButton variant="glass" />
           </div>
@@ -307,12 +308,12 @@ export default function Contact() {
       </section>
 
       <footer className="wrap flex flex-col items-center justify-between gap-4 border-t border-line py-8 text-sm text-muted sm:flex-row">
-        <p>© 2026 {profile.name}. Designed and built by me.</p>
+        <p>{t("contact.footer", { name: profile.name })}</p>
         <button
           onClick={toTop}
           className="group inline-flex items-center gap-2 rounded-full border border-line px-4 py-2 font-medium text-ink transition-colors duration-300 hover:border-violet hover:text-violet"
         >
-          Back to top
+          {t("contact.top")}
           <ArrowUp
             size={16}
             className="transition-transform duration-300 group-hover:-translate-y-1"
