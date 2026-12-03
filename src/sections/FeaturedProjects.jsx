@@ -79,7 +79,7 @@ export default function FeaturedProjects() {
           role="group"
           aria-label={t("work.filterLabel")}
         >
-          {FILTERS.filter((f) => f.key !== "mobile").map((f) => (
+          {FILTERS.filter((f) => f.key === "all" || projects.some((p) => p.category === f.key)).map((f) => (
             <button
               key={f.key}
               onClick={() => setActive(f.key)}
@@ -117,6 +117,7 @@ export default function FeaturedProjects() {
                       src={p.image}
                       alt={t("work.imgAlt", { title: p.title })}
                       loading="lazy"
+                      decoding="async"
                       className="aspect-13/8 w-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
                     />
                   </div>

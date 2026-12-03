@@ -137,13 +137,14 @@ export default function Navbar() {
         className={`pointer-events-auto relative flex w-full items-center justify-between overflow-hidden rounded-[28px] border transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
           scrolled
             ? "mt-3 h-14 max-w-200 border-line bg-paper/40 px-3 shadow-[0_10px_40px_rgba(90,60,255,0.22)] ring-1 ring-inset ring-white/10 max-md:backdrop-blur-md backdrop-blur-2xl backdrop-saturate-150"
-            : "mt-0 h-16 max-w-[1680px] border-transparent bg-transparent px-[clamp(0.25rem,4.5vw,6rem)] backdrop-blur-0"
+            : "mt-0 h-16 max-w-[1680px] border-transparent bg-transparent px-[clamp(0.25rem,4.5vw,6rem)] backdrop-blur-0 md:grid md:grid-cols-[1fr_auto_1fr]"
         }`}
       >
         {/* Logo: name collapses into the monogram */}
+        
         <a
           href="#top"
-          className="nav-in flex items-center gap-3"
+          className="nav-in flex items-center gap-3 md:justify-self-start"
           aria-label="Yassine Echadani, home"
         >
           <LogoMark size={40} />
@@ -186,7 +187,7 @@ export default function Navbar() {
         </nav>
 
         {/* Right side */}
-        <div className="nav-in flex items-center gap-3">
+        <div className="nav-in flex items-center gap-3 md:justify-self-end">
           <LangToggle />
           <ThemeToggle />
           <a
