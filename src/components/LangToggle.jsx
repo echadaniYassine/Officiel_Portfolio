@@ -20,6 +20,8 @@ export default function LangToggle() {
           type="button"
           onClick={() => setLang(l)}
           aria-pressed={lang === l}
+          aria-label={l === "en" ? "English" : "Français"}
+          lang={l}
           className={`relative z-10 h-7.5 w-8.5 rounded-full uppercase transition-colors duration-300 ${
             lang === l ? "text-white" : "text-ink/70 hover:text-ink"
           }`}

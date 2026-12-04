@@ -23,11 +23,11 @@
   --surface: #ffffff;
   --line: rgba(43, 20, 5, 0.14);
   --muted: rgba(43, 20, 5, 0.68);
-  --violet: #d9480f; /* main accent: sun orange */
+  --violet: #c2410c;
+  --sun-text: #8f5400;
+  --glow: rgba(194, 65, 12, 0.28);
   --sun: #ffb400;
-  --sun-text: #b36b00;
   --accent2: #ff9f1a;
-  --glow: rgba(217, 72, 15, 0.28);
   color-scheme: light;
   --panel: #2b1405;
   --panel-ink: #fff4e0;
@@ -340,4 +340,21 @@ html.lenis body {
 
 html {
   scrollbar-gutter: stable;
+}
+
+.skip-link {
+  position: fixed;
+  left: 1rem;
+  top: 1rem;
+  z-index: 300;
+  transform: translateY(-200%);
+  padding: 0.75rem 1.25rem;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 500;
+  transition: transform 0.25s;
+}
+.skip-link:focus {
+  transform: translateY(0);
 }

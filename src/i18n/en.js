@@ -76,5 +76,6 @@ export default {
       back: "Back to home",
     },
     loader: { dark: "Entering the galaxy", light: "Waking up the sun" },
+    a11y: { skip: "Skip to content" },
   },
 };

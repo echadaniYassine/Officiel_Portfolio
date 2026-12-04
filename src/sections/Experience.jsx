@@ -262,7 +262,7 @@ export default function Experience() {
           <div className="flex items-center justify-between gap-4">
             <div
               ref={tabsBox}
-              role="tablist"
+              role="group"
               aria-label={t("exp.tablist")}
               className="glass no-scrollbar relative flex min-w-0 gap-1 overflow-x-auto rounded-full p-1.5"
             >
@@ -279,8 +279,7 @@ export default function Experience() {
                 <button
                   key={j.company}
                   ref={(el) => (tabEls.current[i] = el)}
-                  role="tab"
-                  aria-selected={active === i}
+                  aria-pressed={active === i}
                   onClick={() => onTab(i)}
                   className={`relative z-10 flex items-center gap-2 whitespace-nowrap rounded-full px-4 py-2 text-sm font-medium transition-colors duration-300 md:px-5 ${
                     active === i ? "text-white" : "text-ink/70 hover:text-ink"
