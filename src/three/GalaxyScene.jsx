@@ -4,6 +4,7 @@ import { Float, Stars, PerformanceMonitor } from "@react-three/drei";
 import * as THREE from "three";
 import { useTheme } from "../context/ThemeContext.jsx";
 import { warp } from "../lib/warp.js";
+import { markSceneReady } from "../lib/sceneReady.js";
 
 /* ---------- Camera path: one shot per section ---------- */
 const IDS = ["top", "work", "skills", "experience", "about", "contact"];
@@ -33,6 +34,15 @@ const ORIGIN = new THREE.Vector3(0, 0, 0);
 const LITE =
   typeof window !== "undefined" &&
   (window.matchMedia("(pointer: coarse)").matches || window.innerWidth < 768);
+
+/* Tells the page loader that the 3D scene has drawn its first frames */
+function Ready() {
+  const frames = useRef(0);
+  useFrame(() => {
+    if (++frames.current === 4) markSceneReady();
+  });
+  return null;
+}
 
 /* The v1 rig: it measures every frame, which gave the smooth scroll you liked */
 function Rig() {
@@ -522,6 +532,7 @@ export default function GalaxyScene() {
         onIncline={() => setDpr(LITE ? 1 : 1.5)}
       />
       <Rig />
+      <Ready />
       {theme === "dark" ? (
         <Reveal key="galaxy">
           <Galaxy count={count} />

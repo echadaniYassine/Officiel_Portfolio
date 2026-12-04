@@ -76,6 +76,7 @@ export default {
       text: "Cette page a dérivé hors de son orbite. Le lien est peut-être cassé, ou la page a été déplacée.",
       back: "Retour à l’accueil",
     },
+    loader: { dark: "Entrée dans la galaxie", light: "Le soleil se lève" },
   },
 
   // French versions of the content. Anything missing here falls back to English.

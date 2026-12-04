@@ -75,5 +75,6 @@ export default {
       text: "This page drifted out of orbit. The link may be broken, or the page may have moved.",
       back: "Back to home",
     },
+    loader: { dark: "Entering the galaxy", light: "Waking up the sun" },
   },
 };

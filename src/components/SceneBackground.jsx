@@ -1,4 +1,5 @@
-import { Component, lazy, Suspense, useState } from "react";
+import { Component, lazy, Suspense, useEffect, useState } from "react";
+import { markSceneReady } from "../lib/sceneReady.js";
 
 const GalaxyScene = lazy(() => import("../three/GalaxyScene.jsx"));
 
@@ -22,6 +23,7 @@ class Boundary extends Component {
   }
   componentDidCatch(err) {
     console.warn("3D scene disabled:", err);
+    markSceneReady(); // don't keep the loader waiting for a scene that will never draw
   }
   render() {
     return this.state.failed ? null : this.props.children;
@@ -30,6 +32,11 @@ class Boundary extends Component {
 
 export default function SceneBackground() {
   const [enabled] = useState(canRender3D);
+
+  useEffect(() => {
+    if (!enabled) markSceneReady();
+  }, [enabled]);
+
   if (!enabled) return null;
 
   return (

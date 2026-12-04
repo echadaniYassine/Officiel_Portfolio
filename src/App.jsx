@@ -10,6 +10,7 @@ import SceneBackground from "./components/SceneBackground.jsx";
 import ThemeTransition from "./components/ThemeTransition.jsx";
 import Home from "./pages/Home.jsx";
 import NotFound from "./pages/NotFound.jsx";
+import Loader from "./components/Loader.jsx";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -32,6 +33,7 @@ export default function App() {
 
   return (
     <>
+      <Loader />
       <Analytics />
       <Aurora />
       <ThemeTransition />

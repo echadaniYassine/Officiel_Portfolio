@@ -337,3 +337,7 @@ html.lenis body {
     filter: blur(70px);
   }
 }
+
+html {
+  scrollbar-gutter: stable;
+}
