@@ -58,7 +58,8 @@ export default {
     contact: {
       eyebrow: "05 — Contact",
       words: ["Travaillons", "ensemble."],
-      badge: "En poste chez ASIC · ouvert aux projets freelance et aux nouvelles opportunités",
+      badge:
+        "En poste chez ASIC · ouvert aux projets freelance et aux nouvelles opportunités",
       hello: "Écrivez-moi",
       copy: "Copier l’e-mail",
       copied: "Copié !",
@@ -68,6 +69,12 @@ export default {
       time: "Heure locale",
       footer: "© 2026 {name}. Conçu et développé par moi.",
       top: "Retour en haut",
+    },
+    notFound: {
+      eyebrow: "Erreur 404",
+      title: "Perdu dans l’espace",
+      text: "Cette page a dérivé hors de son orbite. Le lien est peut-être cassé, ou la page a été déplacée.",
+      back: "Retour à l’accueil",
     },
   },
 
@@ -83,13 +90,32 @@ export default {
       French: "Français · Intermédiaire",
       English: "Anglais · Courant",
     },
-    certifications: { "Advanced JavaScript": "JavaScript avancé · Orange Digital Center" },
+    certifications: {
+      "Advanced JavaScript": "JavaScript avancé · Orange Digital Center",
+    },
 
     education: [
-      { degree: "Cycle ingénieur en génie logiciel", location: "Rabat, Maroc", period: "Oct. 2026 — Juil. 2028" },
-      { degree: "Licence en génie informatique", location: "Rabat, Maroc", period: "Oct. 2025 — Juil. 2026" },
-      { degree: "Technicien spécialisé en développement digital, option web full stack", location: "Rabat, Maroc", period: "Sept. 2022 — Juil. 2024" },
-      { degree: "Baccalauréat scientifique (SVT)", location: "Témara, Maroc", period: "2022" },
+      {
+        degree: "Cycle ingénieur en génie logiciel",
+        location: "Rabat, Maroc",
+        period: "Oct. 2026 — Juil. 2028",
+      },
+      {
+        degree: "Licence en génie informatique",
+        location: "Rabat, Maroc",
+        period: "Oct. 2025 — Juil. 2026",
+      },
+      {
+        degree:
+          "Technicien spécialisé en développement digital, option web full stack",
+        location: "Rabat, Maroc",
+        period: "Sept. 2022 — Juil. 2024",
+      },
+      {
+        degree: "Baccalauréat scientifique (SVT)",
+        location: "Témara, Maroc",
+        period: "2022",
+      },
     ],
 
     experience: [
@@ -136,49 +162,63 @@ export default {
       wordpress: { long: "📝 Sites WordPress", short: "📝 WordPress" },
       mobile: { long: "📱 Applications mobiles", short: "📱 Mobile" },
     },
-    status: { completed: "Terminé", "in-progress": "En cours", planning: "Planification" },
+    status: {
+      completed: "Terminé",
+      "in-progress": "En cours",
+      planning: "Planification",
+    },
 
     projects: {
       1: {
         title: "OKY WebCraft — Vitrine d’agence digitale",
-        description: "Un site web moderne en React pour l’agence Oky WebCraft, conçu pour présenter ses services, avec une interface conviviale, des animations fluides et un design responsive pour une expérience client engageante.",
+        description:
+          "Un site web moderne en React pour l’agence Oky WebCraft, conçu pour présenter ses services, avec une interface conviviale, des animations fluides et un design responsive pour une expérience client engageante.",
       },
       // TODO: Shopping Store and Trone Game still use template text in projects.js. Fix both languages.
       2: {
         title: "Shopping Store",
-        description: "Un outil intuitif de gestion de projets avec glisser-déposer, fonctions de collaboration d’équipe, suivi du temps et analyses détaillées pour mesurer la productivité.",
+        description:
+          "Un outil intuitif de gestion de projets avec glisser-déposer, fonctions de collaboration d’équipe, suivi du temps et analyses détaillées pour mesurer la productivité.",
       },
       3: {
         title: "Trone Game — Plateforme de jeu multijoueur",
-        description: "Une application de chat complète avec appels vidéo, partage de fichiers, discussions de groupe et notifications en temps réel. Développée avec Socket.io pour une communication fluide.",
+        description:
+          "Une application de chat complète avec appels vidéo, partage de fichiers, discussions de groupe et notifications en temps réel. Développée avec Socket.io pour une communication fluide.",
       },
       4: {
         title: "School Management — Plateforme éducative",
-        description: "Une plateforme complète pour les établissements scolaires : inscription des élèves, gestion des cours, suivi des performances, suivi des présences et communication fluide entre enseignants, élèves et parents.",
+        description:
+          "Une plateforme complète pour les établissements scolaires : inscription des élèves, gestion des cours, suivi des performances, suivi des présences et communication fluide entre enseignants, élèves et parents.",
       },
       5: {
         title: "Interstellar Tours",
-        description: "Un site WordPress proposant des services de transport sur mesure à Tanger, dont le transport VIP, le tourisme d’affaires et une flotte de véhicules variée pour tous les besoins.",
+        description:
+          "Un site WordPress proposant des services de transport sur mesure à Tanger, dont le transport VIP, le tourisme d’affaires et une flotte de véhicules variée pour tous les besoins.",
       },
       6: {
         title: "Asian Taste — Landing page de présentation de plats",
-        description: "Une landing page responsive et visuellement attrayante, réalisée avec React et inspirée de l’esthétique asiatique, optimisée pour la performance et la conversion.",
+        description:
+          "Une landing page responsive et visuellement attrayante, réalisée avec React et inspirée de l’esthétique asiatique, optimisée pour la performance et la conversion.",
       },
       7: {
         title: "Twareg eSports — Site d’une organisation d’esport",
-        description: "Une plateforme élégante et informative développée pour Twareg eSports, une équipe d’esport marocaine de premier plan. Le site présente son histoire, ses succès et ses divisions (League of Legends, FIFA, PUBG), avec un accent sur la performance, le design moderne et l’engagement des utilisateurs.",
+        description:
+          "Une plateforme élégante et informative développée pour Twareg eSports, une équipe d’esport marocaine de premier plan. Le site présente son histoire, ses succès et ses divisions (League of Legends, FIFA, PUBG), avec un accent sur la performance, le design moderne et l’engagement des utilisateurs.",
       },
       8: {
         title: "Twiza Pack1 — Plateforme e-commerce artisanale",
-        description: "Une solution de boutique en ligne pour les artisans et petites entreprises marocaines. Elle permet de présenter et vendre des produits faits main via une interface simple, localisée et adaptée au mobile.",
+        description:
+          "Une solution de boutique en ligne pour les artisans et petites entreprises marocaines. Elle permet de présenter et vendre des produits faits main via une interface simple, localisée et adaptée au mobile.",
       },
       9: {
         title: "Trendify — Plateforme e-commerce",
-        description: "Une application e-commerce moderne développée avec React et Node.js, avec une interface élégante, une gestion des produits en temps réel et un paiement sécurisé et évolutif.",
+        description:
+          "Une application e-commerce moderne développée avec React et Node.js, avec une interface élégante, une gestion des produits en temps réel et un paiement sécurisé et évolutif.",
       },
       10: {
         title: "Mirriah.pro — Site portfolio personnel",
-        description: "Un site portfolio professionnel et soigné pour présenter les projets, compétences et l’image de marque de Mirriah. Mise en page claire, navigation intuitive et design responsive pour valoriser ses réalisations avec élégance.",
+        description:
+          "Un site portfolio professionnel et soigné pour présenter les projets, compétences et l’image de marque de Mirriah. Mise en page claire, navigation intuitive et design responsive pour valoriser ses réalisations avec élégance.",
       },
     },
 

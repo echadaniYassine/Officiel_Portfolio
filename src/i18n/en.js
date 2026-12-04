@@ -69,5 +69,11 @@ export default {
       footer: "© 2026 {name}. Designed and built by me.",
       top: "Back to top",
     },
+    notFound: {
+      eyebrow: "Error 404",
+      title: "Lost in space",
+      text: "This page drifted out of orbit. The link may be broken, or the page may have moved.",
+      back: "Back to home",
+    },
   },
 };
