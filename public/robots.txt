@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: http://yassine-echadani.vercel.app/sitemap.xml

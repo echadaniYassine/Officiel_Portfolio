@@ -7,7 +7,8 @@
     <!-- Theme: set before first paint so there is no flash -->
     <script>
       try {
-        document.documentElement.dataset.theme = localStorage.getItem("theme") || "dark";
+        document.documentElement.dataset.theme =
+          localStorage.getItem("theme") || "dark";
       } catch (e) {
         document.documentElement.dataset.theme = "dark";
       }
@@ -27,14 +28,25 @@
 
     <!-- Link previews (WhatsApp, LinkedIn, Slack, X) -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Yassine Echadani | Software Engineering Student &amp; PHP Developer" />
+    <meta
+      property="og:title"
+      content="Yassine Echadani | Software Engineering Student &amp; PHP Developer"
+    />
     <meta
       property="og:description"
       content="Full-stack projects with Laravel, React, and Spring Boot. Scroll through a 3D galaxy to see my work."
     />
     <!-- Replace with your real domain, then add a 1200x630 image at public/og-image.png -->
-    <!-- <meta property="og:url" content="https://your-domain.com/" /> -->
-    <!-- <meta property="og:image" content="https://your-domain.com/og-image.png" /> -->
+    <meta property="og:url" content="https://yassine-echadani.vercel.app/" />
+    <meta property="og:image" content="https://yassine-echadani.vercel.app/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Yassine Echadani, PHP developer and software engineering student"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://yassine-echadani.vercel.app/og-image.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
 
     <!-- Structured data: helps Google understand who you are -->
@@ -44,12 +56,19 @@
         "@type": "Person",
         "name": "Yassine Echadani",
         "jobTitle": "PHP Developer",
-        "worksFor": { "@type": "Organization", "name": "Africa System Information Consulting (ASIC)" },
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Africa System Information Consulting (ASIC)"
+        },
         "alumniOf": [
           { "@type": "CollegeOrUniversity", "name": "École HighTech Rabat" },
           { "@type": "EducationalOrganization", "name": "ISTA NTIC" }
         ],
-        "address": { "@type": "PostalAddress", "addressLocality": "Témara", "addressCountry": "MA" },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Témara",
+          "addressCountry": "MA"
+        },
         "sameAs": [
           "https://github.com/echadaniYassine",
           "https://www.linkedin.com/in/yassineechadani-5904b8268",
@@ -69,7 +88,10 @@
   </head>
   <body>
     <div id="root"></div>
-    <noscript>This portfolio needs JavaScript to run. Contact: echadaniyassine@gmail.com</noscript>
+    <noscript
+      >This portfolio needs JavaScript to run. Contact:
+      echadaniyassine@gmail.com</noscript
+    >
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
