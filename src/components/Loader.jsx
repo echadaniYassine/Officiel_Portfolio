@@ -4,10 +4,9 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import LogoMark from "./LogoMark.jsx";
 import { useLang } from "../context/LangContext.jsx";
 import { useTheme } from "../context/ThemeContext.jsx";
-import { onSceneReady } from "../lib/sceneReady.js";
 
-const MIN = 900; // shortest time the loader stays, in ms
-const MAX = 6000; // never block the page longer than this
+const MIN = 600; // shortest time the loader stays, in ms
+const MAX = 3500; // never block the page longer than this
 const OUT = 900; // length of the exit animation, in ms
 
 export default function Loader() {
@@ -29,12 +28,10 @@ export default function Loader() {
     const flags = {
       fonts: !document.fonts,
       load: document.readyState === "complete",
-      scene: false,
     };
     document.fonts?.ready.then(() => (flags.fonts = true)).catch(() => (flags.fonts = true));
     const onLoad = () => (flags.load = true);
     window.addEventListener("load", onLoad);
-    const offScene = onSceneReady(() => (flags.scene = true));
 
     const start = performance.now();
     let shown = 0;
@@ -58,8 +55,8 @@ export default function Loader() {
 
     const tick = (now) => {
       const elapsed = now - start;
-      const ready = flags.fonts && flags.load && flags.scene;
-      const real = 8 + (flags.fonts ? 22 : 0) + (flags.load ? 30 : 0) + (flags.scene ? 40 : 0);
+      const ready = flags.fonts && flags.load;
+      const real = 8 + (flags.fonts ? 42 : 0) + (flags.load ? 50 : 0);
       const timed = Math.min(elapsed / MIN, 1) * 100;
       const target = ready ? timed : Math.min(real, timed, 92);
       shown += (target - shown) * 0.14;
@@ -76,7 +73,6 @@ export default function Loader() {
       cancelAnimationFrame(raf);
       clearTimeout(exitTimer);
       window.removeEventListener("load", onLoad);
-      offScene();
       document.documentElement.style.overflow = "";
       gsap.globalTimeline.resume();
     };

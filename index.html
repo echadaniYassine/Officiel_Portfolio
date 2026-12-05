@@ -14,12 +14,13 @@
       }
     </script>
 
-    <title>Yassine Echadani | Software Engineer</title>
+    <title>Yassine Echadani | PHP Developer &amp; Engineering Student</title>
     <meta
       name="description"
       content="Portfolio of Yassine Echadani: PHP developer at ASIC and software engineering student at HighTech Rabat. Full-stack projects with Laravel, React, and Spring Boot."
     />
     <meta name="author" content="Yassine Echadani" />
+    <link rel="canonical" href="https://yassine-echadani.vercel.app/" />
 
     <!-- Icons and browser colors -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -28,15 +29,17 @@
 
     <!-- Link previews (WhatsApp, LinkedIn, Slack, X) -->
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Yassine Echadani" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="fr_FR" />
     <meta
       property="og:title"
-      content="Yassine Echadani | Software Engineering Student &amp; PHP Developer"
+      content="Yassine Echadani | PHP Developer &amp; Engineering Student"
     />
     <meta
       property="og:description"
       content="Full-stack projects with Laravel, React, and Spring Boot. Scroll through a 3D galaxy to see my work."
     />
-    <!-- Replace with your real domain, then add a 1200x630 image at public/og-image.png -->
     <meta property="og:url" content="https://yassine-echadani.vercel.app/" />
     <meta property="og:image" content="https://yassine-echadani.vercel.app/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
@@ -47,7 +50,6 @@
     />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://yassine-echadani.vercel.app/og-image.jpg" />
-    <meta name="twitter:card" content="summary_large_image" />
 
     <!-- Structured data: helps Google understand who you are -->
     <script type="application/ld+json">
@@ -78,13 +80,21 @@
       }
     </script>
 
-    <!-- Fonts -->
+    <!-- Fonts: loaded without blocking the first paint -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;600;800&family=DM+Sans:wght@400;500&display=swap"
       rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;600;800&family=DM+Sans:wght@400;500&display=swap"
+      media="print"
+      onload="this.media='all'"
     />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;600;800&family=DM+Sans:wght@400;500&display=swap"
+      />
+    </noscript>
   </head>
   <body>
     <div id="root"></div>

@@ -33,8 +33,10 @@ const ORIGIN = new THREE.Vector3(0, 0, 0);
 // Phones and tablets: a lighter scene so scrolling stays smooth
 const LITE =
   typeof window !== "undefined" &&
-  (window.matchMedia("(pointer: coarse)").matches || window.innerWidth < 768);
-
+  (window.matchMedia("(pointer: coarse)").matches ||
+    window.innerWidth < 768 ||
+    (navigator.hardwareConcurrency ?? 8) <= 4 ||
+    (navigator.deviceMemory ?? 8) <= 4);
 /* Tells the page loader that the 3D scene has drawn its first frames */
 function Ready() {
   const frames = useRef(0);
