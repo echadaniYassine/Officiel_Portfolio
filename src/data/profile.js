@@ -94,7 +94,7 @@ export const experience = [
   {
     company: "Station A Corporation",
     role: "WordPress Developer",
-    period: "Mars 2025 — Jul 2025",
+    period: "Mar 2025 — Jul 2025",
     location: "Rabat, Morocco",
     type: "Internship",
     url: "https://stationa.co/",
