@@ -358,3 +358,14 @@ html {
 .skip-link:focus {
   transform: translateY(0);
 }
+
+@media (hover: hover) and (pointer: fine) {
+  html.has-cursor,
+  html.has-cursor a,
+  html.has-cursor button,
+  html.has-cursor [role='button'],
+  html.has-cursor label,
+  html.has-cursor summary {
+    cursor: none;
+  }
+}

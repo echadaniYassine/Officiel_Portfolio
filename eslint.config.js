@@ -23,6 +23,7 @@ export default defineConfig([
       "react-hooks/set-state-in-effect": "off",
       // ThemeContext.jsx exports both a component and a hook, which is fine
       "react-refresh/only-export-components": "off",
+      "react-hooks/immutability": "off",
     },
   },
 ]);

@@ -6,6 +6,7 @@ import { projects } from "../data/projects.js";
 import { FILTERS } from "../data/filters.js";
 import { STATUS_CONFIG } from "../data/statusConfig.js";
 import { useLang } from "../context/LangContext.jsx";
+import Tilt from "../components/Tilt.jsx";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -70,7 +71,9 @@ export default function FeaturedProjects() {
         <div>
           <p className="eyebrow">{t("work.eyebrow")}</p>
           <h2 className="section-title mb-0!">
-           {t("work.title")[0]}<br />{t("work.title")[1]}
+            {t("work.title")[0]}
+            <br />
+            {t("work.title")[1]}
           </h2>
         </div>
 
@@ -79,7 +82,10 @@ export default function FeaturedProjects() {
           role="group"
           aria-label={t("work.filterLabel")}
         >
-          {FILTERS.filter((f) => f.key === "all" || projects.some((p) => p.category === f.key)).map((f) => (
+          {FILTERS.filter(
+            (f) =>
+              f.key === "all" || projects.some((p) => p.category === f.key),
+          ).map((f) => (
             <button
               key={f.key}
               onClick={() => setActive(f.key)}
@@ -90,108 +96,114 @@ export default function FeaturedProjects() {
                   : "border-line hover:border-violet hover:text-violet"
               }`}
             >
-              <span className="md:hidden">{tr(["filters", f.key, "short"], f.shortLabel)}</span>
-              <span className="hidden md:inline">{tr(["filters", f.key, "long"], f.label)}</span>
+              <span className="md:hidden">
+                {tr(["filters", f.key, "short"], f.shortLabel)}
+              </span>
+              <span className="hidden md:inline">
+                {tr(["filters", f.key, "long"], f.label)}
+              </span>
             </button>
           ))}
         </div>
       </div>
 
       {/* Pinned area: cards + progress bar */}
-      <div ref={pin}>
-        <div className="overflow-hidden motion-reduce:overflow-x-auto">
-          <ul
-            ref={track}
-            className="flex w-max gap-8"
-            style={{ paddingInline: SIDE }}
-          >
-            {visible.map((p) => {
-              const status = STATUS_CONFIG[p.status];
-              return (
-                <li
-                  key={p.id}
-                  className="glass flex w-[min(86vw,560px)] shrink-0 snap-start flex-col gap-5 rounded-4xl p-5 group transition-[translate,box-shadow,border-color] duration-300 hover:-translate-y-1.5 hover:border-violet/60 hover:shadow-[0_24px_60px_var(--glow)]"
-                >
-                  <div className="overflow-hidden rounded-[22px]">
-                    <img
-                      src={p.image}
-                      alt={t("work.imgAlt", { title: p.title })}
-                      loading="lazy"
-                      decoding="async"
-                      className="aspect-13/8 w-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
-                    />
-                  </div>
+      <Tilt className="rounded-3xl">
+        <div ref={pin}>
+          <div className="overflow-hidden motion-reduce:overflow-x-auto">
+            <ul
+              ref={track}
+              className="flex w-max gap-8"
+              style={{ paddingInline: SIDE }}
+            >
+              {visible.map((p) => {
+                const status = STATUS_CONFIG[p.status];
+                return (
+                  <li
+                    key={p.id}
+                    className="glass flex w-[min(86vw,560px)] shrink-0 snap-start flex-col gap-5 rounded-4xl p-5 group transition-[translate,box-shadow,border-color] duration-300 hover:-translate-y-1.5 hover:border-violet/60 hover:shadow-[0_24px_60px_var(--glow)]"
+                  >
+                    <div className="overflow-hidden rounded-[22px]">
+                      <img
+                        src={p.image}
+                        alt={t("work.imgAlt", { title: p.title })}
+                        loading="lazy"
+                        decoding="async"
+                        className="aspect-13/8 w-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                      />
+                    </div>
 
-                  <div className="flex flex-wrap items-center gap-2.5 text-sm">
-                    <span>{p.year}</span>
-                    <span
-                      className={`rounded-full px-3 py-0.5 text-xs font-medium ${status.className}`}
-                    >
-                      {status.icon} {tr(["status", p.status], status.label)}
-                    </span>
-                    {p.featured && (
-                      <span className="rounded-full bg-sun px-3 py-0.5 text-xs font-medium text-[#17143a]">
-                        {t("work.featured")}
+                    <div className="flex flex-wrap items-center gap-2.5 text-sm">
+                      <span>{p.year}</span>
+                      <span
+                        className={`rounded-full px-3 py-0.5 text-xs font-medium ${status.className}`}
+                      >
+                        {status.icon} {tr(["status", p.status], status.label)}
                       </span>
-                    )}
-                  </div>
+                      {p.featured && (
+                        <span className="rounded-full bg-sun px-3 py-0.5 text-xs font-medium text-[#17143a]">
+                          {t("work.featured")}
+                        </span>
+                      )}
+                    </div>
 
-                  <h3 className="text-[1.75rem] font-semibold leading-[1.1]">
-                    {tr(["projects", p.id, "title"], p.title)}
-                  </h3>
-                  <p className="line-clamp-3 text-[0.95rem] leading-relaxed text-muted">
-                    {tr(["projects", p.id, "description"], p.description)}
-                  </p>
+                    <h3 className="text-[1.75rem] font-semibold leading-[1.1]">
+                      {tr(["projects", p.id, "title"], p.title)}
+                    </h3>
+                    <p className="line-clamp-3 text-[0.95rem] leading-relaxed text-muted">
+                      {tr(["projects", p.id, "description"], p.description)}
+                    </p>
 
-                  <ul className="flex flex-wrap gap-1.5">
-                    {p.tech.map((t) => (
-                      <li
-                        key={t}
-                        className="rounded-full border border-line px-3 py-0.5 text-xs"
-                      >
-                        {t}
-                      </li>
-                    ))}
-                  </ul>
+                    <ul className="flex flex-wrap gap-1.5">
+                      {p.tech.map((t) => (
+                        <li
+                          key={t}
+                          className="rounded-full border border-line px-3 py-0.5 text-xs"
+                        >
+                          {t}
+                        </li>
+                      ))}
+                    </ul>
 
-                  <div className="mt-auto flex gap-6 pt-1 text-sm font-medium">
-                    {p.liveLink && (
-                      <a
-                        href={p.liveLink}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="text-violet hover:underline"
-                      >
-                        {t("work.live")} ↗
-                      </a>
-                    )}
-                    {p.githubLink && (
-                      <a
-                        href={p.githubLink}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="hover:text-violet"
-                      >
-                        {t("work.code")}
-                      </a>
-                    )}
-                  </div>
-                </li>
-              );
-            })}
-          </ul>
-        </div>
+                    <div className="mt-auto flex gap-6 pt-1 text-sm font-medium">
+                      {p.liveLink && (
+                        <a
+                          href={p.liveLink}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="text-violet hover:underline"
+                        >
+                          {t("work.live")} ↗
+                        </a>
+                      )}
+                      {p.githubLink && (
+                        <a
+                          href={p.githubLink}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="hover:text-violet"
+                        >
+                          {t("work.code")}
+                        </a>
+                      )}
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
 
-        <div className="wrap mt-6 md:mt-10">
-          <div className="h-0.75 w-full bg-line">
-            <div
-              ref={bar}
-              className="h-full bg-sun"
-              style={{ transformOrigin: "left", transform: "scaleX(0.12)" }}
-            />
+          <div className="wrap mt-6 md:mt-10">
+            <div className="h-0.75 w-full bg-line">
+              <div
+                ref={bar}
+                className="h-full bg-sun"
+                style={{ transformOrigin: "left", transform: "scaleX(0.12)" }}
+              />
+            </div>
           </div>
         </div>
-      </div>
+      </Tilt>
     </section>
   );
 }

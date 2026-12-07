@@ -11,6 +11,7 @@ import ThemeTransition from "./components/ThemeTransition.jsx";
 import Home from "./pages/Home.jsx";
 import NotFound from "./pages/NotFound.jsx";
 import Loader from "./components/Loader.jsx";
+import CustomCursor from './components/CustomCursor'
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -37,6 +38,7 @@ export default function App() {
       <Analytics />
       <Aurora />
       <ThemeTransition />
+      <CustomCursor />
       <LiveFavicon />
       <SceneBackground />
       <Routes>
