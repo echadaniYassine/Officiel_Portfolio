@@ -137,8 +137,8 @@ export default function About() {
             ease: "none",
             scrollTrigger: {
               trigger: q(".ab-bio")[0],
-              start: "top 80%",
-              end: "bottom 45%",
+              start: "top 85%",
+              end: "bottom 68%",
               scrub: 0.6,
             },
           });
@@ -238,22 +238,23 @@ export default function About() {
 
               <dl className="grid grid-cols-3 gap-4">
                 {profile.stats.map((s, i) => (
-                  <div key={s.label} className="ab-stat">
-                    <span className="ab-statline mb-3 block h-px origin-left bg-linear-to-r from-sun to-transparent" />
+                  <div key={s.label} className="ab-stat flex flex-col-reverse">
+                    <dt className="mt-1 text-sm">
+                      {tr(["stats", i], s.label)}
+                    </dt>
                     <dd className="font-display text-5xl font-extrabold leading-none text-sun">
+                      <span className="ab-statline mb-3 block h-px origin-left bg-linear-to-r from-sun to-transparent" />
                       <span className="ab-count" data-v={s.value}>
                         {s.value}
                       </span>
                       {s.suffix}
                     </dd>
-                    <dt className="mt-1 text-sm">
-                      {tr(["stats", i], s.label)}
-                    </dt>
                   </div>
                 ))}
               </dl>
               <div className="ab-stat mt-8 grid gap-3 text-sm">
-                <p className="flex flex-wrap items-center gap-2">
+                <p className="hidden flex-wrap items-center gap-2 md:flex">
+                  {" "}
                   <Languages
                     size={16}
                     className="text-sun"

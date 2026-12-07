@@ -4,7 +4,7 @@ export const projects = [
     title: "OKY WebCraft — Digital Agency Showcase",
     description:
       "A modern React-based website for Oky WebCraft Agency, designed to showcase the agency's services, with a user-friendly interface, smooth animations, and responsive design for an engaging client experience.",
-    image: "/images/img5.png",
+    image: "/images/img5.webp",
     category: "landingPage",
     tech: ["React", "CSS3", "I18n", "Framer Motion"],
     liveLink: "https://oky-webcraft.vercel.app/",
@@ -18,7 +18,7 @@ export const projects = [
     title: "Asian Taste — Dish Showcase Landing Page",
     description:
       "A visually engaging and responsive landing page built with React, inspired by Asian design aesthetics, optimized for fast performance and lead conversion.",
-    image: "/images/img7.png",
+    image: "/images/img7.webp",
     category: "landingPage",
     tech: ["React", "CSS3", "Framer Motion"],
     liveLink: "https://asian-taste-one.vercel.app/",
@@ -32,7 +32,7 @@ export const projects = [
     title: "Trendify — E‑Commerce Platform",
     description:
       "A modern e-commerce web application built with React and Node.js, featuring a sleek user interface, real-time product management, and secure, scalable checkout functionality.",
-    image: "/images/img6.png",
+    image: "/images/img6.webp",
     category: "fullstack",
     tech: ["React.js", "Express", "MongoDB", "CSS3", "NodeJS"],
     liveLink: "https://trendify-frontend-nine.vercel.app/",

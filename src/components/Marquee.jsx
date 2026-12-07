@@ -2,7 +2,7 @@ const words = ["React", "Laravel", "Spring Boot", "Next.js", "PHP", "Java", "Tai
 const row = words.map((w, i) => (
   <li key={w} className="flex items-center gap-10 md:gap-14">
     <span
-      className={`font-display text-[clamp(3rem,8vw,6.5rem)] font-extrabold leading-none tracking-tight ${
+      className={`font-display text-[clamp(2.2rem,8vw,6.5rem)] font-extrabold leading-none tracking-tight ${
         i % 2 ? "text-outline" : ""
       }`}
     >

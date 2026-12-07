@@ -106,7 +106,12 @@ function Rig() {
     pos.x += m.x * 1.6;
     pos.y += m.y * 1.0;
     const aspect = size.width / size.height;
-    if (aspect < 1) pos.multiplyScalar(1 + (1 - aspect) * 0.35);
+    if (aspect < 1) {
+      // Phones: pull the camera back further during the Skills shot so the sun doesn't cover the text
+      const idx = u.current * IDS.length;
+      const near = Math.max(0, 1 - Math.abs(idx - 2.5) / 1.3);
+      pos.multiplyScalar(1 + (1 - aspect) * 0.35 + near * (1 - aspect) * 1.2);
+    }
 
     if (size.width < 768) look.x *= 0.25; // keep the galaxy centered on phones
 

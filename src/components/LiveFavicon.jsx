@@ -27,7 +27,10 @@ export default function LiveFavicon() {
     };
 
     // Reduced motion: one still frame
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    if (
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+      window.matchMedia("(pointer: coarse)").matches
+    ) {
       paint(0.7);
       return;
     }

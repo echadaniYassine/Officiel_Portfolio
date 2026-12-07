@@ -296,7 +296,7 @@ export default function Experience() {
               ))}
             </div>
 
-            <p className="shrink-0 text-sm text-muted">
+            <p className="hidden shrink-0 text-sm text-muted sm:block">
               <span className="font-display text-xl font-extrabold text-ink">
                 0{active + 1}
               </span>{" "}

@@ -67,17 +67,6 @@ export default function Contact() {
             0.1,
           )
           .from(
-            ".ct-badge",
-            {
-              opacity: 0,
-              y: 16,
-              scale: 0.9,
-              duration: 0.6,
-              ease: "back.out(2)",
-            },
-            0.5,
-          )
-          .from(
             ".ct-mail",
             {
               opacity: 0,

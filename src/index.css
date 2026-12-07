@@ -369,3 +369,8 @@ html {
     cursor: none;
   }
 }
+
+/* Text on violet surfaces: dark text in the dark theme (white fails contrast on lavender) */
+[data-theme="dark"] .text-white {
+  color: #0b0920;
+}

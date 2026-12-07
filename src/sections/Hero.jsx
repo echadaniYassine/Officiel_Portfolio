@@ -91,9 +91,7 @@ export default function Hero() {
     >
       <div className="wrap grid w-full items-end gap-8 md:grid-cols-[1.2fr_1fr]">
         <div>
-          <p className="eyebrow hero-fade mb-1!">
-            {t("hero.eyebrow")}
-          </p>
+          <p className="eyebrow hero-fade mb-1!">{t("hero.eyebrow")}</p>
           <p className="hero-fade mb-6 text-sm font-medium uppercase tracking-[0.14em] text-muted">
             {t("hero.role")}
           </p>
@@ -115,7 +113,7 @@ export default function Hero() {
           </h1>
 
           <p className="hero-fade mb-8 mt-7 max-w-lg text-lg text-muted">
-           {t("hero.text")}
+            {t("hero.text")}
           </p>
 
           <div className="hero-fade flex flex-wrap gap-3">
@@ -130,7 +128,6 @@ export default function Hero() {
                 className="relative transition-transform duration-300 group-hover:translate-x-1.5"
               />
             </a>
-
             <a
               href="#contact"
               className="magnetic group relative inline-flex items-center gap-2 overflow-hidden rounded-full border-[1.5px] border-ink px-6 py-3.5 font-medium transition-colors duration-300 hover:text-paper"
@@ -145,21 +142,23 @@ export default function Hero() {
                 className="relative transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
               />
             </a>
-            <CvButton />
+            <div className="flex w-full justify-center md:w-auto">
+              <CvButton />
+            </div>{" "}
           </div>
 
-          <ul className="mt-10 flex flex-wrap gap-2.5">
+          <ul className="mt-10 flex flex-wrap gap-2.5 max-md:justify-center">
             {skills.map(({ label, icons }) => (
               <li
                 key={label}
-                className="hero-chip glass group flex items-center gap-2.5 rounded-full px-4 py-2 text-sm font-medium transition-[translate,border-color,box-shadow] duration-300 hover:-translate-y-1 hover:border-violet/60 hover:shadow-[0_8px_30px_var(--glow)]"
+                className="hero-chip glass group flex items-center gap-2.5 rounded-full px-3.5 py-2.5 text-sm font-medium md:px-4 md:py-2 transition-[translate,border-color,box-shadow] duration-300 hover:-translate-y-1 hover:border-violet/60 hover:shadow-[0_8px_30px_var(--glow)]"
               >
-                <span className="flex gap-1.5 text-base text-violet transition-transform duration-300 group-hover:scale-110">
+                <span className="flex gap-1.5 text-lg md:text-base text-violet transition-transform duration-300 group-hover:scale-110">
                   {icons.map((Icon, i) => (
                     <Icon key={i} aria-hidden="true" />
                   ))}
                 </span>
-                {tr(["chips", label], label)}
+                <span className="sr-only md:not-sr-only">{tr(["chips", label], label)}</span>
               </li>
             ))}
           </ul>

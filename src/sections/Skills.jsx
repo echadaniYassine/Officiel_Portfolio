@@ -281,7 +281,7 @@ export default function Skills() {
               ref={tabsBox}
               role="group"
               aria-label={t("skills.tablist")}
-              className="glass no-scrollbar relative flex min-w-0 gap-1 overflow-x-auto rounded-full p-1.5"
+              className="glass no-scrollbar relative flex min-w-0 gap-1 overflow-x-auto rounded-full p-1.5 max-sm:mask-[linear-gradient(to_right,#000_86%,transparent)]"
             >
               <span
                 aria-hidden="true"
@@ -307,12 +307,14 @@ export default function Skills() {
               ))}
             </div>
 
-            <p className="shrink-0 text-sm text-muted">
+            <p className="hidden shrink-0 text-sm text-muted sm:block">
               <span className="font-display text-xl font-extrabold text-ink">
                 0{active + 1}
               </span>{" "}
               / 0{N}
-              <span className="ml-3 hidden md:inline">{t("skills.scroll")}</span>
+              <span className="ml-3 hidden md:inline">
+                {t("skills.scroll")}
+              </span>
             </p>
           </div>
 
@@ -404,15 +406,17 @@ export default function Skills() {
                   title={tr(["skillDesc", name], description)}
                   className="sk-card glass group rounded-2xl p-2.5 md:p-4 transition-[translate,box-shadow,border-color] duration-300 hover:-translate-y-1 hover:border-violet/60 hover:shadow-[0_12px_40px_var(--glow)]"
                 >
-                  <div className="flex items-center gap-3">
+                  <div className="flex items-center gap-2 md:gap-3">
                     <span className="sk-icon grid h-8 w-8 shrink-0 md:h-10 md:w-10 place-items-center rounded-xl bg-violet/15 text-violet transition-colors duration-300 group-hover:bg-violet group-hover:text-white">
                       <Icon className="h-5 w-5" aria-hidden="true" />
                     </span>
                     <div className="min-w-0 flex-1">
                       <div className="flex items-baseline justify-between gap-2">
-                        <span className="truncate font-medium">{name}</span>
+                        <span className="truncate text-[0.82rem] font-medium md:text-base">
+                          {name}
+                        </span>{" "}
                         <span
-                          className="sk-pct text-xs tabular-nums text-muted"
+                          className="sk-pct text-[0.65rem] tabular-nums text-muted md:text-xs"
                           data-v={level}
                         >
                           {level}%
