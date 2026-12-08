@@ -172,52 +172,41 @@ export default {
         title: "OKY WebCraft — Vitrine d’agence digitale",
         description:
           "Un site web moderne en React pour l’agence Oky WebCraft, conçu pour présenter ses services, avec une interface conviviale, des animations fluides et un design responsive pour une expérience client engageante.",
+        highlights: [
+          "Animations fluides avec Framer Motion",
+          "Entièrement responsive, du téléphone au bureau",
+          "Interface multilingue (i18n)",
+        ],
       },
-      // TODO: Shopping Store and Trone Game still use template text in projects.js. Fix both languages.
       2: {
-        title: "Shopping Store",
-        description:
-          "Un outil intuitif de gestion de projets avec glisser-déposer, fonctions de collaboration d’équipe, suivi du temps et analyses détaillées pour mesurer la productivité.",
-      },
-      3: {
-        title: "Trone Game — Plateforme de jeu multijoueur",
-        description:
-          "Une application de chat complète avec appels vidéo, partage de fichiers, discussions de groupe et notifications en temps réel. Développée avec Socket.io pour une communication fluide.",
-      },
-      4: {
-        title: "School Management — Plateforme éducative",
-        description:
-          "Une plateforme complète pour les établissements scolaires : inscription des élèves, gestion des cours, suivi des performances, suivi des présences et communication fluide entre enseignants, élèves et parents.",
-      },
-      5: {
-        title: "Interstellar Tours",
-        description:
-          "Un site WordPress proposant des services de transport sur mesure à Tanger, dont le transport VIP, le tourisme d’affaires et une flotte de véhicules variée pour tous les besoins.",
-      },
-      6: {
         title: "Asian Taste — Landing page de présentation de plats",
         description:
           "Une landing page responsive et visuellement attrayante, réalisée avec React et inspirée de l’esthétique asiatique, optimisée pour la performance et la conversion.",
+        highlights: [
+          "Landing page responsive construite avec React",
+          "Sections animées avec Framer Motion",
+          "Pensée pour un chargement rapide et la conversion",
+        ],
       },
-      7: {
-        title: "Twareg eSports — Site d’une organisation d’esport",
-        description:
-          "Une plateforme élégante et informative développée pour Twareg eSports, une équipe d’esport marocaine de premier plan. Le site présente son histoire, ses succès et ses divisions (League of Legends, FIFA, PUBG), avec un accent sur la performance, le design moderne et l’engagement des utilisateurs.",
-      },
-      8: {
-        title: "Twiza Pack1 — Plateforme e-commerce artisanale",
-        description:
-          "Une solution de boutique en ligne pour les artisans et petites entreprises marocaines. Elle permet de présenter et vendre des produits faits main via une interface simple, localisée et adaptée au mobile.",
-      },
-      9: {
+      3: {
         title: "Trendify — Plateforme e-commerce",
         description:
           "Une application e-commerce moderne développée avec React et Node.js, avec une interface élégante, une gestion des produits en temps réel et un paiement sécurisé et évolutif.",
+        highlights: [
+          "Front React avec back-end Express et MongoDB",
+          "Gestion des produits en temps réel",
+          "Paiement sécurisé et évolutif",
+        ],
       },
-      10: {
-        title: "Mirriah.pro — Site portfolio personnel",
+      4: {
+        title: "Kridi — Carnet de crédit pour épiceries de quartier",
         description:
-          "Un site portfolio professionnel et soigné pour présenter les projets, compétences et l’image de marque de Mirriah. Mise en page claire, navigation intuitive et design responsive pour valoriser ses réalisations avec élégance.",
+          "Les petites épiceries notent encore le crédit des clients dans un cahier. Kridi permet d’enregistrer crédits et paiements, de voir chaque solde instantanément, d’envoyer un rappel WhatsApp et d’exporter un relevé PDF, en français ou en arabe.",
+        highlights: [
+          "Chaque requête limitée à la boutique connectée, avec des Policies",
+          "Arabe RTL, y compris le relevé PDF",
+          "Soldes calculés en SQL, montants stockés en décimal",
+        ],
       },
     },
 

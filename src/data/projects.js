@@ -4,7 +4,7 @@ export const projects = [
     title: "OKY WebCraft — Digital Agency Showcase",
     description:
       "A modern React-based website for Oky WebCraft Agency, designed to showcase the agency's services, with a user-friendly interface, smooth animations, and responsive design for an engaging client experience.",
-    image: "/images/img5.webp",
+    image: "/images/webcraft.webp",
     category: "landingPage",
     tech: ["React", "CSS3", "I18n", "Framer Motion"],
     liveLink: "https://oky-webcraft.vercel.app/",
@@ -12,13 +12,18 @@ export const projects = [
     featured: true,
     status: "completed",
     year: "2025",
+    highlights: [
+      "Smooth page animations with Framer Motion",
+      "Fully responsive, from phone to desktop",
+      "Multi-language interface (i18n)",
+    ],
   },
   {
-    id: 6,
+    id: 2,
     title: "Asian Taste — Dish Showcase Landing Page",
     description:
       "A visually engaging and responsive landing page built with React, inspired by Asian design aesthetics, optimized for fast performance and lead conversion.",
-    image: "/images/img7.webp",
+    image: "/images/asian.webp",
     category: "landingPage",
     tech: ["React", "CSS3", "Framer Motion"],
     liveLink: "https://asian-taste-one.vercel.app/",
@@ -26,13 +31,18 @@ export const projects = [
     featured: false,
     status: "completed",
     year: "2024",
+    highlights: [
+      "Responsive landing page built with React",
+      "Animated sections with Framer Motion",
+      "Built for fast loading and lead conversion",
+    ],
   },
   {
-    id: 9,
+    id: 3,
     title: "Trendify — E‑Commerce Platform",
     description:
       "A modern e-commerce web application built with React and Node.js, featuring a sleek user interface, real-time product management, and secure, scalable checkout functionality.",
-    image: "/images/img6.webp",
+    image: "/images/trendify.webp",
     category: "fullstack",
     tech: ["React.js", "Express", "MongoDB", "CSS3", "NodeJS"],
     liveLink: "https://trendify-frontend-nine.vercel.app/",
@@ -40,5 +50,29 @@ export const projects = [
     featured: false,
     status: "completed",
     year: "2024",
+    highlights: [
+      "React front end with an Express and MongoDB back end",
+      "Real-time product management",
+      "Secure, scalable checkout flow",
+    ],
+  },
+  {
+    id: 4,
+    title: "Kridi — Credit Ledger for Neighborhood Shops",
+    description:
+      "Small shops still track customer credit in paper notebooks. Kridi lets a shop owner record credit and payments, see every balance instantly, send a WhatsApp reminder and export a PDF statement, in French or Arabic.",
+    image: "/images/kridi.webp",
+    category: "fullstack",
+    tech: ["Laravel", "PHP", "Tailwind CSS", "MySQL"],
+    liveLink: "https://kridi.alwaysdata.net",
+    githubLink: "https://github.com/echadaniYassine/kridi",
+    featured: true,
+    status: "completed",
+    year: "2026",
+    highlights: [
+      "Every query scoped to the logged-in shop, with Policies",
+      "Arabic RTL, including the PDF statement",
+      "Balances computed in SQL, money stored as decimal",
+    ],
   },
 ];

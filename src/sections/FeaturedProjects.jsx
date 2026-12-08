@@ -143,8 +143,7 @@ export default function FeaturedProjects() {
                         <span
                           className={`rounded-full px-3 py-0.5 text-xs font-medium ${status.className}`}
                         >
-                          {status.icon}{" "}
-                          {tr(["status", p.status], status.label)}
+                          {status.icon} {tr(["status", p.status], status.label)}
                         </span>
                         {p.featured && (
                           <span className="rounded-full bg-sun px-3 py-0.5 text-xs font-medium text-[#17143a]">
@@ -156,9 +155,25 @@ export default function FeaturedProjects() {
                       <h3 className="text-[1.75rem] font-semibold leading-[1.1]">
                         {tr(["projects", p.id, "title"], p.title)}
                       </h3>
-                      <p className="line-clamp-3 text-[0.95rem] leading-relaxed text-muted">
+                      <p className="text-[0.95rem] leading-relaxed text-muted md:line-clamp-4">
                         {tr(["projects", p.id, "description"], p.description)}
                       </p>
+
+                      {p.highlights && (
+                        <ul className="space-y-1.5 text-sm">
+                          {p.highlights.map((h, n) => (
+                            <li key={h} className="flex gap-2">
+                              <span
+                                aria-hidden="true"
+                                className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sun"
+                              />
+                              <span>
+                                {tr(["projects", p.id, "highlights", n], h)}
+                              </span>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
 
                       <ul className="flex flex-wrap gap-1.5">
                         {p.tech.map((tech) => (
