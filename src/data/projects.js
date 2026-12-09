@@ -9,7 +9,7 @@ export const projects = [
     tech: ["React", "CSS3", "I18n", "Framer Motion"],
     liveLink: "https://oky-webcraft.vercel.app/",
     githubLink: "https://github.com/echadaniYassine/project1",
-    featured: true,
+    featured: false,
     status: "completed",
     year: "2025",
     highlights: [
