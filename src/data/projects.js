@@ -75,4 +75,23 @@ export const projects = [
       "Balances computed in SQL, money stored as decimal",
     ],
   },
+  {
+    id: 5,
+    title: "Dossier — Private File Prep for Online Forms",
+    description:
+      "Online forms often ask for one PDF under 1 MB. Dossier turns photos into a PDF, merges PDFs, shrinks a file to the size a site asks for and converts images, all in the browser, so passports and diplomas never leave the device. In English and French.",
+    image: "/images/dossier.webp",
+    category: "webApp",
+    tech: ["Next.js", "React", "Tailwind CSS", "Web Workers", "pdf-lib"],
+    liveLink: "https://dossier-local.vercel.app",
+    githubLink: "https://github.com/echadaniYassine/dossier",
+    featured: true,
+    status: "completed",
+    year: "2026",
+    highlights: [
+      "Files processed in Web Workers, never uploaded",
+      "Hits a target size like 1 MB, or says it can't",
+      "Keyboard accessible, no axe violations, Lighthouse 97–100",
+    ],
+  },
 ];

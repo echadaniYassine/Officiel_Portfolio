@@ -157,6 +157,7 @@ export default {
     filters: {
       all: { long: "🎯 Tous les projets", short: "🎯 Tous" },
       fullstack: { long: "🧩 Applications full-stack", short: "🧩 Full-stack" },
+      webApp: { long: "🛠️ Applications web", short: "🛠️ Web app" },
       landingPage: { long: "🎨 Landing pages", short: "🎨 Landing" },
       wordpress: { long: "📝 Sites WordPress", short: "📝 WordPress" },
       mobile: { long: "📱 Applications mobiles", short: "📱 Mobile" },
@@ -206,6 +207,16 @@ export default {
           "Chaque requête limitée à la boutique connectée, avec des Policies",
           "Arabe RTL, y compris le relevé PDF",
           "Soldes calculés en SQL, montants stockés en décimal",
+        ],
+      },
+      5: {
+        title: "Dossier — Préparer ses fichiers pour les formulaires en ligne",
+        description:
+          "Les formulaires en ligne demandent souvent un seul PDF de moins de 1 Mo. Dossier transforme des photos en PDF, fusionne des PDF, réduit un fichier à la taille demandée et convertit des images, le tout dans le navigateur : passeports et diplômes ne quittent jamais l’appareil. En français et en anglais.",
+        highlights: [
+          "Fichiers traités dans des Web Workers, jamais envoyés",
+          "Atteint une taille cible comme 1 Mo, ou dit qu’il n’y arrive pas",
+          "Accessible au clavier, aucune erreur axe, Lighthouse 97–100",
         ],
       },
     },
