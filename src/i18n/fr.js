@@ -219,6 +219,16 @@ export default {
           "Accessible au clavier, aucune erreur axe, Lighthouse 98–100",
         ],
       },
+      6: {
+        title: "Clipped — Détourage d’images dans le navigateur",
+        description:
+          "Retirez le fond d’une photo sans l’envoyer. Clipped fait tourner le modèle BiRefNet_lite sur votre carte graphique (WebGPU), avec un repli sur le processeur, puis nettoie les bords des cheveux et des poils. Vous pouvez comparer avant et après, corriger au pinceau, mettre un nouveau fond derrière le sujet et exporter en pleine résolution. Fonctionne hors ligne après la première image, en français et en anglais, en thème clair ou sombre.",
+        highlights: [
+          "Les photos ne quittent jamais l’appareil, vérifié requête par requête",
+          "L’affinage des bords fait passer mon jeu de 35 photos de 3,0 à 4,0 sur 4",
+          "Accessible au clavier, aucune erreur axe, Lighthouse 97–100",
+        ],
+      },
     },
 
     skillCats: {

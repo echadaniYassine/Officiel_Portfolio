@@ -94,4 +94,22 @@ export const projects = [
       "Keyboard accessible, no axe violations, Lighthouse 98–100",
     ],
   },
+  {
+    id: 6,
+    title: "Clipped — Background Remover That Runs in Your Browser",
+    description:
+      "Remove the background of a photo without uploading it. Clipped runs the BiRefNet_lite model on your graphics card (WebGPU), with a CPU fallback, then cleans up hair and fur edges. You can compare before and after, fix it with a brush, put a new background behind the subject and export at full resolution. It works offline after the first image, in English and French, in light or dark.",
+    image: "/images/clipped.webp",
+    category: "webApp",
+    tech: ["Next.js", "React", "Tailwind CSS", "WebGPU", "Transformers.js", "Web Workers", "PWA"],
+    githubLink: "https://github.com/echadaniYassine/clipped",
+    featured: true,
+    status: "completed",
+    year: "2026",
+    highlights: [
+      "Photos never leave the device, checked request by request",
+      "Edge refine took my 35-photo test set from 3.0 to 4.0 out of 4",
+      "Keyboard accessible, no axe violations, Lighthouse 97–100",
+    ],
+  },
 ];
