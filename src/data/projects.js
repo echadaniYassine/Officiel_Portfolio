@@ -102,6 +102,7 @@ export const projects = [
     image: "/images/clipped.webp",
     category: "webApp",
     tech: ["Next.js", "React", "Tailwind CSS", "WebGPU", "Transformers.js", "Web Workers", "PWA"],
+    liveLink: "https://clipped-one.vercel.app",
     githubLink: "https://github.com/echadaniYassine/clipped",
     featured: true,
     status: "completed",
