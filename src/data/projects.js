@@ -66,7 +66,7 @@ export const projects = [
     tech: ["Laravel", "PHP", "Tailwind CSS", "MySQL"],
     liveLink: "https://kridi.alwaysdata.net",
     githubLink: "https://github.com/echadaniYassine/kridi",
-    featured: true,
+    featured: false,
     status: "completed",
     year: "2026",
     highlights: [
@@ -85,7 +85,7 @@ export const projects = [
     tech: ["Next.js", "React", "Tailwind CSS", "Web Workers", "pdf-lib", "PWA"],
     liveLink: "https://dossier-local.vercel.app",
     githubLink: "https://github.com/echadaniYassine/dossier",
-    featured: true,
+    featured: false,
     status: "completed",
     year: "2026",
     highlights: [
@@ -104,7 +104,7 @@ export const projects = [
     tech: ["Next.js", "React", "Tailwind CSS", "WebGPU", "Transformers.js", "Web Workers", "PWA"],
     liveLink: "https://clipped-one.vercel.app",
     githubLink: "https://github.com/echadaniYassine/clipped",
-    featured: true,
+    featured: false,
     status: "completed",
     year: "2026",
     highlights: [
