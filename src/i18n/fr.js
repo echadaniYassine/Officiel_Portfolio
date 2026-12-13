@@ -229,6 +229,16 @@ export default {
           "Accessible au clavier, aucune erreur axe, Lighthouse 97–100",
         ],
       },
+      7: {
+        title: "Bonacord — Demandes d’achat et validations",
+        description:
+          "Les employés rédigent des demandes d’achat, leur responsable les valide (le directeur aussi au-delà de 50 000 MAD), puis la finance vérifie le budget et émet un bon de commande numéroté en PDF. Chaque modification est enregistrée dans un journal d’audit, et la finance dispose de rapports avec graphiques et exports CSV. Une démo avec une entreprise fictive et un compte en un clic pour chaque rôle, en français et en anglais.",
+        highlights: [
+          "Circuit de validation en fonction pure testée, appliqué dans une transaction verrouillée",
+          "Journal d’audit en ajout seul, écrit par des triggers ; rôle base de données à privilèges minimaux",
+          "Testé avec 60 000 demandes : requêtes lentes ramenées de 109 ms maximum à 10 ms ou moins",
+        ],
+      },
     },
 
     skillCats: {

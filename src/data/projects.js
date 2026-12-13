@@ -113,4 +113,23 @@ export const projects = [
       "Keyboard accessible, no axe violations, Lighthouse 97–100",
     ],
   },
+  {
+    id: 7,
+    title: "Bonacord — Purchase Requests and Approvals",
+    description:
+      "Employees write purchase requests, their manager approves them (the director too above 50,000 MAD), and finance checks the budget and issues a numbered purchase order as a PDF. Every change goes into an audit log, and finance sees reports with charts and CSV exports. A demo with a fictional company and one-click accounts for each role, in English and French.",
+    image: "/images/bonacord.webp",
+    category: "fullstack",
+    tech: ["Next.js", "React", "PostgreSQL", "Tailwind CSS", "Zod", "Playwright", "Vitest"],
+    liveLink: "https://bonacord.vercel.app",
+    githubLink: "https://github.com/echadaniYassine/bonacord",
+    featured: true,
+    status: "completed",
+    year: "2026",
+    highlights: [
+      "Approval workflow as a pure, tested function, applied in one locked transaction",
+      "Append-only audit log written by database triggers; least-privilege app role",
+      "Load-tested with 60,000 requests: slow queries cut from up to 109 ms to 10 ms or less",
+    ],
+  },
 ];
