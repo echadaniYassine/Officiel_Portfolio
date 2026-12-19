@@ -190,13 +190,14 @@ export default {
         ],
       },
       3: {
-        title: "Trendify — Plateforme e-commerce",
+        title: "Trendify — Boutique de vêtements (démo)",
         description:
-          "Une application e-commerce moderne développée avec React et Node.js, avec une interface élégante, une gestion des produits en temps réel et un paiement sécurisé et évolutif.",
+          "Une boutique e-commerce de démonstration, créée pendant mes études puis entièrement reconstruite : une vitrine React 19 avec thèmes clair et sombre en français, anglais et arabe, et une API Express et MongoDB sécurisée. Les produits et commandes sont fictifs et le paiement n’encaisse rien.",
         highlights: [
-          "Front React avec back-end Express et MongoDB",
-          "Gestion des produits en temps réel",
-          "Paiement sécurisé et évolutif",
+          "Fusion de deux anciens dépôts et suppression des secrets de l’historique git",
+          "Correction des routes admin ouvertes, de l’assignation de masse et d’une réinitialisation de mot de passe dangereuse, avec des tests de rôles sur chaque route admin",
+          "Filtres du catalogue, panier latéral, paiement de démo avec prix et stock vérifiés côté serveur, tableau de bord admin",
+          "Français, anglais et arabe (de droite à gauche), thèmes clair et sombre",
         ],
       },
       4: {
