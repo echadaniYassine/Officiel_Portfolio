@@ -241,6 +241,17 @@ export default {
           "Testé avec 60 000 demandes : requêtes lentes ramenées de 109 ms maximum à 10 ms ou moins",
         ],
       },
+      8: {
+        title: "Pilote — Gestion d’auto-école",
+        description:
+          "Une application d’auto-école avec une API REST Laravel et un front React, en français, anglais et arabe (de droite à gauche). Elle couvre les dossiers des élèves, les paiements vérifiés à partir des reçus bancaires déposés, les demandes de leçons avec un planning hebdomadaire, les résultats d’examen, les rappels, une attestation de fin de formation et des tickets de support, pour quatre rôles avec des permissions modifiables. Une démo : l’école, les élèves et les données sont fictifs.",
+        highlights: [
+          "Contrôleurs légers, classes d’action, Form Requests et API Resources ; permissions modifiables (spatie) séparées des règles de propriété dans des Policies",
+          "Double réservation empêchée dans la base avec des transactions et des verrous de ligne ; montants stockés en centimes entiers",
+          "277 tests Pest avec chaque endpoint vérifié pour chaque rôle, 103 tests Vitest et 9 parcours Playwright, tous lancés par GitHub Actions",
+          "Conçu d’abord dans Figma ; une seule mise en page pour les deux sens de lecture, avec l’arabe prévu dès le premier composant",
+        ],
+      },
     },
 
     skillCats: {

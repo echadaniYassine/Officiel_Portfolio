@@ -134,4 +134,24 @@ export const projects = [
       "Load-tested with 60,000 requests: slow queries cut from up to 109 ms to 10 ms or less",
     ],
   },
+  {
+    id: 8,
+    title: "Pilote — Driving-School Management",
+    description:
+      "A driving-school app with a Laravel REST API and a React front end, in English, French and Arabic (right to left). It covers student files, payments checked against uploaded bank receipts, lesson requests with a weekly planner, exam results, reminders, a completion certificate and support tickets, for four roles with editable permissions. A demo: the school, students and data are invented.",
+    image: "/images/pilote.webp",
+    category: "fullstack",
+    tech: ["Laravel", "PHP", "React 19", "Tailwind CSS 4", "Sanctum", "Pest", "Playwright"],
+    liveLink: "",
+    githubLink: "https://github.com/echadaniYassine/pilote",
+    featured: false,
+    status: "completed",
+    year: "2026",
+    highlights: [
+      "Thin controllers, action classes, Form Requests and API Resources; editable permissions (spatie) kept apart from ownership rules in Policies",
+      "Double booking prevented in the database with transactions and row locks; money stored as integer centimes",
+      "277 Pest tests with every endpoint checked for each role, 103 Vitest tests and 9 Playwright flows, all run by GitHub Actions",
+      "Designed in Figma first; one layout for both reading directions, with Arabic built in from the first component",
+    ],
+  },
 ];
