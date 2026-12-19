@@ -180,13 +180,13 @@ export default {
         ],
       },
       2: {
-        title: "Asian Taste — Landing page de présentation de plats",
+        title: "Asian Taste — Landing page de restaurant avec un sushi roll en 3D",
         description:
-          "Une landing page responsive et visuellement attrayante, réalisée avec React et inspirée de l’esthétique asiatique, optimisée pour la performance et la conversion.",
+          "Landing page d’un restaurant japonais à Casablanca, reconstruite à partir de mon projet de stage de 2024. Un sushi roll en 3D se prépare au fil du défilement, des ingrédients jusqu’à l’assiette, avec des animations fluides, un thème clair et sombre, en anglais et en français.",
         highlights: [
-          "Landing page responsive construite avec React",
-          "Sections animées avec Framer Motion",
-          "Pensée pour un chargement rapide et la conversion",
+          "Sushi roll en 3D roulé, coupé et dressé au défilement (Three.js)",
+          "Thème clair et sombre, anglais et français",
+          "Lighthouse mobile (build local) : performance 92–95, accessibilité 100",
         ],
       },
       3: {
