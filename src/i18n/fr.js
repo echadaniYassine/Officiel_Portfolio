@@ -197,6 +197,7 @@ export default {
           "Fusion de deux anciens dépôts et suppression des secrets de l’historique git",
           "Correction des routes admin ouvertes, de l’assignation de masse et d’une réinitialisation de mot de passe dangereuse, avec des tests de rôles sur chaque route admin",
           "Filtres du catalogue, panier latéral, paiement de démo avec prix et stock vérifiés côté serveur, tableau de bord admin",
+          "24 produits avec descriptions réalistes et photos, servies en WebP légers",
           "Français, anglais et arabe (de droite à gauche), thèmes clair et sombre",
         ],
       },
