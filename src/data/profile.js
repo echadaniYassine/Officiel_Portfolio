@@ -81,7 +81,7 @@ export const experience = [
   {
     company: "Africa System Information Consulting (ASIC)",
     role: "PHP Developer",
-    period: "Nov 2025 — Present",
+    period: "Nov 2025 — Dec 2026",
     location: "Témara, Morocco",
     type: "Full-time",
     tasks: [

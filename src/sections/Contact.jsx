@@ -205,13 +205,13 @@ export default function Contact() {
           </h2>
 
           {/* Availability */}
-          {/* <p className="ct-badge glass mx-auto mb-8 inline-flex items-center gap-2.5 rounded-full px-4 py-2 text-sm font-medium">
+           <p className="ct-badge glass mx-auto mb-8 inline-flex items-center gap-2.5 rounded-full px-4 py-2 text-sm font-medium">
             <span className="relative flex h-2.5 w-2.5">
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
               <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-400" />
             </span>
             {t("contact.badge")}
-          </p> */}
+          </p> 
 
           {/* Main actions */}
           <div className="ct-mail flex flex-wrap items-center justify-center gap-3">
@@ -237,7 +237,7 @@ export default function Contact() {
               ) : (
                 <Copy size={18} />
               )}
-             {copied ? t("contact.copied") : t("contact.copy")}
+              {copied ? t("contact.copied") : t("contact.copy")}
             </button>
             <CvButton variant="glass" />
           </div>
