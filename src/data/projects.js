@@ -1,25 +1,7 @@
 export const projects = [
+  
   {
     id: 1,
-    title: "OKY WebCraft — Digital Agency Showcase",
-    description:
-      "A modern React-based website for Oky WebCraft Agency, designed to showcase the agency's services, with a user-friendly interface, smooth animations, and responsive design for an engaging client experience.",
-    image: "/images/webcraft.webp",
-    category: "landingPage",
-    tech: ["React", "CSS3", "I18n", "Framer Motion"],
-    liveLink: "https://oky-webcraft.vercel.app/",
-    githubLink: "https://github.com/echadaniYassine/project1",
-    featured: false,
-    status: "completed",
-    year: "2025",
-    highlights: [
-      "Smooth page animations with Framer Motion",
-      "Fully responsive, from phone to desktop",
-      "Multi-language interface (i18n)",
-    ],
-  },
-  {
-    id: 2,
     title: "Asian Taste — Restaurant Landing Page with a 3D Sushi Roll",
     description:
       "Landing page for a Japanese restaurant in Casablanca, rebuilt from my 2024 internship project. A 3D sushi roll is made as you scroll, from ingredients to plate, with smooth motion, light and dark themes, and English and French.",
@@ -38,7 +20,7 @@ export const projects = [
     ],
   },
   {
-    id: 3,
+    id: 2,
     title: "Trendify — Demo Clothing Store",
     description:
       "A demo e-commerce store I first built as a student and later rebuilt end to end: a React 19 storefront with light and dark themes in English, French and Arabic, and a secured Express and MongoDB API. Products and orders are invented and the checkout takes no real payment.",
@@ -59,7 +41,7 @@ export const projects = [
     ],
   },
   {
-    id: 4,
+    id: 3,
     title: "Kridi — Credit Ledger for Neighborhood Shops",
     description:
       "Small shops still track customer credit in paper notebooks. Kridi lets a shop owner record credit and payments, see every balance instantly, send a WhatsApp reminder and export a PDF statement, in French or Arabic.",
@@ -78,7 +60,7 @@ export const projects = [
     ],
   },
   {
-    id: 5,
+    id: 4,
     title: "Dossier — Private File Prep for Online Forms",
     description:
       "Online forms often ask for one PDF under 1 MB. Dossier's six tools turn photos (even iPhone HEIC) into a PDF, merge, organize and shrink PDFs to the size a site asks for, and convert images or PDF pages. Everything runs in the browser, so passports and diplomas never leave the device. It works offline, in English, French and Arabic (right to left), in light or dark.",
@@ -97,7 +79,7 @@ export const projects = [
     ],
   },
   {
-    id: 6,
+    id: 5,
     title: "Clipped — Background Remover That Runs in Your Browser",
     description:
       "Remove the background of a photo without uploading it. Clipped runs the BiRefNet_lite model on your graphics card (WebGPU), with a CPU fallback, then cleans up hair and fur edges. You can compare before and after, fix it with a brush, put a new background behind the subject and export at full resolution. It works offline after the first image, in English and French, in light or dark.",
@@ -116,7 +98,7 @@ export const projects = [
     ],
   },
   {
-    id: 7,
+    id: 6,
     title: "Bonacord — Purchase Requests and Approvals",
     description:
       "Employees write purchase requests, their manager approves them (the director too above 50,000 MAD), and finance checks the budget and issues a numbered purchase order as a PDF. Every change goes into an audit log, and finance sees reports with charts and CSV exports. A demo with a fictional company and one-click accounts for each role, in English and French.",
@@ -135,7 +117,7 @@ export const projects = [
     ],
   },
   {
-    id: 8,
+    id: 7,
     title: "Pilote — Driving-School Management",
     description:
       "A driving-school app with a Laravel REST API and a React front end, in English, French and Arabic (right to left). It covers student files, payments checked against uploaded bank receipts, lesson requests with a weekly planner, exam results, reminders, a completion certificate and support tickets, for four roles with editable permissions. A demo: the school, students and data are invented.",
@@ -152,6 +134,25 @@ export const projects = [
       "Double booking prevented in the database with transactions and row locks; money stored as integer centimes",
       "277 Pest tests with every endpoint checked for each role, 103 Vitest tests and 9 Playwright flows, all run by GitHub Actions",
       "Designed in Figma first; one layout for both reading directions, with Arabic built in from the first component",
+    ],
+  },
+  {
+    id: 8,
+    title: "OKY WebCraft — Digital Agency Showcase",
+    description:
+      "A modern React-based website for Oky WebCraft Agency, designed to showcase the agency's services, with a user-friendly interface, smooth animations, and responsive design for an engaging client experience.",
+    image: "/images/webcraft.webp",
+    category: "landingPage",
+    tech: ["React", "CSS3", "I18n", "Framer Motion"],
+    liveLink: "https://oky-webcraft.vercel.app/",
+    githubLink: "https://github.com/echadaniYassine/project1",
+    featured: false,
+    status: "completed",
+    year: "2025",
+    highlights: [
+      "Smooth page animations with Framer Motion",
+      "Fully responsive, from phone to desktop",
+      "Multi-language interface (i18n)",
     ],
   },
 ];

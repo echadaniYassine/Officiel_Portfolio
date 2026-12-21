@@ -170,16 +170,6 @@ export default {
 
     projects: {
       1: {
-        title: "OKY WebCraft — Vitrine d’agence digitale",
-        description:
-          "Un site web moderne en React pour l’agence Oky WebCraft, conçu pour présenter ses services, avec une interface conviviale, des animations fluides et un design responsive pour une expérience client engageante.",
-        highlights: [
-          "Animations fluides avec Framer Motion",
-          "Entièrement responsive, du téléphone au bureau",
-          "Interface multilingue (i18n)",
-        ],
-      },
-      2: {
         title: "Asian Taste — Landing page de restaurant avec un sushi roll en 3D",
         description:
           "Landing page d’un restaurant japonais à Casablanca, reconstruite à partir de mon projet de stage de 2024. Un sushi roll en 3D se prépare au fil du défilement, des ingrédients jusqu’à l’assiette, avec des animations fluides, un thème clair et sombre, en anglais et en français.",
@@ -189,7 +179,7 @@ export default {
           "Lighthouse mobile (build local) : performance 92–95, accessibilité 100",
         ],
       },
-      3: {
+      2: {
         title: "Trendify — Boutique de vêtements (démo)",
         description:
           "Une boutique e-commerce de démonstration, créée pendant mes études puis entièrement reconstruite : une vitrine React 19 avec thèmes clair et sombre en français, anglais et arabe, et une API Express et MongoDB sécurisée. Les produits et commandes sont fictifs et le paiement n’encaisse rien.",
@@ -201,7 +191,7 @@ export default {
           "Français, anglais et arabe (de droite à gauche), thèmes clair et sombre",
         ],
       },
-      4: {
+      3: {
         title: "Kridi — Carnet de crédit pour épiceries de quartier",
         description:
           "Les petites épiceries notent encore le crédit des clients dans un cahier. Kridi permet d’enregistrer crédits et paiements, de voir chaque solde instantanément, d’envoyer un rappel WhatsApp et d’exporter un relevé PDF, en français ou en arabe.",
@@ -211,7 +201,7 @@ export default {
           "Soldes calculés en SQL, montants stockés en décimal",
         ],
       },
-      5: {
+      4: {
         title: "Dossier — Préparer ses fichiers pour les formulaires en ligne",
         description:
           "Les formulaires en ligne demandent souvent un seul PDF de moins de 1 Mo. Les six outils de Dossier transforment des photos (même HEIC d’iPhone) en PDF, fusionnent, organisent et réduisent des PDF à la taille demandée, et convertissent des images ou des pages de PDF. Tout se passe dans le navigateur : passeports et diplômes ne quittent jamais l’appareil. Fonctionne hors ligne, en français, en anglais et en arabe (de droite à gauche), en thème clair ou sombre.",
@@ -221,7 +211,7 @@ export default {
           "Accessible au clavier, aucune erreur axe, Lighthouse 98–100",
         ],
       },
-      6: {
+      5: {
         title: "Clipped — Détourage d’images dans le navigateur",
         description:
           "Retirez le fond d’une photo sans l’envoyer. Clipped fait tourner le modèle BiRefNet_lite sur votre carte graphique (WebGPU), avec un repli sur le processeur, puis nettoie les bords des cheveux et des poils. Vous pouvez comparer avant et après, corriger au pinceau, mettre un nouveau fond derrière le sujet et exporter en pleine résolution. Fonctionne hors ligne après la première image, en français et en anglais, en thème clair ou sombre.",
@@ -231,7 +221,7 @@ export default {
           "Accessible au clavier, aucune erreur axe, Lighthouse 97–100",
         ],
       },
-      7: {
+      6: {
         title: "Bonacord — Demandes d’achat et validations",
         description:
           "Les employés rédigent des demandes d’achat, leur responsable les valide (le directeur aussi au-delà de 50 000 MAD), puis la finance vérifie le budget et émet un bon de commande numéroté en PDF. Chaque modification est enregistrée dans un journal d’audit, et la finance dispose de rapports avec graphiques et exports CSV. Une démo avec une entreprise fictive et un compte en un clic pour chaque rôle, en français et en anglais.",
@@ -241,7 +231,7 @@ export default {
           "Testé avec 60 000 demandes : requêtes lentes ramenées de 109 ms maximum à 10 ms ou moins",
         ],
       },
-      8: {
+      7: {
         title: "Pilote — Gestion d’auto-école",
         description:
           "Une application d’auto-école avec une API REST Laravel et un front React, en français, anglais et arabe (de droite à gauche). Elle couvre les dossiers des élèves, les paiements vérifiés à partir des reçus bancaires déposés, les demandes de leçons avec un planning hebdomadaire, les résultats d’examen, les rappels, une attestation de fin de formation et des tickets de support, pour quatre rôles avec des permissions modifiables. Une démo : l’école, les élèves et les données sont fictifs.",
@@ -250,6 +240,16 @@ export default {
           "Double réservation empêchée dans la base avec des transactions et des verrous de ligne ; montants stockés en centimes entiers",
           "277 tests Pest avec chaque endpoint vérifié pour chaque rôle, 103 tests Vitest et 9 parcours Playwright, tous lancés par GitHub Actions",
           "Conçu d’abord dans Figma ; une seule mise en page pour les deux sens de lecture, avec l’arabe prévu dès le premier composant",
+        ],
+      },
+      8: {
+        title: "OKY WebCraft — Vitrine d’agence digitale",
+        description:
+          "Un site web moderne en React pour l’agence Oky WebCraft, conçu pour présenter ses services, avec une interface conviviale, des animations fluides et un design responsive pour une expérience client engageante.",
+        highlights: [
+          "Animations fluides avec Framer Motion",
+          "Entièrement responsive, du téléphone au bureau",
+          "Interface multilingue (i18n)",
         ],
       },
     },
