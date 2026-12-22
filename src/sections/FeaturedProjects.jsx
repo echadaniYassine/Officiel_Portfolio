@@ -150,19 +150,44 @@ export default function FeaturedProjects() {
                             {t("work.featured")}
                           </span>
                         )}
+                        <div className="ms-auto flex gap-4 font-medium">
+                          {p.liveLink && (
+                            <a
+                              href={p.liveLink}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="text-violet hover:underline"
+                            >
+                              {t("work.live")} ↗
+                            </a>
+                          )}
+                          {p.githubLink && (
+                            <a
+                              href={p.githubLink}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="hover:text-violet"
+                            >
+                              {t("work.code")}
+                            </a>
+                          )}
+                        </div>
                       </div>
 
                       <h3 className="text-[1.75rem] font-semibold leading-[1.1]">
                         {tr(["projects", p.id, "title"], p.title)}
                       </h3>
-                      <p className="text-[0.95rem] leading-relaxed text-muted md:line-clamp-4">
+                      <p className="text-[0.95rem] leading-relaxed text-muted md:line-clamp-3">
                         {tr(["projects", p.id, "description"], p.description)}
                       </p>
 
                       {p.highlights && (
                         <ul className="space-y-1.5 text-sm">
                           {p.highlights.map((h, n) => (
-                            <li key={h} className="flex gap-2">
+                            <li
+                              key={h}
+                              className={`flex gap-2 ${n >= 3 ? "md:hidden" : ""}`}
+                            >
                               <span
                                 aria-hidden="true"
                                 className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sun"
@@ -185,29 +210,6 @@ export default function FeaturedProjects() {
                           </li>
                         ))}
                       </ul>
-
-                      <div className="mt-auto flex gap-6 pt-1 text-sm font-medium">
-                        {p.liveLink && (
-                          <a
-                            href={p.liveLink}
-                            target="_blank"
-                            rel="noreferrer"
-                            className="text-violet hover:underline"
-                          >
-                            {t("work.live")} ↗
-                          </a>
-                        )}
-                        {p.githubLink && (
-                          <a
-                            href={p.githubLink}
-                            target="_blank"
-                            rel="noreferrer"
-                            className="hover:text-violet"
-                          >
-                            {t("work.code")}
-                          </a>
-                        )}
-                      </div>
                     </div>
                   </Tilt>
                 </li>
