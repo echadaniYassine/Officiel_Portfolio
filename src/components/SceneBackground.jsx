@@ -1,20 +1,8 @@
 import { Component, lazy, Suspense, useEffect, useState } from "react";
+import { canRender3D } from "../lib/canRender3D.js";
 import { markSceneReady, onSceneReady } from "../lib/sceneReady.js";
 
 const GalaxyScene = lazy(() => import("../three/GalaxyScene.jsx"));
-
-/* No 3D for reduced motion, data saver, or devices without WebGL */
-function canRender3D() {
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches)
-    return false;
-  if (navigator.connection?.saveData) return false;
-  try {
-    const c = document.createElement("canvas");
-    return !!(c.getContext("webgl2") || c.getContext("webgl"));
-  } catch {
-    return false;
-  }
-}
 
 /* If the 3D scene throws for any reason, show nothing instead of a broken page */
 class Boundary extends Component {

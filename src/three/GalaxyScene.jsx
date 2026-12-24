@@ -3,6 +3,7 @@ import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { Float, Stars, PerformanceMonitor } from "@react-three/drei";
 import * as THREE from "three";
 import { useTheme } from "../context/ThemeContext.jsx";
+import { galaxyView } from "../lib/galaxyView.js";
 import { warp } from "../lib/warp.js";
 import { markSceneReady } from "../lib/sceneReady.js";
 
@@ -72,6 +73,13 @@ function Rig() {
     window.addEventListener("pointermove", move);
     return () => window.removeEventListener("pointermove", move);
   }, []);
+
+  useEffect(() => {
+    galaxyView.camera = camera;
+    return () => {
+      galaxyView.camera = null;
+    };
+  }, [camera]);
 
   useFrame((_, dt) => {
     const y = window.scrollY;

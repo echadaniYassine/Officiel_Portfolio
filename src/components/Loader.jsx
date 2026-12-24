@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import LogoMark from "./LogoMark.jsx";
+import { markLoaderGone } from "../lib/loaderGone.js";
 import { useLang } from "../context/LangContext.jsx";
 import { useTheme } from "../context/ThemeContext.jsx";
 
@@ -20,7 +21,10 @@ export default function Loader() {
   const barRef = useRef(null);
 
   useEffect(() => {
-    if (!show) return;
+    if (!show) {
+      markLoaderGone();
+      return;
+    }
 
     document.documentElement.style.overflow = "hidden";
     gsap.globalTimeline.pause(); // the page's entrance animations wait until the loader opens
