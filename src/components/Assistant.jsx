@@ -9,6 +9,16 @@ import { onSceneReady } from "../lib/sceneReady.js";
 const AssistantWidget = lazy(() => import("../assistant/index.jsx"));
 const PATIENCE = 6000; // the button never waits longer than this for its 3D entrance, in ms
 
+/* Runs when the browser has a free moment. Returns a function that cancels it. */
+function whenIdle(run, timeout) {
+  if ("requestIdleCallback" in window) {
+    const id = window.requestIdleCallback(run, { timeout });
+    return () => window.cancelIdleCallback(id);
+  }
+  const id = window.setTimeout(run, 1000);
+  return () => window.clearTimeout(id);
+}
+
 /* If the button cannot be downloaded, the page works without it */
 class Boundary extends Component {
   state = { failed: false };
@@ -20,27 +30,26 @@ class Boundary extends Component {
   }
 }
 
-/* The 3D logo loads after the galaxy, which already brought three.js. Without 3D the logo is flat. */
+/* The assistant with its 3D logo. Everything loads after the galaxy, which already brought three.js,
+   so nothing competes with the first seconds of the page. */
 function AnimatedAssistant({ lang }) {
   const { theme } = useTheme();
   const canvas = useRef(null);
   const themeRef = useRef(theme);
   const [entrance, setEntrance] = useState(null);
-  const [waiting, setWaiting] = useState(canRender3D);
+  const [show, setShow] = useState(false);
 
   useEffect(() => {
-    if (!canRender3D()) return;
     let made = null;
     let left = false;
     let late = false;
-    const show = () => setWaiting(false);
     const timer = window.setTimeout(() => {
       late = true;
-      show();
+      setShow(true);
     }, PATIENCE);
 
     const load = async () => {
-      if (!galaxyView.camera) return show(); // the galaxy failed, so 3D is not safe here
+      if (!galaxyView.camera) return setShow(true); // the galaxy failed, so 3D is not safe here
       try {
         const { createEntrance } = await import("../three/assistantEntrance.js");
         if (left) return;
@@ -54,17 +63,21 @@ function AnimatedAssistant({ lang }) {
         console.warn("3D entrance disabled:", err);
       }
       clearTimeout(timer);
-      show();
+      setShow(true);
     };
     let offLoader = () => {};
+    let offIdle = () => {};
     const offScene = onSceneReady(() => {
-      offLoader = onLoaderGone(load);
+      offLoader = onLoaderGone(() => {
+        offIdle = whenIdle(load, 500);
+      });
     });
     return () => {
       left = true;
       clearTimeout(timer);
       offScene();
       offLoader();
+      offIdle();
       made?.dispose();
     };
   }, []);
@@ -76,11 +89,9 @@ function AnimatedAssistant({ lang }) {
 
   return (
     <>
-      <Boundary>
-        <Suspense fallback={null}>
-          <AssistantWidget lang={lang} entrance={entrance} waiting={waiting} />
-        </Suspense>
-      </Boundary>
+      <Suspense fallback={null}>
+        {show && <AssistantWidget lang={lang} entrance={entrance} />}
+      </Suspense>
       <canvas
         ref={canvas}
         aria-hidden="true"
@@ -90,22 +101,16 @@ function AnimatedAssistant({ lang }) {
   );
 }
 
-/* The button arrives once the page has loaded and is idle. The facts load when the chat opens. */
+/* The assistant arrives once the page has loaded. Its facts load when the chat opens. */
 export default function Assistant() {
   const { lang } = useLang();
-  const [mount, setMount] = useState(false);
+  const [has3D] = useState(canRender3D);
+  const [idle, setIdle] = useState(false);
 
   useEffect(() => {
     let cancel = () => {};
     const wait = () => {
-      const start = () => setMount(true);
-      if ("requestIdleCallback" in window) {
-        const id = window.requestIdleCallback(start, { timeout: 3000 });
-        cancel = () => window.cancelIdleCallback(id);
-      } else {
-        const id = window.setTimeout(start, 1000);
-        cancel = () => window.clearTimeout(id);
-      }
+      cancel = whenIdle(() => setIdle(true), 3000);
     };
     if (document.readyState === "complete") wait();
     else window.addEventListener("load", wait, { once: true });
@@ -115,5 +120,12 @@ export default function Assistant() {
     };
   }, []);
 
-  return mount && <AnimatedAssistant lang={lang} />;
+  if (!idle) return null;
+  return (
+    <Boundary>
+      <Suspense fallback={null}>
+        {has3D ? <AnimatedAssistant lang={lang} /> : <AssistantWidget lang={lang} />}
+      </Suspense>
+    </Boundary>
+  );
 }

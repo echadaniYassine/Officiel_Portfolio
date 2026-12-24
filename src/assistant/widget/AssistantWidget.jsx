@@ -43,9 +43,8 @@ function LanguageSwitch({ lang, label, onChange }) {
  * `lang` is the language of the page. The visitor can pick another one in the panel.
  * `entrance` is optional: an animation that the page brings. It draws the logo in place of the
  * flat one, shows the panel in `open`, and hides it in `close`, which calls back when it is done.
- * `waiting` hides the button until that animation is ready.
  */
-export default function AssistantWidget({ lang: pageLang = 'en', entrance = null, waiting = false }) {
+export default function AssistantWidget({ lang: pageLang = 'en', entrance = null }) {
   const [open, setOpen] = useState(false)
   const [closing, setClosing] = useState(false)
   const [chatId, setChatId] = useState(0) // a new id starts an empty conversation
@@ -100,7 +99,7 @@ export default function AssistantWidget({ lang: pageLang = 'en', entrance = null
         type="button"
         aria-haspopup="dialog"
         onClick={() => setOpen(true)}
-        style={{ visibility: open || waiting ? 'hidden' : undefined }}
+        style={{ visibility: open ? 'hidden' : undefined }}
         className="assistant group fixed right-3.5 bottom-4.5 z-50 flex h-16 cursor-pointer items-center rounded-[32px] font-body text-base font-semibold text-ink sm:right-8 sm:bottom-8"
       >
         {/* An entrance can grow the pill and fade the words in. */}
