@@ -296,7 +296,7 @@ export default function Contact() {
         </div>
       </section>
 
-      <footer className="wrap flex flex-col items-center justify-between gap-4 border-t border-line py-8 text-sm text-muted sm:flex-row">
+      <footer className="wrap flex flex-col items-center justify-between gap-4 border-t border-line pt-8 pb-28 text-sm text-muted sm:flex-row">
         <p>{t("contact.footer", { name: profile.name })}</p>
         <button
           onClick={toTop}

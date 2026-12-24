@@ -4,6 +4,7 @@ import Lenis from "lenis";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Analytics } from "@vercel/analytics/react";
+import Assistant from "./components/Assistant.jsx";
 import Aurora from "./components/Aurora.jsx";
 import LiveFavicon from "./components/LiveFavicon.jsx";
 import SceneBackground from "./components/SceneBackground.jsx";
@@ -45,6 +46,7 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
+      <Assistant />
     </>
   );
 }

@@ -1,0 +1,1984 @@
+{
+  "version": 1,
+  "allowedLinks": [
+    "https://yassine-echadani.vercel.app/",
+    "https://github.com/echadaniYassine/",
+    "https://kridi.alwaysdata.net/",
+    "https://bonacord.vercel.app/",
+    "https://clipped-one.vercel.app/",
+    "https://dossier-local.vercel.app/",
+    "https://asian-taste-one.vercel.app/",
+    "https://oky-webcraft.vercel.app/"
+  ],
+  "projects": [
+    {
+      "id": "pilote",
+      "name": "Pilote",
+      "aliases": [
+        "pilot"
+      ],
+      "tech": [
+        "laravel",
+        "php",
+        "react",
+        "tailwind",
+        "sanctum",
+        "pest",
+        "playwright",
+        "vitest",
+        "vite"
+      ],
+      "card": "https://yassine-echadani.vercel.app/#work",
+      "repo": "https://github.com/echadaniYassine/pilote"
+    },
+    {
+      "id": "kridi",
+      "name": "Kridi",
+      "aliases": [
+        "credi",
+        "kredi"
+      ],
+      "tech": [
+        "laravel",
+        "php",
+        "tailwind",
+        "mysql"
+      ],
+      "card": "https://yassine-echadani.vercel.app/#work",
+      "repo": "https://github.com/echadaniYassine/kridi"
+    },
+    {
+      "id": "bonacord",
+      "name": "Bonacord",
+      "aliases": [
+        "bonaccord"
+      ],
+      "tech": [
+        "nextjs",
+        "react",
+        "postgresql",
+        "tailwind",
+        "zod",
+        "playwright",
+        "vitest"
+      ],
+      "card": "https://yassine-echadani.vercel.app/#work",
+      "repo": "https://github.com/echadaniYassine/bonacord"
+    },
+    {
+      "id": "clipped",
+      "name": "Clipped",
+      "aliases": [],
+      "tech": [
+        "nextjs",
+        "react",
+        "tailwind",
+        "webgpu",
+        "transformersjs",
+        "webworkers"
+      ],
+      "card": "https://yassine-echadani.vercel.app/#work",
+      "repo": "https://github.com/echadaniYassine/clipped"
+    },
+    {
+      "id": "dossier",
+      "name": "Dossier",
+      "aliases": [],
+      "tech": [
+        "nextjs",
+        "react",
+        "tailwind",
+        "webworkers",
+        "pdflib"
+      ],
+      "card": "https://yassine-echadani.vercel.app/#work",
+      "repo": "https://github.com/echadaniYassine/dossier"
+    },
+    {
+      "id": "trendify",
+      "name": "Trendify",
+      "aliases": [
+        "trendyfy"
+      ],
+      "tech": [
+        "react",
+        "vite",
+        "tailwind",
+        "express",
+        "mongodb",
+        "vitest"
+      ],
+      "card": "https://yassine-echadani.vercel.app/#work",
+      "repo": null
+    },
+    {
+      "id": "asian-taste",
+      "name": "Asian Taste",
+      "aliases": [
+        "asiantaste",
+        "asian",
+        "sushi"
+      ],
+      "tech": [
+        "react",
+        "vite",
+        "tailwind",
+        "threejs",
+        "gsap",
+        "lenis"
+      ],
+      "card": "https://yassine-echadani.vercel.app/#work",
+      "repo": "https://github.com/echadaniYassine/asian-Landing-Page"
+    },
+    {
+      "id": "oky-webcraft",
+      "name": "OKY WebCraft",
+      "aliases": [
+        "oky",
+        "webcraft",
+        "okywebcraft"
+      ],
+      "tech": [
+        "react",
+        "css",
+        "i18n",
+        "framermotion"
+      ],
+      "card": "https://yassine-echadani.vercel.app/#work",
+      "repo": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "pilote.what",
+      "type": "project",
+      "project": "pilote",
+      "facet": "what",
+      "title": {
+        "en": "Pilote",
+        "fr": "Pilote",
+        "ar": "Pilote"
+      },
+      "tags": [
+        "driving school",
+        "students",
+        "lessons",
+        "exams",
+        "auto-école",
+        "permis",
+        "تعليم السياقة"
+      ],
+      "text": {
+        "en": "Pilote is a driving-school management app with a Laravel REST API and a React front end, in English, French and Arabic. It is a demo: the school, students and data are invented.",
+        "fr": "Pilote est une application de gestion d’auto-école, avec une API REST Laravel et une interface React, en français, anglais et arabe. C’est une démo : l’école, les élèves et les données sont inventés.",
+        "ar": "Pilote تطبيق لإدارة مدارس تعليم السياقة، بواجهة برمجية Laravel وواجهة React، بالعربية والفرنسية والإنجليزية. هو مشروع تجريبي: المدرسة والتلاميذ والبيانات كلها غير حقيقية."
+      },
+      "short": {
+        "en": "Driving-school management",
+        "fr": "Gestion d’auto-école",
+        "ar": "إدارة مدارس السياقة"
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Pilote",
+          "href": "https://github.com/echadaniYassine/pilote"
+        }
+      ],
+      "origin": "portfolio projects.js; README; pilote.md",
+      "status": "confirmed"
+    },
+    {
+      "id": "pilote.stack",
+      "type": "project",
+      "project": "pilote",
+      "facet": "stack",
+      "title": {
+        "en": "Pilote stack",
+        "fr": "Technologies de Pilote",
+        "ar": "تقنيات Pilote"
+      },
+      "tags": [],
+      "text": {
+        "en": "Pilote uses Laravel, PHP, React 19, Tailwind CSS 4, Sanctum, Pest, Vitest and Playwright.",
+        "fr": "Pilote utilise Laravel, PHP, React 19, Tailwind CSS 4, Sanctum, Pest, Vitest et Playwright.",
+        "ar": "يستخدم Pilote تقنيات Laravel وPHP وReact 19 وTailwind CSS 4 وSanctum وPest وVitest وPlaywright."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Pilote",
+          "href": "https://github.com/echadaniYassine/pilote"
+        }
+      ],
+      "origin": "portfolio projects.js; README; pilote.md",
+      "status": "confirmed"
+    },
+    {
+      "id": "pilote.demo",
+      "type": "project",
+      "project": "pilote",
+      "facet": "demo",
+      "title": {
+        "en": "Pilote demo",
+        "fr": "Démo de Pilote",
+        "ar": "نسخة Pilote التجريبية"
+      },
+      "tags": [],
+      "text": {
+        "en": "Pilote has no public demo yet, but its code is on GitHub.",
+        "fr": "Pilote n’a pas encore de démo publique, mais son code est sur GitHub.",
+        "ar": "لا توجد بعد نسخة تجريبية عامة من Pilote، لكن شفرته منشورة على GitHub."
+      },
+      "links": [
+        {
+          "kind": "code",
+          "href": "https://github.com/echadaniYassine/pilote"
+        }
+      ],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Pilote",
+          "href": "https://github.com/echadaniYassine/pilote"
+        }
+      ],
+      "origin": "README; pilote.md; Yassine, 24 December 2026",
+      "status": "confirmed"
+    },
+    {
+      "id": "pilote.how",
+      "type": "project",
+      "project": "pilote",
+      "facet": "how",
+      "title": {
+        "en": "How Pilote works",
+        "fr": "Fonctionnement de Pilote",
+        "ar": "كيف يعمل Pilote"
+      },
+      "tags": [
+        "double booking",
+        "transactions",
+        "permissions",
+        "roles",
+        "payments",
+        "receipts",
+        "réservation",
+        "paiements",
+        "الحجز"
+      ],
+      "text": {
+        "en": "Pilote prevents double booking in the database with transactions and row locks, and it stores money as whole centimes. It has four roles with editable permissions.",
+        "fr": "Pilote empêche les doubles réservations dans la base de données, avec des transactions et des verrous de lignes, et stocke l’argent en centimes entiers. Il a quatre rôles aux permissions modifiables.",
+        "ar": "يمنع Pilote الحجز المزدوج داخل قاعدة البيانات باستخدام المعاملات وقفل الصفوف، ويخزن المبالغ بالسنتيم كأعداد صحيحة. وله أربعة أدوار بصلاحيات قابلة للتعديل."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Pilote",
+          "href": "https://github.com/echadaniYassine/pilote"
+        }
+      ],
+      "origin": "portfolio projects.js; README; pilote.md",
+      "status": "confirmed"
+    },
+    {
+      "id": "kridi.what",
+      "type": "project",
+      "project": "kridi",
+      "facet": "what",
+      "title": {
+        "en": "Kridi",
+        "fr": "Kridi",
+        "ar": "Kridi"
+      },
+      "tags": [
+        "credit",
+        "shops",
+        "ledger",
+        "notebook",
+        "debt",
+        "hanout",
+        "épicerie",
+        "carnet",
+        "crédit",
+        "whatsapp",
+        "ديون",
+        "بقالة",
+        "كريدي"
+      ],
+      "text": {
+        "en": "Kridi is a credit ledger for neighborhood shops, in French and Arabic. A shop owner records credit and payments, sees each balance, sends a WhatsApp reminder and exports a PDF statement.",
+        "fr": "Kridi est un carnet de crédit pour les commerces de quartier, en français et en arabe. Le commerçant y note les crédits et les paiements, voit chaque solde, envoie un rappel WhatsApp et exporte un relevé PDF.",
+        "ar": "Kridi دفتر رقمي لديون زبائن محلات الحي، بالفرنسية والعربية. يسجل فيه صاحب المحل الديون والأداءات، ويرى كل رصيد، ويرسل تذكيرا عبر WhatsApp، ويصدر كشفا بصيغة PDF."
+      },
+      "short": {
+        "en": "Credit ledger for neighborhood shops",
+        "fr": "Carnet de crédit pour commerces de quartier",
+        "ar": "دفتر ديون لمحلات الحي"
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Kridi",
+          "href": "https://github.com/echadaniYassine/kridi"
+        }
+      ],
+      "origin": "portfolio projects.js; README",
+      "status": "confirmed"
+    },
+    {
+      "id": "kridi.stack",
+      "type": "project",
+      "project": "kridi",
+      "facet": "stack",
+      "title": {
+        "en": "Kridi stack",
+        "fr": "Technologies de Kridi",
+        "ar": "تقنيات Kridi"
+      },
+      "tags": [],
+      "text": {
+        "en": "Kridi uses Laravel, PHP, Tailwind CSS and MySQL.",
+        "fr": "Kridi utilise Laravel, PHP, Tailwind CSS et MySQL.",
+        "ar": "يستخدم Kridi تقنيات Laravel وPHP وTailwind CSS وMySQL."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Kridi",
+          "href": "https://github.com/echadaniYassine/kridi"
+        }
+      ],
+      "origin": "portfolio projects.js; README",
+      "status": "confirmed"
+    },
+    {
+      "id": "kridi.demo",
+      "type": "project",
+      "project": "kridi",
+      "facet": "demo",
+      "title": {
+        "en": "Kridi demo",
+        "fr": "Démo de Kridi",
+        "ar": "نسخة Kridi التجريبية"
+      },
+      "tags": [],
+      "text": {
+        "en": "Kridi has a public demo with fake data. It has not been tested with real shops yet. Yassine is working on a new version.",
+        "fr": "Kridi a une démo publique avec des données fictives. Il n’a pas encore été testé avec de vrais commerces. Yassine travaille sur une nouvelle version.",
+        "ar": "توجد نسخة تجريبية عامة من Kridi ببيانات غير حقيقية. ولم يجرب بعد مع محلات حقيقية. ويعمل ياسين على نسخة جديدة."
+      },
+      "links": [
+        {
+          "kind": "demo",
+          "href": "https://kridi.alwaysdata.net/"
+        },
+        {
+          "kind": "code",
+          "href": "https://github.com/echadaniYassine/kridi"
+        }
+      ],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Kridi",
+          "href": "https://github.com/echadaniYassine/kridi"
+        }
+      ],
+      "origin": "README; Yassine, 24 December 2026",
+      "status": "confirmed"
+    },
+    {
+      "id": "kridi.how",
+      "type": "project",
+      "project": "kridi",
+      "facet": "how",
+      "title": {
+        "en": "How Kridi works",
+        "fr": "Fonctionnement de Kridi",
+        "ar": "كيف يعمل Kridi"
+      },
+      "tags": [
+        "shop scope",
+        "policies",
+        "security",
+        "balances",
+        "rtl",
+        "sécurité",
+        "الأمان"
+      ],
+      "text": {
+        "en": "In Kridi, every query is limited to the logged-in shop, so one shop can never see another shop’s data. Balances are computed in SQL.",
+        "fr": "Dans Kridi, chaque requête est limitée au commerce connecté : un commerce ne voit jamais les données d’un autre. Les soldes sont calculés en SQL.",
+        "ar": "في Kridi، كل استعلام محصور في المحل المتصل، فلا يرى أي محل بيانات محل آخر. وتحسب الأرصدة بلغة SQL."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Kridi",
+          "href": "https://github.com/echadaniYassine/kridi"
+        }
+      ],
+      "origin": "portfolio projects.js; README",
+      "status": "confirmed"
+    },
+    {
+      "id": "bonacord.what",
+      "type": "project",
+      "project": "bonacord",
+      "facet": "what",
+      "title": {
+        "en": "Bonacord",
+        "fr": "Bonacord",
+        "ar": "Bonacord"
+      },
+      "tags": [
+        "purchase",
+        "approval",
+        "requests",
+        "budget",
+        "finance",
+        "achats",
+        "validation",
+        "demandes",
+        "المشتريات",
+        "الموافقة"
+      ],
+      "text": {
+        "en": "Bonacord handles purchase requests: an employee writes one, a manager approves it, and finance checks the budget and issues a purchase order as a PDF. It is a demo with a fictional company.",
+        "fr": "Bonacord gère les demandes d’achat : un employé en écrit une, son responsable la valide, puis la finance vérifie le budget et émet un bon de commande PDF. C’est une démo avec une entreprise fictive.",
+        "ar": "يدير Bonacord طلبات الشراء: يكتب الموظف الطلب، ويوافق عليه المسؤول، ثم تتحقق المالية من الميزانية وتصدر أمر شراء بصيغة PDF. هو مشروع تجريبي لشركة خيالية."
+      },
+      "short": {
+        "en": "Purchase requests and approvals",
+        "fr": "Demandes d’achat et validations",
+        "ar": "طلبات الشراء والموافقات"
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Bonacord",
+          "href": "https://github.com/echadaniYassine/bonacord"
+        }
+      ],
+      "origin": "portfolio projects.js; README",
+      "status": "confirmed"
+    },
+    {
+      "id": "bonacord.stack",
+      "type": "project",
+      "project": "bonacord",
+      "facet": "stack",
+      "title": {
+        "en": "Bonacord stack",
+        "fr": "Technologies de Bonacord",
+        "ar": "تقنيات Bonacord"
+      },
+      "tags": [],
+      "text": {
+        "en": "Bonacord uses Next.js, React, PostgreSQL, Tailwind CSS, Zod, Vitest and Playwright.",
+        "fr": "Bonacord utilise Next.js, React, PostgreSQL, Tailwind CSS, Zod, Vitest et Playwright.",
+        "ar": "يستخدم Bonacord تقنيات Next.js وReact وPostgreSQL وTailwind CSS وZod وVitest وPlaywright."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Bonacord",
+          "href": "https://github.com/echadaniYassine/bonacord"
+        }
+      ],
+      "origin": "portfolio projects.js; README",
+      "status": "confirmed"
+    },
+    {
+      "id": "bonacord.demo",
+      "type": "project",
+      "project": "bonacord",
+      "facet": "demo",
+      "title": {
+        "en": "Bonacord demo",
+        "fr": "Démo de Bonacord",
+        "ar": "نسخة Bonacord التجريبية"
+      },
+      "tags": [],
+      "text": {
+        "en": "Bonacord has a public demo with one-click accounts for each role. Its data is fake and resets every night.",
+        "fr": "Bonacord a une démo publique, avec un compte en un clic pour chaque rôle. Ses données sont fictives et remises à zéro chaque nuit.",
+        "ar": "توجد نسخة تجريبية عامة من Bonacord بحساب جاهز لكل دور. بياناتها غير حقيقية ويعاد ضبطها كل ليلة."
+      },
+      "links": [
+        {
+          "kind": "demo",
+          "href": "https://bonacord.vercel.app/"
+        },
+        {
+          "kind": "code",
+          "href": "https://github.com/echadaniYassine/bonacord"
+        }
+      ],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Bonacord",
+          "href": "https://github.com/echadaniYassine/bonacord"
+        }
+      ],
+      "origin": "README; linkedin-posts.md",
+      "status": "confirmed"
+    },
+    {
+      "id": "bonacord.how",
+      "type": "project",
+      "project": "bonacord",
+      "facet": "how",
+      "title": {
+        "en": "How Bonacord works",
+        "fr": "Fonctionnement de Bonacord",
+        "ar": "كيف يعمل Bonacord"
+      },
+      "tags": [
+        "audit log",
+        "triggers",
+        "workflow",
+        "transaction",
+        "journal",
+        "سجل التدقيق"
+      ],
+      "text": {
+        "en": "In Bonacord, the approval workflow is a pure, tested function applied in one locked transaction. Database triggers write an audit log that cannot be edited.",
+        "fr": "Dans Bonacord, le circuit de validation est une fonction pure et testée, appliquée dans une seule transaction verrouillée. Des triggers de la base écrivent un journal d’audit non modifiable.",
+        "ar": "في Bonacord، مسار الموافقة دالة خالصة ومختبرة تطبق داخل معاملة واحدة مقفلة. وتكتب مشغلات قاعدة البيانات سجل تدقيق لا يمكن تعديله."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Bonacord",
+          "href": "https://github.com/echadaniYassine/bonacord"
+        }
+      ],
+      "origin": "portfolio projects.js; README",
+      "status": "confirmed"
+    },
+    {
+      "id": "clipped.what",
+      "type": "project",
+      "project": "clipped",
+      "facet": "what",
+      "title": {
+        "en": "Clipped",
+        "fr": "Clipped",
+        "ar": "Clipped"
+      },
+      "tags": [
+        "background",
+        "photo",
+        "image",
+        "remove",
+        "arrière-plan",
+        "détourage",
+        "خلفية",
+        "صورة"
+      ],
+      "text": {
+        "en": "Clipped removes the background of a photo entirely in the browser, so the photo is never uploaded. It needs a computer, because phones do not have enough memory.",
+        "fr": "Clipped supprime l’arrière-plan d’une photo entièrement dans le navigateur : la photo n’est jamais envoyée. Il faut un ordinateur, car les téléphones n’ont pas assez de mémoire.",
+        "ar": "يزيل Clipped خلفية الصورة داخل المتصفح بالكامل، فلا ترسل الصورة إلى أي خادم. ويحتاج إلى حاسوب لأن ذاكرة الهواتف لا تكفي."
+      },
+      "short": {
+        "en": "In-browser background remover",
+        "fr": "Suppression d’arrière-plan dans le navigateur",
+        "ar": "إزالة الخلفية داخل المتصفح"
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Clipped",
+          "href": "https://github.com/echadaniYassine/clipped"
+        }
+      ],
+      "origin": "portfolio projects.js; README; clipped-day3-facts.md",
+      "status": "confirmed"
+    },
+    {
+      "id": "clipped.stack",
+      "type": "project",
+      "project": "clipped",
+      "facet": "stack",
+      "title": {
+        "en": "Clipped stack",
+        "fr": "Technologies de Clipped",
+        "ar": "تقنيات Clipped"
+      },
+      "tags": [],
+      "text": {
+        "en": "Clipped uses Next.js, React, Tailwind CSS, WebGPU, Transformers.js and Web Workers.",
+        "fr": "Clipped utilise Next.js, React, Tailwind CSS, WebGPU, Transformers.js et les Web Workers.",
+        "ar": "يستخدم Clipped تقنيات Next.js وReact وTailwind CSS وWebGPU وTransformers.js وWeb Workers."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Clipped",
+          "href": "https://github.com/echadaniYassine/clipped"
+        }
+      ],
+      "origin": "portfolio projects.js; README",
+      "status": "confirmed"
+    },
+    {
+      "id": "clipped.demo",
+      "type": "project",
+      "project": "clipped",
+      "facet": "demo",
+      "title": {
+        "en": "Clipped demo",
+        "fr": "Démo de Clipped",
+        "ar": "نسخة Clipped التجريبية"
+      },
+      "tags": [],
+      "text": {
+        "en": "Clipped is online and free to try, with no account.",
+        "fr": "Clipped est en ligne et s’essaie gratuitement, sans compte.",
+        "ar": "Clipped متاح على الإنترنت ويمكن تجربته مجانا وبدون حساب."
+      },
+      "links": [
+        {
+          "kind": "demo",
+          "href": "https://clipped-one.vercel.app/"
+        },
+        {
+          "kind": "code",
+          "href": "https://github.com/echadaniYassine/clipped"
+        }
+      ],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Clipped",
+          "href": "https://github.com/echadaniYassine/clipped"
+        }
+      ],
+      "origin": "README; clipped-day3-facts.md",
+      "status": "confirmed"
+    },
+    {
+      "id": "clipped.how",
+      "type": "project",
+      "project": "clipped",
+      "facet": "how",
+      "title": {
+        "en": "How Clipped works",
+        "fr": "Fonctionnement de Clipped",
+        "ar": "كيف يعمل Clipped"
+      },
+      "tags": [
+        "model",
+        "edges",
+        "hair",
+        "offline",
+        "brush",
+        "modèle",
+        "cheveux",
+        "نموذج"
+      ],
+      "text": {
+        "en": "Clipped runs the BiRefNet_lite model on the graphics card with WebGPU, then cleans up hair and fur edges. It works offline after the first image.",
+        "fr": "Clipped exécute le modèle BiRefNet_lite sur la carte graphique avec WebGPU, puis nettoie les contours des cheveux et des poils. Il fonctionne hors ligne après la première image.",
+        "ar": "يشغل Clipped نموذج BiRefNet_lite على بطاقة الرسوميات بواسطة WebGPU، ثم ينظف حواف الشعر والفرو. ويعمل دون اتصال بعد أول صورة."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Clipped",
+          "href": "https://github.com/echadaniYassine/clipped"
+        }
+      ],
+      "origin": "portfolio projects.js; README",
+      "status": "confirmed"
+    },
+    {
+      "id": "dossier.what",
+      "type": "project",
+      "project": "dossier",
+      "facet": "what",
+      "title": {
+        "en": "Dossier",
+        "fr": "Dossier",
+        "ar": "Dossier"
+      },
+      "tags": [
+        "pdf",
+        "files",
+        "merge",
+        "compress",
+        "forms",
+        "fichiers",
+        "fusionner",
+        "compresser",
+        "formulaires",
+        "ملفات",
+        "دمج",
+        "ضغط"
+      ],
+      "text": {
+        "en": "Dossier prepares files for online forms: six tools that turn photos into a PDF, merge, organize and shrink PDFs, and convert images. It runs in the browser in English, French and Arabic.",
+        "fr": "Dossier prépare des fichiers pour les formulaires en ligne : six outils pour transformer des photos en PDF, fusionner, organiser et réduire des PDF, et convertir des images. Il tourne dans le navigateur, en français, anglais et arabe.",
+        "ar": "يجهز Dossier الملفات للاستمارات الإلكترونية: ست أدوات لتحويل الصور إلى PDF ودمج ملفات PDF وتنظيمها وتصغيرها وتحويل الصور. يعمل داخل المتصفح بالعربية والفرنسية والإنجليزية."
+      },
+      "short": {
+        "en": "In-browser PDF and image tools",
+        "fr": "Outils PDF et image dans le navigateur",
+        "ar": "أدوات PDF وصور داخل المتصفح"
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Dossier",
+          "href": "https://github.com/echadaniYassine/dossier"
+        }
+      ],
+      "origin": "portfolio projects.js; README",
+      "status": "confirmed"
+    },
+    {
+      "id": "dossier.stack",
+      "type": "project",
+      "project": "dossier",
+      "facet": "stack",
+      "title": {
+        "en": "Dossier stack",
+        "fr": "Technologies de Dossier",
+        "ar": "تقنيات Dossier"
+      },
+      "tags": [],
+      "text": {
+        "en": "Dossier uses Next.js, React, Tailwind CSS, Web Workers and pdf-lib.",
+        "fr": "Dossier utilise Next.js, React, Tailwind CSS, les Web Workers et pdf-lib.",
+        "ar": "يستخدم Dossier تقنيات Next.js وReact وTailwind CSS وWeb Workers وpdf-lib."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Dossier",
+          "href": "https://github.com/echadaniYassine/dossier"
+        }
+      ],
+      "origin": "portfolio projects.js; README",
+      "status": "confirmed"
+    },
+    {
+      "id": "dossier.demo",
+      "type": "project",
+      "project": "dossier",
+      "facet": "demo",
+      "title": {
+        "en": "Dossier demo",
+        "fr": "Démo de Dossier",
+        "ar": "نسخة Dossier التجريبية"
+      },
+      "tags": [],
+      "text": {
+        "en": "Dossier is online, and its code is on GitHub.",
+        "fr": "Dossier est en ligne, et son code est sur GitHub.",
+        "ar": "Dossier متاح على الإنترنت، وشفرته منشورة على GitHub."
+      },
+      "links": [
+        {
+          "kind": "demo",
+          "href": "https://dossier-local.vercel.app/"
+        },
+        {
+          "kind": "code",
+          "href": "https://github.com/echadaniYassine/dossier"
+        }
+      ],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Dossier",
+          "href": "https://github.com/echadaniYassine/dossier"
+        }
+      ],
+      "origin": "README",
+      "status": "confirmed"
+    },
+    {
+      "id": "dossier.how",
+      "type": "project",
+      "project": "dossier",
+      "facet": "how",
+      "title": {
+        "en": "How Dossier works",
+        "fr": "Fonctionnement de Dossier",
+        "ar": "كيف يعمل Dossier"
+      },
+      "tags": [
+        "privacy",
+        "upload",
+        "offline",
+        "workers",
+        "confidentialité",
+        "hors ligne",
+        "الخصوصية"
+      ],
+      "text": {
+        "en": "Dossier processes files in Web Workers on the device, so they are never uploaded. It also works offline.",
+        "fr": "Dossier traite les fichiers sur l’appareil, dans des Web Workers : ils ne sont jamais envoyés. Il fonctionne aussi hors ligne.",
+        "ar": "يعالج Dossier الملفات على جهازك داخل Web Workers، فلا ترسل أبدا. ويعمل أيضا دون اتصال."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Dossier",
+          "href": "https://github.com/echadaniYassine/dossier"
+        }
+      ],
+      "origin": "portfolio projects.js; README",
+      "status": "confirmed"
+    },
+    {
+      "id": "trendify.what",
+      "type": "project",
+      "project": "trendify",
+      "facet": "what",
+      "title": {
+        "en": "Trendify",
+        "fr": "Trendify",
+        "ar": "Trendify"
+      },
+      "tags": [
+        "shop",
+        "store",
+        "clothing",
+        "ecommerce",
+        "e-commerce",
+        "boutique",
+        "vêtements",
+        "متجر",
+        "ملابس"
+      ],
+      "text": {
+        "en": "Trendify is a demo clothing store in English, French and Arabic, with a React storefront and an Express and MongoDB API. The products are invented and no real payment is taken.",
+        "fr": "Trendify est une boutique de vêtements de démonstration, en français, anglais et arabe, avec une vitrine React et une API Express et MongoDB. Les produits sont inventés et aucun paiement réel n’est encaissé.",
+        "ar": "Trendify متجر ملابس تجريبي بالعربية والفرنسية والإنجليزية، بواجهة React وواجهة برمجية Express وMongoDB. المنتجات غير حقيقية ولا يتم أي أداء حقيقي."
+      },
+      "short": {
+        "en": "Demo clothing store",
+        "fr": "Boutique de vêtements (démo)",
+        "ar": "متجر ملابس تجريبي"
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "project",
+          "label": "Trendify",
+          "href": "https://yassine-echadani.vercel.app/#work"
+        }
+      ],
+      "origin": "portfolio projects.js; trendify-v2-summary.md",
+      "status": "confirmed"
+    },
+    {
+      "id": "trendify.stack",
+      "type": "project",
+      "project": "trendify",
+      "facet": "stack",
+      "title": {
+        "en": "Trendify stack",
+        "fr": "Technologies de Trendify",
+        "ar": "تقنيات Trendify"
+      },
+      "tags": [],
+      "text": {
+        "en": "Trendify uses React 19, Vite, Tailwind CSS 4, Express, MongoDB and Vitest.",
+        "fr": "Trendify utilise React 19, Vite, Tailwind CSS 4, Express, MongoDB et Vitest.",
+        "ar": "يستخدم Trendify تقنيات React 19 وVite وTailwind CSS 4 وExpress وMongoDB وVitest."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "project",
+          "label": "Trendify",
+          "href": "https://yassine-echadani.vercel.app/#work"
+        }
+      ],
+      "origin": "portfolio projects.js",
+      "status": "confirmed"
+    },
+    {
+      "id": "trendify.demo",
+      "type": "project",
+      "project": "trendify",
+      "facet": "demo",
+      "title": {
+        "en": "Trendify demo",
+        "fr": "Démo de Trendify",
+        "ar": "نسخة Trendify التجريبية"
+      },
+      "tags": [],
+      "text": {
+        "en": "Trendify has no public demo yet.",
+        "fr": "Trendify n’a pas encore de démo publique.",
+        "ar": "لا توجد بعد نسخة تجريبية عامة من Trendify."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "project",
+          "label": "Trendify",
+          "href": "https://yassine-echadani.vercel.app/#work"
+        }
+      ],
+      "origin": "portfolio projects.js; trendify-v2-summary.md; Yassine, 24 December 2026",
+      "status": "confirmed"
+    },
+    {
+      "id": "trendify.how",
+      "type": "project",
+      "project": "trendify",
+      "facet": "how",
+      "title": {
+        "en": "How Trendify works",
+        "fr": "Fonctionnement de Trendify",
+        "ar": "كيف يعمل Trendify"
+      },
+      "tags": [
+        "admin",
+        "security",
+        "roles",
+        "prices",
+        "stock",
+        "sécurité"
+      ],
+      "text": {
+        "en": "In Trendify, the server computes prices and stock, and every admin endpoint has role tests.",
+        "fr": "Dans Trendify, le serveur calcule les prix et le stock, et chaque route d’administration a des tests de rôle.",
+        "ar": "في Trendify، يحسب الخادم الأسعار والمخزون، ولكل مسار إداري اختبارات للأدوار."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "project",
+          "label": "Trendify",
+          "href": "https://yassine-echadani.vercel.app/#work"
+        }
+      ],
+      "origin": "portfolio projects.js",
+      "status": "confirmed"
+    },
+    {
+      "id": "asian-taste.what",
+      "type": "project",
+      "project": "asian-taste",
+      "facet": "what",
+      "title": {
+        "en": "Asian Taste",
+        "fr": "Asian Taste",
+        "ar": "Asian Taste"
+      },
+      "tags": [
+        "restaurant",
+        "japanese",
+        "landing page",
+        "3d",
+        "japonais",
+        "مطعم",
+        "ياباني"
+      ],
+      "text": {
+        "en": "Asian Taste is a landing page for an invented Japanese restaurant in Casablanca, rebuilt from his 2024 internship project. A 3D sushi roll is made as you scroll.",
+        "fr": "Asian Taste est la page d’accueil d’un restaurant japonais fictif à Casablanca, reconstruite à partir de son projet de stage de 2024. Un sushi roll en 3D se prépare au fil du défilement.",
+        "ar": "Asian Taste صفحة تعريفية لمطعم ياباني خيالي في الدار البيضاء، أعاد بناءها انطلاقا من مشروع تدريبه سنة 2024. ويحضر فيها السوشي بتقنية ثلاثية الأبعاد أثناء التمرير."
+      },
+      "short": {
+        "en": "Restaurant landing page with 3D sushi",
+        "fr": "Page de restaurant avec sushi en 3D",
+        "ar": "صفحة مطعم مع سوشي ثلاثي الأبعاد"
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Asian Taste",
+          "href": "https://github.com/echadaniYassine/asian-Landing-Page"
+        }
+      ],
+      "origin": "portfolio projects.js; README; asian-taste-redesign-summary.md",
+      "status": "confirmed"
+    },
+    {
+      "id": "asian-taste.stack",
+      "type": "project",
+      "project": "asian-taste",
+      "facet": "stack",
+      "title": {
+        "en": "Asian Taste stack",
+        "fr": "Technologies de Asian Taste",
+        "ar": "تقنيات Asian Taste"
+      },
+      "tags": [],
+      "text": {
+        "en": "Asian Taste uses React, Vite, Tailwind CSS, Three.js, GSAP and Lenis.",
+        "fr": "Asian Taste utilise React, Vite, Tailwind CSS, Three.js, GSAP et Lenis.",
+        "ar": "يستخدم Asian Taste تقنيات React وVite وTailwind CSS وThree.js وGSAP وLenis."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Asian Taste",
+          "href": "https://github.com/echadaniYassine/asian-Landing-Page"
+        }
+      ],
+      "origin": "portfolio projects.js; README",
+      "status": "confirmed"
+    },
+    {
+      "id": "asian-taste.demo",
+      "type": "project",
+      "project": "asian-taste",
+      "facet": "demo",
+      "title": {
+        "en": "Asian Taste demo",
+        "fr": "Démo de Asian Taste",
+        "ar": "نسخة Asian Taste التجريبية"
+      },
+      "tags": [],
+      "text": {
+        "en": "Asian Taste is online, and its code is on GitHub.",
+        "fr": "Asian Taste est en ligne, et son code est sur GitHub.",
+        "ar": "Asian Taste متاح على الإنترنت، وشفرته منشورة على GitHub."
+      },
+      "links": [
+        {
+          "kind": "demo",
+          "href": "https://asian-taste-one.vercel.app/"
+        },
+        {
+          "kind": "code",
+          "href": "https://github.com/echadaniYassine/asian-Landing-Page"
+        }
+      ],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Asian Taste",
+          "href": "https://github.com/echadaniYassine/asian-Landing-Page"
+        }
+      ],
+      "origin": "README",
+      "status": "confirmed"
+    },
+    {
+      "id": "asian-taste.how",
+      "type": "project",
+      "project": "asian-taste",
+      "facet": "how",
+      "title": {
+        "en": "How Asian Taste works",
+        "fr": "Fonctionnement de Asian Taste",
+        "ar": "كيف يعمل Asian Taste"
+      },
+      "tags": [
+        "animation",
+        "scroll",
+        "reduced motion",
+        "défilement",
+        "حركة"
+      ],
+      "text": {
+        "en": "In Asian Taste, Three.js rolls, cuts and plates the sushi as you scroll. With reduced motion turned on, photos replace the 3D scene.",
+        "fr": "Dans Asian Taste, Three.js roule, coupe et dresse le sushi au défilement. Si les animations réduites sont activées, des photos remplacent la scène 3D.",
+        "ar": "في Asian Taste، يلف Three.js السوشي ويقطعه ويقدمه أثناء التمرير. وعند تفعيل تقليل الحركة، تحل صور محل المشهد ثلاثي الأبعاد."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Asian Taste",
+          "href": "https://github.com/echadaniYassine/asian-Landing-Page"
+        }
+      ],
+      "origin": "portfolio projects.js; README",
+      "status": "confirmed"
+    },
+    {
+      "id": "oky-webcraft.what",
+      "type": "project",
+      "project": "oky-webcraft",
+      "facet": "what",
+      "title": {
+        "en": "OKY WebCraft",
+        "fr": "OKY WebCraft",
+        "ar": "OKY WebCraft"
+      },
+      "tags": [
+        "agency",
+        "studio",
+        "website",
+        "agence",
+        "وكالة"
+      ],
+      "text": {
+        "en": "OKY WebCraft is the website of a small web, design and video studio in Rabat.",
+        "fr": "OKY WebCraft est le site d’un petit studio web, design et vidéo à Rabat.",
+        "ar": "OKY WebCraft موقع استوديو صغير للويب والتصميم والفيديو في الرباط."
+      },
+      "short": {
+        "en": "Studio website",
+        "fr": "Site de studio",
+        "ar": "موقع استوديو"
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "project",
+          "label": "OKY WebCraft",
+          "href": "https://yassine-echadani.vercel.app/#work"
+        }
+      ],
+      "origin": "portfolio projects.js; okywebcraft-redesign-summary.md; Yassine, 24 December 2026",
+      "status": "confirmed"
+    },
+    {
+      "id": "oky-webcraft.stack",
+      "type": "project",
+      "project": "oky-webcraft",
+      "facet": "stack",
+      "title": {
+        "en": "OKY WebCraft stack",
+        "fr": "Technologies de OKY WebCraft",
+        "ar": "تقنيات OKY WebCraft"
+      },
+      "tags": [],
+      "text": {
+        "en": "The OKY WebCraft site uses React, CSS, i18n and Framer Motion.",
+        "fr": "Le site OKY WebCraft utilise React, CSS, i18n et Framer Motion.",
+        "ar": "يستخدم موقع OKY WebCraft تقنيات React وCSS وi18n وFramer Motion."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "project",
+          "label": "OKY WebCraft",
+          "href": "https://yassine-echadani.vercel.app/#work"
+        }
+      ],
+      "origin": "portfolio projects.js",
+      "status": "confirmed"
+    },
+    {
+      "id": "oky-webcraft.demo",
+      "type": "project",
+      "project": "oky-webcraft",
+      "facet": "demo",
+      "title": {
+        "en": "OKY WebCraft demo",
+        "fr": "Démo de OKY WebCraft",
+        "ar": "نسخة OKY WebCraft التجريبية"
+      },
+      "tags": [],
+      "text": {
+        "en": "The OKY WebCraft site is online.",
+        "fr": "Le site OKY WebCraft est en ligne.",
+        "ar": "موقع OKY WebCraft متاح على الإنترنت."
+      },
+      "links": [
+        {
+          "kind": "demo",
+          "href": "https://oky-webcraft.vercel.app/"
+        }
+      ],
+      "sources": [
+        {
+          "kind": "project",
+          "label": "OKY WebCraft",
+          "href": "https://yassine-echadani.vercel.app/#work"
+        }
+      ],
+      "origin": "portfolio projects.js; Yassine, 24 December 2026",
+      "status": "confirmed"
+    },
+    {
+      "id": "about",
+      "type": "profile",
+      "title": {
+        "en": "Yassine Echadani",
+        "fr": "Yassine Echadani",
+        "ar": "ياسين الشداني"
+      },
+      "tags": [
+        "who",
+        "profile",
+        "developer",
+        "qui",
+        "développeur",
+        "من هو",
+        "مطور"
+      ],
+      "text": {
+        "en": "Yassine Echadani is a software developer from Témara, Morocco, who also builds full-stack apps with React, Next.js and Laravel.",
+        "fr": "Yassine Echadani est un développeur de Témara, au Maroc, qui crée aussi des applications full-stack avec React, Next.js et Laravel.",
+        "ar": "ياسين مطور برمجيات من تمارة بالمغرب، ويبني أيضا تطبيقات متكاملة بـ React وNext.js وLaravel."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "portfolio",
+          "label": "Portfolio",
+          "href": "https://yassine-echadani.vercel.app/#about"
+        }
+      ],
+      "origin": "Yassine, 24 December 2026",
+      "status": "confirmed"
+    },
+    {
+      "id": "looking",
+      "type": "availability",
+      "title": {
+        "en": "Job he is looking for",
+        "fr": "Poste recherché",
+        "ar": "الوظيفة المطلوبة"
+      },
+      "tags": [
+        "job",
+        "role",
+        "remote",
+        "hire",
+        "recruit",
+        "poste",
+        "emploi",
+        "télétravail",
+        "recruter",
+        "وظيفة",
+        "عن بعد"
+      ],
+      "text": {
+        "en": "Yassine is looking for a software developer job, back-end or full stack, in Rabat, Témara, Salé, Kénitra or remote.",
+        "fr": "Yassine cherche un poste de développeur, back-end ou full stack, à Rabat, Témara, Salé, Kénitra ou en télétravail.",
+        "ar": "يبحث ياسين عن وظيفة مطور برمجيات، في الواجهة الخلفية أو تطوير متكامل، في الرباط أو تمارة أو سلا أو القنيطرة أو عن بعد."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "yassine",
+          "label": "Yassine",
+          "href": null
+        }
+      ],
+      "origin": "Yassine, 24 December 2026",
+      "status": "confirmed"
+    },
+    {
+      "id": "availability",
+      "type": "availability",
+      "title": {
+        "en": "Availability",
+        "fr": "Disponibilité",
+        "ar": "موعد التفرغ"
+      },
+      "tags": [
+        "available",
+        "start",
+        "when",
+        "disponible",
+        "commencer",
+        "متاح"
+      ],
+      "text": {
+        "en": "He is available from January 2027.",
+        "fr": "Il est disponible à partir de janvier 2027.",
+        "ar": "هو متاح ابتداء من يناير 2027."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "yassine",
+          "label": "Yassine",
+          "href": null
+        }
+      ],
+      "origin": "Yassine, 24 December 2026",
+      "status": "confirmed"
+    },
+    {
+      "id": "location",
+      "type": "profile",
+      "title": {
+        "en": "Location",
+        "fr": "Localisation",
+        "ar": "مكان الإقامة"
+      },
+      "tags": [
+        "location",
+        "city",
+        "based",
+        "live",
+        "ville",
+        "habite",
+        "مدينة",
+        "يسكن"
+      ],
+      "text": {
+        "en": "Yassine is based in Témara, Morocco.",
+        "fr": "Yassine habite à Témara, au Maroc.",
+        "ar": "يقيم ياسين في تمارة بالمغرب."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "portfolio",
+          "label": "Portfolio",
+          "href": "https://yassine-echadani.vercel.app/#contact"
+        }
+      ],
+      "origin": "Yassine, 24 December 2026",
+      "status": "confirmed"
+    },
+    {
+      "id": "experience.asic",
+      "type": "experience",
+      "title": {
+        "en": "ASIC",
+        "fr": "ASIC",
+        "ar": "ASIC"
+      },
+      "tags": [
+        "asic",
+        "php",
+        "jquery",
+        "hmvc",
+        "information systems",
+        "hr",
+        "payroll",
+        "rh",
+        "الموارد البشرية",
+        "العمل الحالي"
+      ],
+      "text": {
+        "en": "Since November 2025, Yassine has worked as a PHP developer at ASIC. He has worked on most modules of three business systems: HR and payroll, budget, purchasing and finance, and self-employment funding. He uses PHP 7.4, a custom HMVC framework, MySQL, JavaScript and jQuery.",
+        "fr": "Depuis novembre 2025, Yassine est développeur PHP chez ASIC. Il a travaillé sur la plupart des modules de trois systèmes de gestion : RH et paie, budget, achats et finances, et financement de l’auto-emploi. Il utilise PHP 7.4, un framework HMVC sur mesure, MySQL, JavaScript et jQuery.",
+        "ar": "يعمل ياسين مطور PHP في ASIC منذ نونبر 2025. وقد اشتغل على معظم وحدات ثلاثة أنظمة للتسيير: الموارد البشرية والأجور، ثم الميزانية والمشتريات والمالية، ثم تمويل التشغيل الذاتي. ويستخدم PHP 7.4 وإطار عمل HMVC مخصصا وMySQL وJavaScript وjQuery."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "portfolio",
+          "label": "ASIC",
+          "href": "https://yassine-echadani.vercel.app/#experience"
+        }
+      ],
+      "origin": "Yassine, 24 December 2026",
+      "status": "confirmed"
+    },
+    {
+      "id": "experience.stationa",
+      "type": "experience",
+      "title": {
+        "en": "Station A",
+        "fr": "Station A",
+        "ar": "Station A"
+      },
+      "tags": [
+        "station a",
+        "wordpress",
+        "twiza",
+        "marketplace",
+        "internship",
+        "stage",
+        "تدريب"
+      ],
+      "text": {
+        "en": "From March to July 2025, Yassine did an internship at Station A. He managed many pages of Twiza, Station A’s marketplace platform where each client has a subdomain, added features to Station A’s own site and worked on WordPress e-commerce projects. He learned WordPress and Laravel.",
+        "fr": "De mars à juillet 2025, Yassine a fait un stage chez Station A. Il a géré de nombreuses pages de Twiza, la plateforme de type marketplace de Station A où chaque client a un sous-domaine, ajouté des fonctionnalités au site de Station A et travaillé sur des projets e-commerce WordPress. Il a appris WordPress et Laravel.",
+        "ar": "من مارس إلى يوليوز 2025، أجرى ياسين تدريبا لدى Station A. وقد أدار العديد من صفحات Twiza، وهي منصة سوق إلكتروني تابعة لـ Station A ولكل زبون فيها نطاق فرعي، وأضاف ميزات إلى موقع Station A واشتغل على مشاريع تجارة إلكترونية بـ WordPress. وتعلم WordPress وLaravel."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "portfolio",
+          "label": "Station A",
+          "href": "https://yassine-echadani.vercel.app/#experience"
+        }
+      ],
+      "origin": "Yassine, 24 December 2026",
+      "status": "confirmed"
+    },
+    {
+      "id": "experience.thinkgroup",
+      "type": "experience",
+      "title": {
+        "en": "Think Group Agency",
+        "fr": "Think Group Agency",
+        "ar": "Think Group Agency"
+      },
+      "tags": [
+        "think group",
+        "thinkgroup",
+        "final-year internship",
+        "pfe",
+        "shopify",
+        "phaser",
+        "stage",
+        "تدريب"
+      ],
+      "text": {
+        "en": "From April to July 2024, Yassine did his final-year internship at Think Group Agency. He built his own final-year project and joined the team on Shopify e-commerce projects and a site with several games. He learned Shopify, Phaser and React.",
+        "fr": "D’avril à juillet 2024, Yassine a fait son stage de fin d’études chez Think Group Agency. Il a réalisé son propre projet de fin d’études et a rejoint l’équipe sur des projets e-commerce Shopify et un site avec plusieurs jeux. Il a appris Shopify, Phaser et React.",
+        "ar": "من أبريل إلى يوليوز 2024، أجرى ياسين تدريب نهاية الدراسة لدى Think Group Agency. وقد أنجز مشروع تخرجه الخاص وانضم إلى الفريق في مشاريع تجارة إلكترونية بـ Shopify وفي موقع يضم عدة ألعاب. وتعلم Shopify وPhaser وReact."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "portfolio",
+          "label": "Think Group Agency",
+          "href": "https://yassine-echadani.vercel.app/#experience"
+        }
+      ],
+      "origin": "Yassine, 24 December 2026",
+      "status": "confirmed"
+    },
+    {
+      "id": "education.ista",
+      "type": "education",
+      "title": {
+        "en": "ISTA NTIC",
+        "fr": "ISTA NTIC",
+        "ar": "ISTA NTIC"
+      },
+      "tags": [
+        "ista",
+        "school",
+        "diploma",
+        "école",
+        "diplôme",
+        "دبلوم",
+        "مدرسة"
+      ],
+      "text": {
+        "en": "Yassine holds a Specialized Technician Diploma in Digital Development, Web Full Stack option, from ISTA NTIC Hay Riad, Rabat (2024).",
+        "fr": "Yassine a un diplôme de technicien spécialisé en Développement Digital, option Web Full Stack, de l’ISTA NTIC Hay Riad, à Rabat (2024).",
+        "ar": "ياسين حاصل على دبلوم تقني متخصص في التطوير الرقمي، خيار الويب المتكامل (Web Full Stack)، من ISTA NTIC بحي الرياض في الرباط (2024)."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "portfolio",
+          "label": "Portfolio",
+          "href": "https://yassine-echadani.vercel.app/#about"
+        }
+      ],
+      "origin": "Yassine, 24 December 2026",
+      "status": "confirmed"
+    },
+    {
+      "id": "education.current",
+      "type": "education",
+      "title": {
+        "en": "HighTech",
+        "fr": "HighTech",
+        "ar": "HighTech"
+      },
+      "tags": [
+        "hightech",
+        "licence",
+        "engineering cycle",
+        "university",
+        "degree",
+        "distance",
+        "cycle",
+        "université",
+        "جامعة",
+        "شهادة"
+      ],
+      "text": {
+        "en": "He has a licence in computer engineering from HighTech, Agdal, Rabat (2026). He is now studying software engineering there by distance learning, and expects to finish in 2028. He does not hold an engineering diploma yet.",
+        "fr": "Il a une licence en génie informatique de HighTech, à Agdal, Rabat (2026). Il y suit maintenant des études en génie logiciel, à distance, et pense les terminer en 2028. Il n’a pas encore de diplôme d’ingénieur.",
+        "ar": "هو حاصل على الإجازة في الهندسة المعلوماتية من HighTech بأكدال في الرباط (2026). ويتابع فيها حاليا دراسة هندسة البرمجيات عن بعد، ويتوقع إنهاءها سنة 2028. ولا يحمل بعد دبلوم مهندس."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "yassine",
+          "label": "Yassine",
+          "href": null
+        }
+      ],
+      "origin": "Yassine, 24 December 2026; distance learning from the handoff",
+      "status": "confirmed"
+    },
+    {
+      "id": "skills.backend",
+      "type": "skill",
+      "title": {
+        "en": "Back-end skills",
+        "fr": "Compétences back-end",
+        "ar": "مهارات الواجهة الخلفية"
+      },
+      "tags": [
+        "backend",
+        "back-end",
+        "php",
+        "laravel",
+        "mysql",
+        "express",
+        "mongodb",
+        "server",
+        "serveur",
+        "خادم"
+      ],
+      "text": {
+        "en": "On the back end, Yassine works with PHP, Laravel and MySQL, and also with Express and MongoDB.",
+        "fr": "Côté back-end, Yassine travaille avec PHP, Laravel et MySQL, et aussi avec Express et MongoDB.",
+        "ar": "في الواجهة الخلفية، يعمل ياسين بـ PHP وLaravel وMySQL، وأيضا بـ Express وMongoDB."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "portfolio",
+          "label": "Portfolio",
+          "href": "https://yassine-echadani.vercel.app/#skills"
+        }
+      ],
+      "origin": "Yassine, 24 December 2026",
+      "status": "confirmed"
+    },
+    {
+      "id": "skills.frontend",
+      "type": "skill",
+      "title": {
+        "en": "Front-end skills",
+        "fr": "Compétences front-end",
+        "ar": "مهارات الواجهة الأمامية"
+      },
+      "tags": [
+        "frontend",
+        "front-end",
+        "javascript",
+        "typescript",
+        "jquery",
+        "react",
+        "nextjs",
+        "tailwind",
+        "interface",
+        "الواجهة"
+      ],
+      "text": {
+        "en": "On the front end, he works with JavaScript, TypeScript, jQuery, React, Next.js and Tailwind CSS.",
+        "fr": "Côté front-end, il travaille avec JavaScript, TypeScript, jQuery, React, Next.js et Tailwind CSS.",
+        "ar": "في الواجهة الأمامية، يعمل بـ JavaScript وTypeScript وjQuery وReact وNext.js وTailwind CSS."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "portfolio",
+          "label": "Portfolio",
+          "href": "https://yassine-echadani.vercel.app/#skills"
+        }
+      ],
+      "origin": "Yassine, 24 December 2026",
+      "status": "confirmed"
+    },
+    {
+      "id": "skills.cms",
+      "type": "skill",
+      "title": {
+        "en": "E-commerce and CMS",
+        "fr": "E-commerce et CMS",
+        "ar": "التجارة الإلكترونية وإدارة المحتوى"
+      },
+      "tags": [
+        "wordpress",
+        "shopify",
+        "cms",
+        "e-commerce"
+      ],
+      "text": {
+        "en": "For e-commerce sites and CMS, he works with WordPress and Shopify.",
+        "fr": "Pour les sites e-commerce et les CMS, il travaille avec WordPress et Shopify.",
+        "ar": "في مواقع التجارة الإلكترونية وأنظمة إدارة المحتوى، يعمل بـ WordPress وShopify."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "yassine",
+          "label": "Yassine",
+          "href": null
+        }
+      ],
+      "origin": "Yassine, 24 December 2026",
+      "status": "confirmed"
+    },
+    {
+      "id": "skills.testing",
+      "type": "skill",
+      "title": {
+        "en": "Tests in his projects",
+        "fr": "Tests dans ses projets",
+        "ar": "الاختبارات في مشاريعه"
+      },
+      "tags": [
+        "tests",
+        "testing",
+        "quality",
+        "ci",
+        "github actions",
+        "pest",
+        "vitest",
+        "playwright",
+        "qualité",
+        "اختبار"
+      ],
+      "text": {
+        "en": "Pilote and Bonacord have unit and browser tests that run on GitHub Actions.",
+        "fr": "Pilote et Bonacord ont des tests unitaires et des tests navigateur lancés par GitHub Actions.",
+        "ar": "لدى Pilote وBonacord اختبارات وحدات واختبارات في المتصفح تعمل على GitHub Actions."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Pilote",
+          "href": "https://github.com/echadaniYassine/pilote"
+        },
+        {
+          "kind": "github",
+          "label": "Bonacord",
+          "href": "https://github.com/echadaniYassine/bonacord"
+        }
+      ],
+      "origin": "READMEs",
+      "status": "confirmed"
+    },
+    {
+      "id": "skills.typescript",
+      "type": "skill",
+      "title": {
+        "en": "TypeScript",
+        "fr": "TypeScript",
+        "ar": "TypeScript"
+      },
+      "tags": [
+        "typescript"
+      ],
+      "text": {
+        "en": "Yassine rates his TypeScript at about 80%.",
+        "fr": "Yassine évalue son niveau en TypeScript à environ 80 %.",
+        "ar": "يقدر ياسين مستواه في TypeScript بحوالي 80%."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "yassine",
+          "label": "Yassine",
+          "href": null
+        }
+      ],
+      "origin": "handoff (portfolio says 70)",
+      "status": "confirmed"
+    },
+    {
+      "id": "skills.basic",
+      "type": "skill",
+      "title": {
+        "en": "Basic level",
+        "fr": "Notions",
+        "ar": "مستوى أساسي"
+      },
+      "tags": [
+        "basic",
+        "notions",
+        "postgresql",
+        "java",
+        "spring boot",
+        "vue",
+        "angular",
+        "database",
+        "base de données",
+        "قاعدة بيانات"
+      ],
+      "text": {
+        "en": "Yassine has a basic level in PostgreSQL, which he used in Bonacord, and in Java, Spring Boot, Vue.js and Angular.",
+        "fr": "Yassine a des notions de PostgreSQL, qu’il a utilisé dans Bonacord, ainsi que de Java, Spring Boot, Vue.js et Angular.",
+        "ar": "لدى ياسين مستوى أساسي في PostgreSQL، وقد استخدمها في Bonacord، وفي Java وSpring Boot وVue.js وAngular."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "github",
+          "label": "Bonacord",
+          "href": "https://github.com/echadaniYassine/bonacord"
+        },
+        {
+          "kind": "yassine",
+          "label": "Yassine",
+          "href": null
+        }
+      ],
+      "origin": "Yassine, 24 December 2026",
+      "status": "confirmed"
+    },
+    {
+      "id": "languages",
+      "type": "profile",
+      "title": {
+        "en": "Spoken languages",
+        "fr": "Langues parlées",
+        "ar": "اللغات"
+      },
+      "tags": [
+        "language",
+        "speak",
+        "english",
+        "french",
+        "arabic",
+        "langue",
+        "parle",
+        "anglais",
+        "français",
+        "لغة",
+        "الإنجليزية",
+        "الفرنسية"
+      ],
+      "text": {
+        "en": "Yassine speaks Arabic (native), French (intermediate) and English (fluent).",
+        "fr": "Yassine parle arabe (langue maternelle), français (intermédiaire) et anglais (courant).",
+        "ar": "يتحدث ياسين العربية (لغته الأم) والفرنسية (مستوى متوسط) والإنجليزية (بطلاقة)."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "yassine",
+          "label": "Yassine",
+          "href": null
+        }
+      ],
+      "origin": "Yassine, 24 December 2026",
+      "status": "confirmed"
+    },
+    {
+      "id": "certification",
+      "type": "education",
+      "title": {
+        "en": "Certification",
+        "fr": "Certification",
+        "ar": "الشهادات"
+      },
+      "tags": [
+        "certificate",
+        "certification",
+        "orange",
+        "certificat",
+        "شهادة"
+      ],
+      "text": {
+        "en": "Yassine has an Advanced JavaScript certification from Orange Digital Center (2024).",
+        "fr": "Yassine a une certification JavaScript avancé d’Orange Digital Center (2024).",
+        "ar": "حصل ياسين على شهادة JavaScript المتقدم من Orange Digital Center سنة 2024."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "portfolio",
+          "label": "Portfolio",
+          "href": "https://yassine-echadani.vercel.app/#about"
+        }
+      ],
+      "origin": "Yassine, 24 December 2026; portfolio; CV",
+      "status": "confirmed"
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "title": {
+        "en": "Contact",
+        "fr": "Contact",
+        "ar": "التواصل"
+      },
+      "tags": [
+        "contact",
+        "email",
+        "message",
+        "reach",
+        "contacter",
+        "joindre",
+        "تواصل",
+        "بريد"
+      ],
+      "text": {
+        "en": "You can write to Yassine through the contact section of his portfolio.",
+        "fr": "Vous pouvez écrire à Yassine depuis la section contact de son portfolio.",
+        "ar": "يمكنك مراسلة ياسين عبر قسم التواصل في موقعه."
+      },
+      "links": [
+        {
+          "kind": "contact",
+          "href": "https://yassine-echadani.vercel.app/#contact"
+        }
+      ],
+      "sources": [
+        {
+          "kind": "portfolio",
+          "label": "Portfolio",
+          "href": "https://yassine-echadani.vercel.app/#contact"
+        }
+      ],
+      "origin": "handoff",
+      "status": "confirmed"
+    },
+    {
+      "id": "salary",
+      "type": "faq",
+      "title": {
+        "en": "Salary",
+        "fr": "Salaire",
+        "ar": "الراتب"
+      },
+      "tags": [
+        "salary",
+        "pay",
+        "rate",
+        "salaire",
+        "rémunération",
+        "tjm",
+        "راتب",
+        "أجر"
+      ],
+      "text": {
+        "en": "Yassine discusses it directly with recruiters.",
+        "fr": "Yassine en parle directement avec les recruteurs.",
+        "ar": "يناقش ياسين هذا الأمر مباشرة مع المسؤولين عن التوظيف."
+      },
+      "links": [
+        {
+          "kind": "contact",
+          "href": "https://yassine-echadani.vercel.app/#contact"
+        }
+      ],
+      "sources": [
+        {
+          "kind": "yassine",
+          "label": "Yassine",
+          "href": null
+        }
+      ],
+      "origin": "Yassine, 24 December 2026",
+      "status": "confirmed"
+    },
+    {
+      "id": "asic.confidential",
+      "type": "faq",
+      "title": {
+        "en": "Employer details",
+        "fr": "Détails de l’employeur",
+        "ar": "تفاصيل العمل"
+      },
+      "tags": [
+        "confidential",
+        "internal",
+        "confidentiel",
+        "سري"
+      ],
+      "text": {
+        "en": "Details of his work at ASIC stay confidential.",
+        "fr": "Les détails de son travail chez ASIC restent confidentiels.",
+        "ar": "تفاصيل عمله في ASIC تبقى سرية."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "yassine",
+          "label": "Yassine",
+          "href": null
+        }
+      ],
+      "origin": "Yassine, 24 December 2026",
+      "status": "confirmed"
+    },
+    {
+      "id": "assistant.what",
+      "type": "faq",
+      "title": {
+        "en": "About this assistant",
+        "fr": "À propos de cet assistant",
+        "ar": "عن هذا المساعد"
+      },
+      "tags": [
+        "assistant",
+        "bot",
+        "robot",
+        "ai",
+        "ia",
+        "chatgpt",
+        "ذكاء اصطناعي",
+        "مساعد"
+      ],
+      "text": {
+        "en": "I am an automated, rule-based assistant. I am not an AI model and I am not Yassine. I only repeat facts he has checked.",
+        "fr": "Je suis un assistant automatique, à base de règles. Je ne suis ni un modèle d’IA, ni Yassine. Je répète seulement des faits qu’il a vérifiés.",
+        "ar": "أنا مساعد آلي يعمل بقواعد محددة. لست نموذج ذكاء اصطناعي ولست ياسين. أكرر فقط معلومات تحقق منها."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "yassine",
+          "label": "Yassine",
+          "href": null
+        }
+      ],
+      "origin": "Yassine, 24 December 2026",
+      "status": "confirmed"
+    },
+    {
+      "id": "assistant.privacy",
+      "type": "faq",
+      "title": {
+        "en": "Privacy",
+        "fr": "Confidentialité",
+        "ar": "الخصوصية"
+      },
+      "tags": [
+        "privacy",
+        "data",
+        "stored",
+        "record",
+        "données",
+        "enregistre",
+        "vie privée",
+        "بيانات",
+        "خصوصية"
+      ],
+      "text": {
+        "en": "Your questions stay in your browser. Nothing is stored or sent.",
+        "fr": "Vos questions restent dans votre navigateur. Rien n’est enregistré ni envoyé.",
+        "ar": "أسئلتك تبقى في متصفحك. لا يخزن أي شيء ولا يرسل."
+      },
+      "links": [],
+      "sources": [
+        {
+          "kind": "yassine",
+          "label": "Yassine",
+          "href": null
+        }
+      ],
+      "origin": "Yassine, 24 December 2026",
+      "status": "confirmed"
+    }
+  ]
+}
