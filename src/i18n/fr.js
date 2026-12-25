@@ -252,6 +252,16 @@ export default {
           "Interface multilingue (i18n)",
         ],
       },
+      9: {
+        title: "Candidature — Suivi de candidatures",
+        description:
+          "Mon premier projet Symfony : une application multi-utilisateur pour suivre une recherche d’emploi. Elle garde chaque candidature avec son statut, son historique et le CV envoyé, rappelle les relances et importe un fichier Excel ou CSV après un aperçu. En français, anglais et arabe (de droite à gauche), en thème clair ou sombre. Le compte de démonstration utilise des données fictives.",
+        highlights: [
+          "Chaque utilisateur n’accède qu’à ses propres données : chaque route est testée en tant que visiteur, propriétaire et autre utilisateur",
+          "Les e-mails de rappel passent par Scheduler et Messenger, avec de nouvelles tentatives et un échec visible",
+          "169 tests PHPUnit et PHPStan niveau 8",
+        ],
+      },
     },
 
     skillCats: {

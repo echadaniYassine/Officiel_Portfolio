@@ -1,5 +1,5 @@
 export const projects = [
-  
+
   {
     id: 1,
     title: "Asian Taste — Restaurant Landing Page with a 3D Sushi Roll",
@@ -153,6 +153,25 @@ export const projects = [
       "Smooth page animations with Framer Motion",
       "Fully responsive, from phone to desktop",
       "Multi-language interface (i18n)",
+    ],
+  },
+  {
+    id: 9,
+    title: "Candidature — Job-Application Tracker",
+    description:
+      "My first Symfony project: a multi-user app to follow a job search. It keeps each application with its status, timeline and the CV that was sent, reminds you to follow up, and imports an Excel or CSV file after a preview. In English, French and Arabic (right to left), light and dark. The demo account uses invented data.",
+    image: "/images/candidature.webp",
+    category: "fullstack",
+    tech: ["Symfony 8", "PHP 8.4", "Doctrine", "MariaDB", "Twig", "Turbo", "Stimulus", "Tailwind CSS 4", "PHPUnit"],
+    liveLink: "",
+    githubLink: "https://github.com/echadaniYassine/candidature",
+    featured: false,
+    status: "completed",
+    year: "2026",
+    highlights: [
+      "Each user only reaches their own data: every route is tested as a visitor, the owner and another user",
+      "Reminder emails go through Scheduler and Messenger, with retries and a visible failure state",
+      "169 PHPUnit tests and PHPStan level 8",
     ],
   },
 ];
